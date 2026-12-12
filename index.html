@@ -1659,6 +1659,18 @@
 
   <!-- ================= APPLICATION JAVASCRIPT ================= -->
   <script>
+    // Hàm chuẩn hóa dữ liệu ngân hàng câu hỏi (hỗ trợ cả dạng {questions:[]} lẫn {type:"bank", part1:[], part2:[], part3:[]})
+function extractQuestionsFromBankPayload(d) {
+  if (!d) return [];
+  if (Array.isArray(d)) return d;
+  if (Array.isArray(d.questions)) return d.questions;
+
+  const list = [];
+  if (Array.isArray(d.part1)) d.part1.forEach(q => list.push({ ...q, part: q.part || 1 }));
+  if (Array.isArray(d.part2)) d.part2.forEach(q => list.push({ ...q, part: q.part || 2 }));
+  if (Array.isArray(d.part3)) d.part3.forEach(q => list.push({ ...q, part: q.part || 3 }));
+  return list;
+}
     /* ---------- 0. DIFFICULTY LEVEL DEFINITIONS & HELPERS ---------- */
     const LEVEL_DEFINITIONS = [
       {
@@ -1717,8 +1729,8 @@
 
     /* ---------- 0B. IMAGE & CHEMISTRY FORMULA HELPERS ---------- */
     const DEFAULT_GITHUB_OWNER = 'riwiku';
-    const DEFAULT_GITHUB_REPO = 'Hoa-hoc-12';
-    const DEFAULT_GITHUB_PATH = 'data';
+const DEFAULT_GITHUB_REPO = 'hoaV2';
+const DEFAULT_GITHUB_PATH = 'data';
 
     // Chuyển đổi đường dẫn ảnh tương đối (VD: "images/este.png", "./data/img/1.png") sang raw.githubusercontent.com
     function resolveMediaUrl(src) {
@@ -1955,17 +1967,15 @@
           fetchGithubFolderJsonItems(repoInfo, 'bank', bust)
         ]);
 
-        if (Array.isArray(theoryPayloads)) {
-          const mergedTheory = [];
-          theoryPayloads.forEach(d => {
-            if (Array.isArray(d)) mergedTheory.push(...d);
-            else if (Array.isArray(d.lessons)) mergedTheory.push(...d.lessons);
-            else if (d && d.id) mergedTheory.push(d);
-          });
-          appData.theory = mergedTheory;
-          localStorage.setItem('chem12_cache_theory', JSON.stringify(mergedTheory));
-          okCount++;
-        }
+        if (Array.isArray(bankPayloads)) {
+  const mergedBank = [];
+  bankPayloads.forEach(d => {
+    mergedBank.push(...extractQuestionsFromBankPayload(d));
+  });
+  appData.bank = mergedBank;
+  localStorage.setItem('chem12_cache_bank', JSON.stringify(mergedBank));
+  okCount++;
+}
 
         if (Array.isArray(examPayloads)) {
           const mergedExams = [];
@@ -2072,11 +2082,16 @@
             hasExams = true;
             mergedExams.push(...(data.exams || data));
             loaded++;
-          } else if (data.type === 'question_bank' || Array.isArray(data.questions)) {
-            hasBank = true;
-            mergedBank.push(...(data.questions || data));
-            loaded++;
-          } else if (Array.isArray(data) && data.length > 0) {
+          } else if (
+  data.type === 'bank' ||
+  data.type === 'question_bank' ||
+  Array.isArray(data.questions) ||
+  (data.type !== 'exams' && !data.id && (Array.isArray(data.part1) || Array.isArray(data.part2) || Array.isArray(data.part3)))
+) {
+  hasBank = true;
+  mergedBank.push(...extractQuestionsFromBankPayload(data));
+  loaded++;
+} else if (Array.isArray(data) && data.length > 0) {
             if (data[0].blocks) { hasTheory = true; mergedTheory.push(...data); loaded++; }
             else if (data[0].part1 || data[0].part2) { hasExams = true; mergedExams.push(...data); loaded++; }
             else if (data[0].q) { hasBank = true; mergedBank.push(...data); loaded++; }
@@ -2764,7 +2779,25 @@
       state.answeredCounterSinceLastEnc = 0;
       saveProgressToLocal();
     }
+// Trộn thứ tự 4 đáp án A, B, C, D mà vẫn giữ đúng cặp (text + image) và cập nhật lại index ans
+function shufflePart1Options(q) {
+  if (!Array.isArray(q.options) || q.options.length !== 4) return q;
+  const items = q.options.map((opt, idx) => {
+    const text = (typeof opt === 'object' && opt !== null) ? (opt.text || '') : String(opt);
+    const image = (typeof opt === 'object' && opt !== null)
+      ? opt.image
+      : (Array.isArray(q.optionImages) ? q.optionImages[idx] : null);
+    return { text, image, isCorrect: idx === q.ans };
+  });
 
+  const shuffled = shuffleArray(items);
+  return {
+    ...q,
+    options: shuffled.map(x => ({ text: x.text, image: x.image })),
+    optionImages: undefined, // Đã gộp vào từng option nên không bị lệch index
+    ans: shuffled.findIndex(x => x.isCorrect)
+  };
+}
     function generateNewExamFromBank() {
       const lessonIds = getSelectedGeneratorLessons();
       if (!lessonIds.length) {
