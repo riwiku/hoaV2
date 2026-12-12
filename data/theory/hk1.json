@@ -1,0 +1,134 @@
+{
+  "id": "hoa12-on-tap-cuoi-ki-1",
+  "title": "Hệ thống lý thuyết ôn tập Hóa học 12 – Cuối kì I",
+  "grade": 12,
+  "source": "Tổng hợp theo các chủ đề và dạng câu hỏi xuất hiện trong tài liệu DE CUONG ON CK1 - HOA 12-HS.docx.",
+  "source_note": "Tài liệu gốc chủ yếu là đề và câu hỏi luyện tập, không có chương lý thuyết độc lập. Các ý dưới đây là bản hệ thống hóa kiến thức theo phạm vi đề, không phải trích nguyên văn bài giảng.",
+  "topics": [
+    {
+      "id": "ester-lipid",
+      "title": "Ester – Lipid – Xà phòng và chất giặt rửa",
+      "key_points": [
+        "Ester có nhóm chức –COO–; ester no, đơn chức, mạch hở có công thức phân tử CnH2nO2 (n ≥ 2).",
+        "Phản ứng ester hóa giữa carboxylic acid và alcohol là phản ứng thuận nghịch; thủy phân trong môi trường acid có tính thuận nghịch, còn xà phòng hóa trong môi trường kiềm tạo muối carboxylate và alcohol.",
+        "Chất béo là triester của glycerol với các acid béo; thủy phân chất béo trong NaOH tạo glycerol và muối sodium/potassium của acid béo.",
+        "Xà phòng chủ yếu là muối sodium hoặc potassium của acid béo; chất giặt rửa tổng hợp thường chứa alkyl sulfate hoặc alkylbenzene sulfonate.",
+        "Dầu thực vật thường giàu gốc acid béo không no hơn mỡ động vật; hydrogen hóa làm giảm số liên kết đôi."
+      ],
+      "coverage": [
+        "ester",
+        "ester hóa",
+        "thủy phân",
+        "chất béo",
+        "xà phòng",
+        "chất giặt rửa"
+      ]
+    },
+    {
+      "id": "carbohydrate",
+      "title": "Carbohydrate",
+      "key_points": [
+        "Monosaccharide tiêu biểu: glucose và fructose; disaccharide tiêu biểu: saccharose và maltose; polysaccharide tiêu biểu: tinh bột và cellulose.",
+        "Glucose có dạng mạch hở chứa nhóm aldehyde và nhiều nhóm hydroxy; trong dung dịch tồn tại cân bằng giữa dạng mạch hở và các dạng mạch vòng α, β.",
+        "Fructose là ketohexose; trong môi trường kiềm có thể chuyển hóa để thể hiện tính khử trong phản ứng Tollens và phản ứng với Cu(OH)2 khi đun nóng.",
+        "Saccharose thủy phân trong môi trường acid tạo glucose và fructose; saccharose không có nhóm hemiacetal tự do nên không tham gia phản ứng tráng bạc.",
+        "Tinh bột có công thức chung (C6H10O5)n, gồm amylose và amylopectin; cellulose cũng là polysaccharide thiên nhiên.",
+        "Glucose lên men tạo ethanol và carbon dioxide; glucose có thể tham gia phản ứng tráng bạc."
+      ],
+      "coverage": [
+        "glucose",
+        "fructose",
+        "saccharose",
+        "maltose",
+        "tinh bột",
+        "cellulose",
+        "lên men",
+        "phản ứng tráng bạc"
+      ]
+    },
+    {
+      "id": "amine-amino-acid-peptide-protein",
+      "title": "Amine – Amino acid – Peptide – Protein",
+      "key_points": [
+        "Amine được phân loại bậc I, II, III theo số nhóm hydrocarbon liên kết trực tiếp với nguyên tử nitrogen; amine có tính base do cặp electron tự do trên N.",
+        "Amino acid chứa đồng thời nhóm amino (–NH2) và carboxyl (–COOH), có tính lưỡng tính; tính acid/base của dung dịch phụ thuộc cấu tạo và điểm đẳng điện.",
+        "Peptide hình thành từ các α-amino acid qua liên kết peptide –CO–NH–; chuỗi gồm n gốc amino acid có n−1 liên kết peptide.",
+        "Đầu N là đầu còn nhóm amino tự do; đầu C là đầu còn nhóm carboxyl tự do.",
+        "Peptide có từ hai liên kết peptide trở lên có thể cho phản ứng màu biuret với Cu(OH)2 trong môi trường kiềm.",
+        "Protein có thể bị thủy phân; có phản ứng màu biuret, phản ứng màu với nitric acid đặc và có thể bị đông tụ bởi nhiệt."
+      ],
+      "coverage": [
+        "amine",
+        "amino acid",
+        "điểm đẳng điện",
+        "điện di",
+        "peptide",
+        "liên kết peptide",
+        "protein",
+        "biuret"
+      ]
+    },
+    {
+      "id": "polymer",
+      "title": "Polymer và vật liệu polymer",
+      "key_points": [
+        "Polymer là hợp chất có phân tử khối rất lớn, cấu tạo từ nhiều mắt xích lặp lại; đa số là chất rắn, không bay hơi và khó tan trong dung môi thông thường.",
+        "Trùng hợp thường xảy ra với monomer có liên kết bội hoặc vòng có khả năng mở; trùng ngưng xảy ra giữa các monomer có ít nhất hai nhóm chức phù hợp và thường tách phân tử nhỏ.",
+        "Ví dụ: polyethylene từ ethylene; polypropylene từ propylene; PVC từ vinyl chloride; polystyrene từ styrene; PMMA từ methyl methacrylate.",
+        "Nylon-6,6 được điều chế bằng trùng ngưng; tơ capron (nylon-6) có thể điều chế từ caprolactam.",
+        "Tơ visco và cellulose acetate là tơ nhân tạo/bán tổng hợp; nylon-6, nylon-6,6 và tơ nitron là các tơ tổng hợp.",
+        "Polymer có thể tham gia phản ứng giữ nguyên mạch, phân cắt mạch hoặc tăng mạch; lưu hóa cao su tạo cầu nối sulfur giữa các mạch."
+      ],
+      "coverage": [
+        "trùng hợp",
+        "trùng ngưng",
+        "PE",
+        "PP",
+        "PVC",
+        "PS",
+        "PMMA",
+        "nylon",
+        "capron",
+        "tơ",
+        "cao su",
+        "lưu hóa"
+      ]
+    },
+    {
+      "id": "electrochemistry",
+      "title": "Pin điện hóa và thế điện cực chuẩn",
+      "key_points": [
+        "Cặp oxi hóa – khử được viết dạng Ox/Red; thế điện cực chuẩn càng lớn thì dạng oxi hóa có tính oxi hóa càng mạnh.",
+        "Trong pin Galvani, anode là cực âm xảy ra oxi hóa; cathode là cực dương xảy ra khử.",
+        "Electron đi trong mạch ngoài từ anode sang cathode; dòng điện quy ước có chiều ngược lại.",
+        "Sức điện động chuẩn của pin: E°pin = E°cathode − E°anode.",
+        "Phản ứng tự xảy ra ở điều kiện chuẩn khi E°pin > 0."
+      ],
+      "coverage": [
+        "pin Galvani",
+        "anode",
+        "cathode",
+        "thế điện cực chuẩn",
+        "sức điện động"
+      ]
+    },
+    {
+      "id": "organic-reaction-calculation",
+      "title": "Phản ứng hữu cơ và bài toán tính toán tổng hợp",
+      "key_points": [
+        "Dạng bài trong tài liệu gồm tính theo phương trình hóa học, hiệu suất phản ứng, độ tinh khiết, khối lượng – thể tích và phần trăm khối lượng.",
+        "Khi có hiệu suất H, lượng sản phẩm thực tế bằng lượng lý thuyết nhân H/100; khi tính ngược lượng nguyên liệu cần dùng, chia cho H/100.",
+        "Với dung dịch phần trăm khối lượng: m chất tan = (C%/100) × m dung dịch; nếu biết khối lượng riêng thì m dung dịch = D × V.",
+        "Khi giải bài toán nhiều giai đoạn, cần nhân hiệu suất các giai đoạn nếu hiệu suất toàn quá trình được cho theo từng bước."
+      ],
+      "coverage": [
+        "hiệu suất",
+        "độ tinh khiết",
+        "nhiệt hóa học",
+        "tính toán theo phương trình",
+        "lên men"
+      ]
+    }
+  ],
+  "image_policy": "Ảnh minh họa/sơ đồ thuộc từng câu hỏi nằm trong data/images và được liên kết tại thuộc tính images của câu hỏi tương ứng."
+}
