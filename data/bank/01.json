@@ -1519,7 +1519,7 @@
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Cho biểu đồ thành phần gốc acid béo trong một số loại dầu, mỡ tự nhiên sau:<br>Phát biểu nào sau đây là không đúng?",
-      "image": "images/img_037.jpeg",
+      "image": "images/img_037.png",
       "options": [
         "Dầu thực vật thường có hàm lượng gốc acid béo no thấp hơn mỡ động vật.",
         "Mỡ động vật và dầu thực vật có thể dùng làm nguyên liệu để sản xuất xà phòng.",
@@ -2299,7 +2299,7 @@
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Saccharose có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt.",
-      "image": "images/img_045.jpeg",
+      "image": "images/img_045.png",
       "statements": [
         { "text": "a) Saccharose cấu tạo từ một đơn vị $\\alpha$-glucose và một đơn vị $\\beta$-fructose, liên kết với nhau qua nguyên tử oxygen giữa C1 của đơn vị glucose và C2 của đơn vị fructose.", "ans": true, "level": "nhan-biet" },
         { "text": "b) Phân tử saccharose còn một nhóm $-\\ce{OH}$ hemiacetal.", "ans": false, "level": "nhan-biet" },
@@ -2483,7 +2483,7 @@
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Salonpas Gel giảm đau, kháng viêm cơ và khớp tuýp 30 g có Methyl Salicylate 15%. Methyl salicylate điều chế theo phản ứng: $\\ce{HOC6H4COOH + CH3OH <=> HOC6H4COOCH3 + H2O}$. Để sản xuất 3 triệu tuýp thuốc trên với hiệu suất phản ứng tính theo salicylic acid là 80% thì cần $m$ tấn salicylic acid. Giá trị của $m$ là bao nhiêu (kết quả làm tròn đến hàng phần mười)?",
-      "image": "images/img_047.jpeg",
+      "image": "images/img_047.png",
       "ans": "15.3",
       "exp": "$m_{\\text{ester}} = 13,5\\text{ tấn} \\Rightarrow m_{\\text{salicylic acid}} = 13,5 \\times \\frac{138}{152 \\times 0,8} = 15,32 \\approx 15,3\\text{ tấn}$."
     },
