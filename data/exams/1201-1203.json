@@ -630,7 +630,320 @@
     }
   ]
 }
-
+{
+  "id": "de-1203-tran-van-on",
+  "title": "Đề Kiểm Tra Cuối Kì 1 • THPT Trần Văn Ơn (Mã đề 1203)",
+  "part1": [
+    {
+      "id": "1203_p1_01",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "nhan-biet",
+      "q": "Công thức cấu tạo của methyl propionate là",
+      "options": ["$\\ce{HCOOCH3}$.", "$\\ce{C2H5COOCH3}$.", "$\\ce{CH3COOC2H5}$.", "$\\ce{C2H5COOCH=CH2}$."],
+      "ans": 1,
+      "exp": "Methyl propionate tạo bởi propionic acid ($\\ce{C2H5COOH}$) và methyl alcohol ($\\ce{CH3OH}$): $\\ce{C2H5COOCH3}$."
+    },
+    {
+      "id": "1203_p1_02",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "thong-hieu",
+      "q": "Chất nào sau đây thuộc loại acid béo omega-3?",
+      "options": ["", "", "", ""],
+      "optionImages": [
+        "images/img_008.jpeg",
+        "images/img_009.jpeg",
+        "images/img_010.jpeg",
+        "images/img_011.jpeg"
+      ],
+      "ans": 1,
+      "exp": "Acid béo omega-3 có liên kết đôi $\\ce{C=C}$ đầu tiên ở vị trí carbon số 3 tính từ đầu nhóm methyl ($-\\ce{CH3}$), tương ứng với công thức khung phân tử ở phương án B."
+    },
+    {
+      "id": "1203_p1_03",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "nhan-biet",
+      "q": "Chất nào sau đây là thành phần chủ yếu của xà phòng?",
+      "options": ["$\\ce{CH3COONa}$.", "$\\ce{CH3(CH2)3COONa}$.", "$\\ce{CH2=CHCOONa}$.", "$\\ce{C17H35COONa}$."],
+      "ans": 3,
+      "exp": "Sodium stearate ($\\ce{C17H35COONa}$) là muối sodium của acid béo, thành phần chính của xà phòng."
+    },
+    {
+      "id": "1203_p1_04",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "thong-hieu",
+      "q": "Khi thủy phân hoàn toàn 8,90 gam một loại chất béo X (chứa 90% tristearin về khối lượng, còn lại là tạp chất trơ không phản ứng với kiềm) bằng dung dịch $\\ce{NaOH}$ vừa đủ, thu được dung dịch chứa $m$ gam muối sodium stearate. Giá trị của $m$ là",
+      "options": ["9,18.", "8,26.", "8,90.", "2,75."],
+      "ans": 1,
+      "exp": "$n_{\\text{tristearin}} = \\frac{8,90 \\times 90\\%}{890} = 0,009\\text{ mol} \\Rightarrow m_{\\ce{C17H35COONa}} = 0,009 \\times 3 \\times 306 = 8,262 \\approx 8,26\\text{ g}$."
+    },
+    {
+      "id": "1203_p1_05",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "nhan-biet",
+      "q": "Cho công thức khung phân tử của acid béo sau:<br>Tên gọi của acid béo trên là",
+      "image": "images/img_012.jpeg",
+      "options": ["palmitic acid.", "oleic acid.", "linoleic acid.", "stearic acid."],
+      "ans": 3,
+      "exp": "Mạch carbon no gồm 18 nguyên tử carbon ($\\ce{C17H35COOH}$) là stearic acid."
+    },
+    {
+      "id": "1203_p1_06",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "nhan-biet",
+      "q": "“Tinh bột là …(1)… thiên nhiên, gồm amylose và amylopectin, có công thức chung là …(2)… Trong cấu tạo amylose dạng mạch dài, không nhánh, xoắn lại được hình thành từ các đơn vị …(3)… liên kết với nhau bằng liên kết …(4)…”. Nội dung phù hợp trong ô trống (1), (2) và (4) lần lượt là:",
+      "options": [
+        "polymer, $\\ce{(C6H10O5)_n}$, $\\alpha$-1,4-glycoside.",
+        "enzyme, $\\ce{(C6H10O5)_n}$, $\\alpha$-1,4-glycoside.",
+        "peptide, $\\ce{(C6H10O5)_n}$, $\\beta$-1,4-glycoside.",
+        "protein, $\\ce{C12H22O11}$, $\\alpha$-glucose."
+      ],
+      "ans": 0,
+      "exp": "Tinh bột là polymer thiên nhiên có công thức $\\ce{(C6H10O5)_n}$, trong amylose các gốc $\\alpha$-glucose nối với nhau bằng liên kết $\\alpha$-1,4-glycoside."
+    },
+    {
+      "id": "1203_p1_07",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "thong-hieu",
+      "q": "Công thức cấu tạo dạng mạch vòng $\\alpha$-fructose là",
+      "options": ["", "", "", ""],
+      "optionImages": [
+        "images/img_013.jpeg",
+        "images/img_014.jpeg",
+        "images/img_015.jpeg",
+        "images/img_016.jpeg"
+      ],
+      "ans": 2,
+      "exp": "$\\alpha$-fructose có vòng 5 cạnh (furanose) và nhóm $-\\text{OH}$ hemiketal ở C2 quay xuống dưới (cùng phía với $-\\text{OH}$ ở C3), tương ứng hình C."
+    },
+    {
+      "id": "1203_p1_08",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "nhan-biet",
+      "q": "X và Y là hai carbohydrate. X là chất rắn, ở dạng bột vô định hình, màu trắng, không tan trong nước lạnh. Y là loại đường phổ biến nhất, có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Tên gọi của X, Y lần lượt là",
+      "options": [
+        "tinh bột và saccharose.",
+        "cellulose và saccharose.",
+        "tinh bột và glucose.",
+        "saccharose và fructose."
+      ],
+      "ans": 0,
+      "exp": "X là tinh bột (bột vô định hình màu trắng), Y là saccharose (đường mía)."
+    },
+    {
+      "id": "1203_p1_09",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "nhan-biet",
+      "q": "Hợp chất nào dưới đây thuộc loại arylamine?",
+      "options": ["$\\ce{C6H5NH2}$.", "$\\ce{C2H3NH2}$.", "$\\ce{C2H5NH2}$.", "$\\ce{C6H5NH3Cl}$."],
+      "ans": 0,
+      "exp": "Arylamine có nhóm amino liên kết trực tiếp với vòng benzene: $\\ce{C6H5NH2}$ (aniline)."
+    },
+    {
+      "id": "1203_p1_10",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "thong-hieu",
+      "q": "Cho hình vẽ sau của amino acid X trong môi trường $\\text{pH} = 6$ dưới tác dụng của điện trường:<br>X có thể là",
+      "image": "images/img_017.jpeg",
+      "options": ["Glycine.", "Lysine.", "Alanine.", "Glutamic acid."],
+      "ans": 3,
+      "exp": "Ở $\\text{pH} = 6$, hạt màu xanh di chuyển về phía cực dương $(+)$ chứng tỏ X tồn tại chủ yếu ở dạng anion ($\\text{pI} < 6$), đó là glutamic acid ($\\text{pI} \\approx 3,2$)."
+    },
+    {
+      "id": "1203_p1_11",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "nhan-biet",
+      "q": "Alanine có công thức cấu tạo là",
+      "options": [
+        "$\\ce{CH3-CH(NH2)-COOH}$.",
+        "$\\ce{NH2-C2H4-COOH}$.",
+        "$\\ce{NH2-CH2-COOH}$.",
+        "$\\ce{C6H5-NH2}$."
+      ],
+      "ans": 0,
+      "exp": "Alanine có công thức cấu tạo thu gọn là $\\ce{CH3-CH(NH2)-COOH}$."
+    },
+    {
+      "id": "1203_p1_12",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "nhan-biet",
+      "q": "Trong môi trường kiềm, chất tác dụng với $\\ce{Cu(OH)2}$ tạo sản phẩm màu tím là",
+      "options": ["glucose.", "cellulose.", "acetic aldehyde.", "hemoglobin."],
+      "ans": 3,
+      "exp": "Hemoglobin là protein nên có phản ứng màu biuret với $\\ce{Cu(OH)2}$ trong môi trường kiềm tạo dung dịch màu tím."
+    },
+    {
+      "id": "1203_p1_13",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "van-dung",
+      "q": "Thủy phân hoàn toàn 14,6 gam một dipeptide mạch hở X (tạo bởi hai $\\alpha$-amino acid no, mạch hở, phân tử chứa 1 nhóm $-\\ce{NH2}$ và 1 nhóm $-\\ce{COOH}$) bằng dung dịch $\\ce{NaOH}$ dư, thu được 20,8 gam hỗn hợp muối khan. Công thức của X là",
+      "options": ["Gly-Ala.", "Gly-Val.", "Ala-Ala.", "Gly-Gly."],
+      "ans": 0,
+      "exp": "$\\text{Dipeptide} + 2\\ce{NaOH} \\rightarrow \\text{Muối} + \\ce{H2O}$.<br>$n_X = \\frac{20,8 - 14,6}{2\\times 40 - 18} = 0,1\\text{ mol} \\Rightarrow M_X = 146$ ($75 + 89 - 18 = 146$) $\\Rightarrow$ Gly-Ala."
+    },
+    {
+      "id": "1203_p1_14",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "nhan-biet",
+      "q": "Trùng hợp propylene thu được polymer có tên gọi là",
+      "options": ["polystyrene.", "polypropylene.", "poly(vinyl chloride).", "polyethylene."],
+      "ans": 1,
+      "exp": "Trùng hợp propylene ($\\ce{CH2=CH-CH3}$) thu được polypropylene (PP)."
+    },
+    {
+      "id": "1203_p1_15",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "nhan-biet",
+      "q": "Tơ nào sau đây thuộc loại tơ tổng hợp?",
+      "options": ["Tơ tằm.", "Tơ visco.", "Tơ cellulose acetate.", "Tơ nylon-6,6."],
+      "ans": 3,
+      "exp": "Tơ nylon-6,6 là tơ tổng hợp (polyamide)."
+    },
+    {
+      "id": "1203_p1_16",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "nhan-biet",
+      "q": "Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?",
+      "options": [
+        "Polyethylene (PE).",
+        "Poly(ethylene terephthalate) (PET).",
+        "Polypropylene (PP).",
+        "Poly(vinyl acetate) (PVA)."
+      ],
+      "ans": 1,
+      "exp": "Tơ lapsan (PET) được điều chế bằng phản ứng trùng ngưng terephthalic acid và ethylene glycol."
+    },
+    {
+      "id": "1203_p1_17",
+      "lessonId": "pin-dien-hoa",
+      "lessonName": "Pin điện hóa & Điện phân",
+      "level": "nhan-biet",
+      "q": "Kí hiệu cặp oxi hóa – khử ứng với quá trình khử: $\\ce{Fe^{3+} + 1e -> Fe^{2+}}$ là",
+      "options": ["$\\ce{Fe^{2+}/Fe}$.", "$\\ce{Fe^{3+}/Fe}$.", "$\\ce{Fe^{3+}/Fe^{2+}}$.", "$\\ce{Fe^{2+}/Fe^{3+}}$."],
+      "ans": 2,
+      "exp": "Dạng oxi hóa viết trước, dạng khử viết sau: $\\ce{Fe^{3+}/Fe^{2+}}$."
+    },
+    {
+      "id": "1203_p1_18",
+      "lessonId": "pin-dien-hoa",
+      "lessonName": "Pin điện hóa & Điện phân",
+      "level": "thong-hieu",
+      "q": "Cho thế điện cực chuẩn của hai cặp oxi hóa – khử: $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,76\\text{ V}$ và $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,34\\text{ V}$. Nhận xét nào sau đây đúng ở điều kiện chuẩn?",
+      "options": [
+        "Tính khử của Cu mạnh hơn tính khử của Zn.",
+        "Tính oxi hóa của $\\ce{Zn^{2+}}$ mạnh hơn tính oxi hóa của $\\ce{Cu^{2+}}$.",
+        "Kim loại Cu khử được ion $\\ce{Zn^{2+}}$ trong dung dịch.",
+        "Kim loại Zn khử được ion $\\ce{Cu^{2+}}$ trong dung dịch."
+      ],
+      "ans": 3,
+      "exp": "$E^\\circ(\\ce{Zn^{2+}/Zn}) < E^\\circ(\\ce{Cu^{2+}/Cu})$ nên kim loại Zn khử được ion $\\ce{Cu^{2+}}$ thành Cu."
+    }
+  ],
+  "part2": [
+    {
+      "id": "1203_p2_01",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "van-dung",
+      "q": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể sẽ tạo thành salicylic acid. Salicylic acid ức chế quá trình sinh tổng hợp prostaglandin.",
+      "image": "images/img_018.jpeg",
+      "statements": [
+        { "text": "a) Công thức phân tử của aspirin là $\\ce{C9H8O4}$.", "ans": true, "level": "nhan-biet" },
+        { "text": "b) Thủy phân aspirin trong môi trường base thu được muối carboxylate và alcohol.", "ans": false, "level": "thong-hieu" },
+        { "text": "c) Aspirin thuộc loại hợp chất hữu cơ tạp chức, vừa có nhóm chức ester vừa có nhóm chức carboxyl.", "ans": true, "level": "nhan-biet" },
+        { "text": "d) Để sản xuất một lô thuốc gồm 10 000 viên nén aspirin (mỗi viên chứa 500 mg aspirin) từ salicylic acid với hiệu suất phản ứng đạt 80%, cần dùng tối thiểu 4,79 kg salicylic acid.", "ans": true, "level": "van-dung" }
+      ],
+      "exp": "b) Sai: Thủy phân aspirin (ester của phenol) trong kiềm thu được 2 muối (sodium salicylate và sodium acetate) và nước, không thu được alcohol.<br>d) Đúng: $m_{\\text{aspirin}} = 5\\text{ kg} \\Rightarrow m_{\\text{salicylic acid}} = 5 \\times \\frac{138}{180 \\times 0,8} = 4,79\\text{ kg}$."
+    },
+    {
+      "id": "1203_p2_02",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "van-dung",
+      "q": "Ethanol sinh học (bio-ethanol) được sản xuất từ nguồn nguyên liệu chứa tinh bột (như sắn, ngô) hoặc cellulose (như rơm rạ, mùn cưa) thông qua quá trình thủy phân thành đường đơn và lên men.",
+      "statements": [
+        { "text": "a) Tinh bột và cellulose là các polymer thiên nhiên thuộc loại polysaccharide.", "ans": true, "level": "nhan-biet" },
+        { "text": "b) Tinh bột và cellulose là đồng phân cấu tạo của nhau vì đều có công thức phân tử dạng $\\ce{(C6H10O5)_n}$.", "ans": false, "level": "thong-hieu" },
+        { "text": "c) Trong quá trình lên men rượu từ glucose có xúc tác enzyme, sản phẩm thu được gồm ethanol và khí carbon dioxide.", "ans": true, "level": "nhan-biet" },
+        { "text": "d) Từ 1 tấn ngô khô chứa 64,8% tinh bột (còn lại là tạp chất trơ), với hiệu suất toàn bộ quá trình đạt 80%, có thể pha chế được 368 lít rượu $92^\\circ$ (biết khối lượng riêng của ethanol nguyên chất là 0,8 g/mL).", "ans": false, "level": "van-dung" }
+      ],
+      "exp": "b) Sai vì hệ số polymer hóa $n$ của tinh bột và cellulose khác nhau.<br>d) Sai: $m_{\\ce{C2H5OH}} = 1000\\times 0,648 \\times \\frac{92}{162}\\times 0,8 = 294,4\\text{ kg} \\Rightarrow V_{\\text{nguyên chất}} = 368\\text{ L} \\Rightarrow V_{92^\\circ} = 368 / 0,92 = 400\\text{ L}$."
+    },
+    {
+      "id": "1203_p2_03",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "thong-hieu",
+      "q": "Cho công thức cấu tạo của peptide sau:",
+      "image": "images/img_019.jpeg",
+      "statements": [
+        { "text": "a) Có thể phân biệt peptide trên với Gly-Ala bằng $\\ce{Cu(OH)2}$ trong môi trường kiềm.", "ans": true, "level": "thong-hieu" },
+        { "text": "b) Thủy phân không hoàn toàn peptide trên bởi enzyme thu được tối đa 2 dipeptide.", "ans": false, "level": "thong-hieu" },
+        { "text": "c) Peptide trên có phân tử khối bằng 203.", "ans": false, "level": "thong-hieu" },
+        { "text": "d) Công thức của peptide trên là Val-Gly-Ala-Gly.", "ans": true, "level": "nhan-biet" }
+      ],
+      "exp": "b) Sai: Thu được tối đa 3 dipeptide (Val-Gly, Gly-Ala, Ala-Gly).<br>c) Sai: $M = 117 + 75 + 89 + 75 - 3\\times 18 = 302$."
+    },
+    {
+      "id": "1203_p2_04",
+      "lessonId": "pin-dien-hoa",
+      "lessonName": "Pin điện hóa & Điện phân",
+      "level": "thong-hieu",
+      "q": "Một nhóm học sinh lắp ráp pin Galvani Fe–Cu ở điều kiện chuẩn gồm điện cực Fe nhúng trong $\\ce{FeSO4}$ 1 M và điện cực Cu nhúng trong $\\ce{CuSO4}$ 1 M nối qua cầu muối KCl bão hòa. Cho $E^\\circ(\\ce{Fe^{2+}/Fe}) = -0,44\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,34\\text{ V}$.",
+      "statements": [
+        { "text": "a) Tại anode xảy ra quá trình oxi hóa nguyên tử Fe thành ion $\\ce{Fe^{2+}}$.", "ans": true, "level": "nhan-biet" },
+        { "text": "b) Trong mạch ngoài, dòng electron di chuyển từ điện cực Cu sang điện cực Fe.", "ans": false, "level": "thong-hieu" },
+        { "text": "c) Sức điện động chuẩn của pin Galvani Fe–Cu là 0,78 V.", "ans": true, "level": "thong-hieu" },
+        { "text": "d) Sau một thời gian pin hoạt động, khối lượng thanh Fe giảm đi 2,8 gam thì khối lượng thanh Cu tăng thêm 3,2 gam (giả sử toàn bộ lượng Cu sinh ra bám hết lên điện cực).", "ans": true, "level": "van-dung" }
+      ],
+      "exp": "b) Sai: Electron đi từ cực âm (Fe) sang cực dương (Cu).<br>d) Đúng: $n_{\\ce{Fe}} = 2,8/56 = 0,05\\text{ mol} = n_{\\ce{Cu}} \\Rightarrow m_{\\ce{Cu}} = 0,05\\times 64 = 3,2\\text{ g}$."
+    }
+  ],
+  "part3": [
+    {
+      "id": "1203_p3_01",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "van-dung",
+      "q": "Trong công nghiệp sản xuất gương soi, người ta cho dung dịch chứa 36 gam glucose tác dụng hết với lượng dư dung dịch $\\ce{[Ag(NH3)2]OH}$ đun nóng. Biết hiệu suất phản ứng tráng bạc đạt 85% và toàn bộ lượng bạc sinh ra đều bám đều lên bề mặt tấm kính có diện tích $0,8\\text{ m}^2$ với độ dày lớp bạc là $0,42\\ \\mu\\text{m}$. Cho khối lượng riêng của bạc là $10,49\\text{ g/cm}^3$. Từ lượng glucose trên có thể tráng được tối đa bao nhiêu tấm gương? (Làm tròn kết quả đến hàng đơn vị)",
+      "ans": "10",
+      "exp": "$n_{\\text{glucose}} = 36/180 = 0,2\\text{ mol} \\Rightarrow m_{\\ce{Ag}} = 0,2 \\times 2 \\times 0,85 \\times 108 = 36,72\\text{ g}$.<br>Khối lượng bạc trên 1 tấm gương: $m_1 = (0,8\\times 10^4\\text{ cm}^2)\\times (0,42\\times 10^{-4}\\text{ cm})\\times 10,49 = 3,52464\\text{ g}$.<br>Số tấm gương $= 36,72 / 3,52464 = 10,42 \\Rightarrow 10$ tấm."
+    },
+    {
+      "id": "1203_p3_02",
+      "lessonId": "tong-hop",
+      "lessonName": "Tổng hợp Hữu cơ",
+      "level": "thong-hieu",
+      "q": "Cho các phát biểu sau:<br>a) Khi đun nóng chất béo với dung dịch $\\ce{NaOH}$ đặc, sau đó thêm dung dịch $\\ce{NaCl}$ bão hòa sẽ thấy lớp xà phòng nổi lên trên.<br>b) Có thể dùng nước nóng để giặt sạch quần áo dính vết dầu mỡ hiệu quả hơn nước lạnh vì dầu mỡ tan tốt trong nước nóng.<br>c) Nhỏ vài giọt dung dịch iodine vào mặt cắt củ khoai lang thấy xuất hiện màu xanh tím do khoai lang chứa nhiều tinh bột.<br>d) Khi nấu canh cua, hiện tượng gạch cua nổi lên từng mảng là do sự đông tụ protein dưới tác dụng của nhiệt độ.<br>e) Dùng giấm ăn có thể khử được mùi tanh của cá do acid trong giấm tác dụng với các amine có trong cá tạo muối không bay hơi.<br>f) Các đồ dùng làm từ nhựa bakelite (poly(phenol-formaldehyde)) có thể dễ dàng nấu chảy để tái chế nhiều lần.<br>Có bao nhiêu phát biểu đúng trong các phát biểu trên?",
+      "ans": "4",
+      "exp": "Các phát biểu đúng là: a, c, d, e (4 phát biểu). b sai vì dầu mỡ không tan trong nước nóng; f sai vì bakelite là nhựa nhiệt rắn không nóng chảy để tái chế."
+    },
+    {
+      "id": "1203_p3_03",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "thong-hieu",
+      "q": "Poly(vinyl chloride) (PVC) được điều chế từ khí ethylene theo sơ đồ chuyển hóa sau:<br>$$\\ce{CH2=CH2 ->[+Cl2] ClCH2-CH2Cl ->[500^\\circ C] CH2=CHCl ->[trùng hợp] PVC}$$<br>Giả sử hiệu suất của toàn bộ quá trình đạt 80%. Để sản xuất được 1 tấn PVC thì cần dùng bao nhiêu tấn ethylene? (Làm tròn kết quả đến hàng phần trăm)",
+      "ans": "0,56",
+      "exp": "$m_{\\ce{C2H4}} = 1 \\times \\frac{28}{62,5 \\times 0,8} = 0,56$ tấn."
+    }
+  ]
+}
     
 ]
 }
