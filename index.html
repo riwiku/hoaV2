@@ -1733,19 +1733,21 @@ const DEFAULT_GITHUB_REPO = 'hoaV2';
 const DEFAULT_GITHUB_PATH = 'data';
 
     // Chuyển đổi đường dẫn ảnh tương đối (VD: "images/este.png", "./data/img/1.png") sang raw.githubusercontent.com
-    function resolveMediaUrl(src) {
-      if (!src || typeof src !== 'string') return '';
-      const trimmed = src.trim();
-      if (!trimmed) return '';
-      if (/^(https?:\/\/|data:|blob:)/i.test(trimmed)) return trimmed;
+    function resolveMediaUrl(src, subFolder = 'bank') {
+  if (!src || typeof src !== 'string') return '';
+  const trimmed = src.trim();
+  if (!trimmed) return '';
+  if (/^(https?:\/\/|data:|blob:)/i.test(trimmed)) return trimmed;
 
-      const rawUrl = localStorage.getItem('chem12_github_url') || '';
-      const repoInfo = parseGithubRepoConfig(rawUrl);
-      const branch = repoInfo.branch || 'main';
-      const cleanRel = trimmed.replace(/^\.?\//, '');
-      const basePath = cleanRel.startsWith(`${repoInfo.path}/`) ? cleanRel : `${repoInfo.path}/${cleanRel}`;
-      return `https://raw.githubusercontent.com/${repoInfo.owner}/${repoInfo.repo}/${branch}/${basePath}`;
-    }
+  const rawUrl = localStorage.getItem('chem12_github_url') || '';
+  const repoInfo = parseGithubRepoConfig(rawUrl);
+  const branch = repoInfo.branch || 'main';
+  const cleanRel = trimmed.replace(/^\.?\//, '');
+  const basePath = cleanRel.startsWith(`${repoInfo.path}/`)
+    ? cleanRel
+    : `${repoInfo.path}/${subFolder ? subFolder + '/' : ''}${cleanRel}`;
+  return `https://raw.githubusercontent.com/${repoInfo.owner}/${repoInfo.repo}/${branch}/${basePath}`;
+}
 
     // Chuẩn hóa HTML nội dung (tự động cập nhật src cho thẻ <img> tương đối nếu nhúng trong chuỗi HTML)
     function normalizeRichHtml(htmlStr) {
@@ -2037,17 +2039,16 @@ const DEFAULT_GITHUB_PATH = 'data';
               if (loadedE.length) { appData.exams = loadedE; localStorage.setItem('chem12_cache_exams', JSON.stringify(loadedE)); okCount++; }
             }
             if (Array.isArray(manifest.bankFiles)) {
-              const loadedB = [];
-              for (const f of manifest.bankFiles) {
-                const r = await fetch(`${localBase}/${f.replace(/^\/+/, '')}${bust}`);
-                if (r.ok) {
-                  const d = await r.json();
-                  if (Array.isArray(d)) loadedB.push(...d);
-                  else if (Array.isArray(d.questions)) loadedB.push(...d.questions);
-                }
-              }
-              if (loadedB.length) { appData.bank = loadedB; localStorage.setItem('chem12_cache_bank', JSON.stringify(loadedB)); okCount++; }
-            }
+  const loadedB = [];
+  for (const f of manifest.bankFiles) {
+    const r = await fetch(`${localBase}/${f.replace(/^\/+/, '')}${bust}`);
+    if (r.ok) {
+      const d = await r.json();
+      loadedB.push(...extractQuestionsFromBankPayload(d));
+    }
+  }
+  if (loadedB.length) { appData.bank = loadedB; localStorage.setItem('chem12_cache_bank', JSON.stringify(loadedB)); okCount++; }
+}
           }
         } catch (e) {}
       }
@@ -4131,7 +4132,7 @@ function shufflePart1Options(q) {
       const st = collectBoxFormStyle();
       const all = JSON.parse(localStorage.getItem('chem12_box_styles') || '{}');
       const ids = Array.from(document.querySelectorAll('[data-box-id]')).map(el => el.getAttribute('data-box-id'));
-      const uniqueIds = [...new Set(ids)];
+      const uniqueIds = [...new Set(ids)];  
 
       for (const id of uniqueIds) {
         all[id] = { ...st };
