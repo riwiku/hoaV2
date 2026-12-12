@@ -62,7 +62,7 @@
         {
           "heading": "2. Amino acid và Tính điện di",
           "content": "• Các amino acid thường gặp: <b>Glycine</b> ($\\ce{H2N-CH2-COOH}$, $M=75$, $pI=6,0$), <b>Alanine</b> ($\\ce{CH3-CH(NH2)-COOH}$, $M=89$, $pI=6,0$), <b>Valine</b> ($\\ce{(CH3)2CH-CH(NH2)-COOH}$, $M=117$), <b>Glutamic acid</b> ($\\ce{HOOC-CH2-CH2-CH(NH2)-COOH}$, $M=147$, $pI=3,2$, làm quỳ tím hóa đỏ), <b>Lysine</b> ($\\ce{H2N-[CH2]4-CH(NH2)-COOH}$, $M=146$, $pI=9,7$, làm quỳ tím hóa xanh).<br>• <b>Tính điện di:</b> Tại $pH = 6,0$: Gly/Ala tồn tại dạng ion lưỡng cực (đứng yên); Glutamic acid ($pI = 3,2 < 6$) tích điện âm nên di chuyển về <b>cực dương (+)</b>; Lysine ($pI = 9,7 > 6$) tích điện dương nên di chuyển về <b>cực âm (–)</b>.",
-          "image": "images/img_050.png"
+          
         },
         {
           "heading": "3. Peptide và Protein",
