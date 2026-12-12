@@ -1967,15 +1967,17 @@ const DEFAULT_GITHUB_PATH = 'data';
           fetchGithubFolderJsonItems(repoInfo, 'bank', bust)
         ]);
 
-        if (Array.isArray(bankPayloads)) {
-  const mergedBank = [];
-  bankPayloads.forEach(d => {
-    mergedBank.push(...extractQuestionsFromBankPayload(d));
-  });
-  appData.bank = mergedBank;
-  localStorage.setItem('chem12_cache_bank', JSON.stringify(mergedBank));
-  okCount++;
-}
+        if (Array.isArray(theoryPayloads)) {
+          const mergedTheory = [];
+          theoryPayloads.forEach(d => {
+            if (Array.isArray(d)) mergedTheory.push(...d);
+            else if (Array.isArray(d.lessons)) mergedTheory.push(...d.lessons);
+            else if (d && d.id) mergedTheory.push(d);
+          });
+          appData.theory = mergedTheory;
+          localStorage.setItem('chem12_cache_theory', JSON.stringify(mergedTheory));
+          okCount++;
+        }
 
         if (Array.isArray(examPayloads)) {
           const mergedExams = [];
@@ -1992,8 +1994,7 @@ const DEFAULT_GITHUB_PATH = 'data';
         if (Array.isArray(bankPayloads)) {
           const mergedBank = [];
           bankPayloads.forEach(d => {
-            if (Array.isArray(d)) mergedBank.push(...d);
-            else if (Array.isArray(d.questions)) mergedBank.push(...d.questions);
+            mergedBank.push(...extractQuestionsFromBankPayload(d));
           });
           appData.bank = mergedBank;
           localStorage.setItem('chem12_cache_bank', JSON.stringify(mergedBank));
