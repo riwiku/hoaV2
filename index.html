@@ -1732,29 +1732,46 @@ function extractQuestionsFromBankPayload(d) {
 const DEFAULT_GITHUB_REPO = 'hoaV2';
 const DEFAULT_GITHUB_PATH = 'data';
 
-    // Chuyển đổi đường dẫn ảnh tương đối (VD: "images/este.png", "./data/img/1.png") sang raw.githubusercontent.com
-    function resolveMediaUrl(src, subFolder = 'bank') {
-  if (!src || typeof src !== 'string') return '';
-  const trimmed = src.trim();
-  if (!trimmed) return '';
-  if (/^(https?:\/\/|data:|blob:)/i.test(trimmed)) return trimmed;
+    // Chuyển đổi mọi đường dẫn ảnh tương đối về thẳng thư mục data/images/ trên GitHub
+    function resolveMediaUrl(src, subFolder = '') {
+      if (!src || typeof src !== 'string') return '';
+      const trimmed = src.trim();
+      if (!trimmed) return '';
+      if (/^(https?:\/\/|data:|blob:)/i.test(trimmed)) return trimmed;
 
-  const rawUrl = localStorage.getItem('chem12_github_url') || '';
-  const repoInfo = parseGithubRepoConfig(rawUrl);
-  const branch = repoInfo.branch || 'main';
-  const cleanRel = trimmed.replace(/^\.?\//, '');
-  const basePath = cleanRel.startsWith(`${repoInfo.path}/`)
-    ? cleanRel
-    : `${repoInfo.path}/${subFolder ? subFolder + '/' : ''}${cleanRel}`;
-  return `https://raw.githubusercontent.com/${repoInfo.owner}/${repoInfo.repo}/${branch}/${basePath}`;
-}
+      const rawUrl = localStorage.getItem('chem12_github_url') || '';
+      const repoInfo = parseGithubRepoConfig(rawUrl);
+      const branch = repoInfo.branch || 'main';
+
+      // Loại bỏ các tiền tố thừa như ./, ../, data/, bank/, exams/, theory/
+      let cleanRel = trimmed
+        .replace(/^(\.\.\/|\.\/|\/)+/, '')
+        .replace(/^(data\/)?(bank|exams|theory)\//i, '')
+        .replace(/^data\//i, '');
+
+      const basePath = `${repoInfo.path}/${subFolder ? subFolder + '/' : ''}${cleanRel}`;
+      return `https://raw.githubusercontent.com/${repoInfo.owner}/${repoInfo.repo}/${branch}/${basePath}`;
+    }
+
+    // Dự phòng nếu ảnh nằm ở thư mục con khác: tự động lấy tên file và tìm trong data/images/
+    function handleMediaImgError(imgEl) {
+      if (!imgEl || imgEl.dataset.retried) return;
+      imgEl.dataset.retried = '1';
+      const rawUrl = localStorage.getItem('chem12_github_url') || '';
+      const repoInfo = parseGithubRepoConfig(rawUrl);
+      const branch = repoInfo.branch || 'main';
+      const fileName = imgEl.src.split('/').pop().split('?')[0];
+      if (fileName) {
+        imgEl.src = `https://raw.githubusercontent.com/${repoInfo.owner}/${repoInfo.repo}/${branch}/${repoInfo.path}/images/${fileName}`;
+      }
+    }
 
     // Chuẩn hóa HTML nội dung (tự động cập nhật src cho thẻ <img> tương đối nếu nhúng trong chuỗi HTML)
     function normalizeRichHtml(htmlStr) {
       if (!htmlStr || typeof htmlStr !== 'string') return '';
       return htmlStr.replace(/<img\b([^>]*?)\bsrc=["']([^"']+)["']([^>]*)>/gi, (match, pre, src, post) => {
         const resolved = resolveMediaUrl(src);
-        return `<img${pre}src="${resolved}"${post} onclick="openImageViewer(this.src, this.alt || '')" class="chem-media-img">`;
+        return `<img${pre}src="${resolved}"${post} onerror="handleMediaImgError(this)" onclick="openImageViewer(this.src, this.alt || '')" class="chem-media-img">`;
       });
     }
 
@@ -1762,12 +1779,12 @@ const DEFAULT_GITHUB_PATH = 'data';
     function renderMediaGallery(imgField, altText = 'Hình minh họa') {
       if (!imgField) return '';
       const list = Array.isArray(imgField) ? imgField : [imgField];
-      const valid = list.map(resolveMediaUrl).filter(Boolean);
+      const valid = list.map(src => resolveMediaUrl(src)).filter(Boolean);
       if (!valid.length) return '';
       return `
         <div class="flex flex-wrap gap-2 pt-1">
           ${valid.map(url => `
-            <img src="${url}" alt="${altText}" loading="lazy" onclick="openImageViewer(this.src, '${altText.replace(/'/g, "\\'")}')" class="chem-media-img" />
+            <img src="${url}" alt="${altText}" loading="lazy" onerror="handleMediaImgError(this)" onclick="openImageViewer(this.src, '${altText.replace(/'/g, "\\'")}')" class="chem-media-img" />
           `).join('')}
         </div>`;
     }
