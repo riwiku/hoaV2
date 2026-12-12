@@ -2,6 +2,309 @@
   "type": "exams",
   "exams": [
     {
+      "id": "de-ck1-hoa12-1201",
+      "title": "Đề Kiểm Tra Cuối Kì 1 Hóa Học 12 (2026 - 2027) • Mã đề 1201",
+      "part1": [
+        {
+          "id": "1201-p1-1",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "nhan-biet",
+          "q": "Polymer nào dưới đây được điều chế bằng phản ứng trùng hợp?",
+          "options": ["Tơ nitron.", "Tơ nylon-6,6.", "Tinh bột.", "Nhựa PPF."],
+          "ans": 0,
+          "exp": "Tơ nitron (olon) được điều chế bằng phản ứng trùng hợp vinyl cyanide ($\\ce{CH2=CH-CN}$). Tơ nylon-6,6 và nhựa PPF điều chế bằng trùng ngưng; tinh bột là polymer thiên nhiên."
+        },
+        {
+          "id": "1201-p1-2",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amine",
+          "level": "nhan-biet",
+          "q": "Chất nào sau đây là amine bậc II?",
+          "options": ["$\\ce{(CH3)3N}$.", "$\\ce{CH3NH2}$.", "$\\ce{(CH3)2NH}$.", "$\\ce{C6H5NH2}$."],
+          "ans": 2,
+          "exp": "$\\ce{(CH3)2NH}$ (dimethylamine) có 2 gốc hydrocarbon liên kết trực tiếp với nguyên tử nitrogen nên là amine bậc II."
+        },
+        {
+          "id": "1201-p1-3",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Peptide & Protein",
+          "level": "thong-hieu",
+          "q": "Thuốc thử được dùng để phân biệt Ala - Ala - Gly với Gly - Ala là",
+          "options": ["dung dịch $\\ce{NaOH}$.", "dung dịch $\\ce{HCl}$.", "dung dịch $\\ce{NaCl}$.", "$\\ce{Cu(OH)2}$."],
+          "ans": 3,
+          "exp": "Tripeptide Ala-Ala-Gly có 2 liên kết peptide nên phản ứng màu biuret với $\\ce{Cu(OH)2}$ trong môi trường kiềm tạo phức màu tím; dipeptide Gly-Ala không có phản ứng này."
+        },
+        {
+          "id": "1201-p1-4",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "nhan-biet",
+          "q": "Sức điện động chuẩn của pin điện hóa được xác định:",
+          "options": [
+            "$E_{\\text{pin}} = E_{(+)} - E_{(-)}$.",
+            "$E_{\\text{pin}} = E_{(-)} - E_{(+)}$.",
+            "$E_{\\text{pin}} = E_{\\text{(anode)}} - E_{\\text{(cathode)}}$.",
+            "$E_{\\text{pin}} = E_{(+)} + E_{(-)}$."
+          ],
+          "ans": 0,
+          "exp": "Sức điện động chuẩn của pin bằng thế điện cực chuẩn của cực dương (cathode) trừ thế điện cực chuẩn của cực âm (anode): $E^\\circ_{\\text{pin}} = E^\\circ_{(+)} - E^\\circ_{(-)}$."
+        },
+        {
+          "id": "1201-p1-5",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amine & Amino acid",
+          "level": "thong-hieu",
+          "q": "Cho các chất: aniline, phenylammonium chloride, alanine, Gly-Ala. Số chất phản ứng được với $\\ce{NaOH}$ trong dung dịch là",
+          "options": ["2.", "1.", "4.", "3."],
+          "ans": 3,
+          "exp": "Có 3 chất phản ứng được với $\\ce{NaOH}$: phenylammonium chloride ($\\ce{C6H5NH3Cl}$), alanine ($\\ce{CH3CH(NH2)COOH}$) và dipeptide Gly-Ala. Aniline không phản ứng với $\\ce{NaOH}$."
+        },
+        {
+          "id": "1201-p1-6",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "thong-hieu",
+          "q": "Trong phản ứng với các chất hoặc cặp chất dưới đây, phản ứng nào giữ nguyên mạch polymer?",
+          "options": [
+            "Nylon-6 + $\\ce{H2O}$ ($\\ce{H+}, t^\\circ$)",
+            "Polystyrene $\\xrightarrow{300^\\circ\\text{C}}$",
+            "Cao su buna + $\\ce{HCl}$ ($t^\\circ$)",
+            "Tinh bột + $\\ce{H2O}$ ($\\ce{H+}, t^\\circ$)"
+          ],
+          "ans": 2,
+          "exp": "Cao su buna cộng $\\ce{HCl}$ vào liên kết đôi $\\ce{C=C}$ mà không làm đứt gãy mạch chính của polymer nên thuộc loại phản ứng giữ nguyên mạch."
+        },
+        {
+          "id": "1201-p1-7",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amino acid",
+          "level": "nhan-biet",
+          "q": "Amino acid X có phân tử khối bằng 147. Tên gọi của X là",
+          "options": ["alanine.", "glycine.", "lysine.", "glutamic acid."],
+          "ans": 3,
+          "exp": "Glutamic acid ($\\ce{HOOC-CH2-CH2-CH(NH2)-COOH}$, $\\ce{C5H9NO4}$) có $M = 147$. (Gly = 75, Ala = 89, Lys = 146)."
+        },
+        {
+          "id": "1201-p1-8",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "nhan-biet",
+          "q": "Hợp chất đường chiếm thành phần chủ yếu trong cây mía, hoa thốt nốt và củ cải đường là",
+          "options": ["glucose.", "saccharose.", "tinh bột.", "fructose."],
+          "ans": 1,
+          "exp": "Saccharose ($\\ce{C12H22O11}$) là loại đường phổ biến nhất trong cây mía, củ cải đường và hoa thốt nốt."
+        },
+        {
+          "id": "1201-p1-9",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amino acid",
+          "level": "thong-hieu",
+          "q": "Thuốc thử được dùng để phân biệt 3 ống nghiệm đựng 3 dung dịch riêng biệt Lysine, Alanine, Glutamic acid là",
+          "options": ["quỳ tím.", "$\\ce{Cu(OH)2}$.", "dung dịch $\\ce{NaOH}$.", "dung dịch $\\ce{NaCl}$."],
+          "ans": 0,
+          "exp": "Dùng quỳ tím: Lysine làm quỳ hóa xanh (2 nhóm $-\\ce{NH2}$, 1 nhóm $-\\ce{COOH}$), Alanine không đổi màu quỳ, Glutamic acid làm quỳ hóa đỏ (2 nhóm $-\\ce{COOH}$, 1 nhóm $-\\ce{NH2}$)."
+        },
+        {
+          "id": "1201-p1-10",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Peptide & Protein",
+          "level": "nhan-biet",
+          "q": "Amino acid đầu N của phân tử tetrapeptide Val-Ala-Lys-Gly là",
+          "options": ["Lysine.", "Glycine.", "Valine.", "Alanine."],
+          "ans": 2,
+          "exp": "Theo quy ước, amino acid đầu N (còn nhóm $-\\ce{NH2}$) viết ở bên trái cùng của chuỗi peptide $\\Rightarrow$ Valine (Val)."
+        },
+        {
+          "id": "1201-p1-11",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Ester – Lipid",
+          "level": "nhan-biet",
+          "q": "Chất nào sau đây là ester?",
+          "options": ["$\\ce{HCOOC2H5}$.", "$\\ce{CH3OH}$.", "$\\ce{HCOOH}$.", "$\\ce{CH3CHO}$."],
+          "ans": 0,
+          "exp": "$\\ce{HCOOC2H5}$ (ethyl formate) có nhóm chức ester $-\\ce{COO}-$."
+        },
+        {
+          "id": "1201-p1-12",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Peptide & Protein",
+          "level": "thong-hieu",
+          "q": "Để thử tính chất hóa học của protein một học sinh có làm một số thí nghiệm, kết quả của thí nghiệm nào sau đây không chính xác?",
+          "options": [
+            "Đốt cháy một mẫu lòng trắng trứng thấy xuất hiện mùi khét như mùi tóc cháy.",
+            "Trộn lẫn lòng trắng trứng, dung dịch $\\ce{NaOH}$ và một ít $\\ce{CuSO4}$ thấy xuất hiện màu đỏ gạch đặc trưng.",
+            "Nhỏ vài giọt nitric acid đặc vào dung dịch lòng trắng trứng thấy kết tủa màu vàng.",
+            "Đun nóng dung dịch lòng trắng trứng thấy hiện tượng đông tụ lại, tách ra khỏi dung dịch."
+          ],
+          "ans": 1,
+          "exp": "Lòng trắng trứng (protein) tác dụng với $\\ce{Cu(OH)2}$ trong môi trường kiềm tạo phức chất <b>màu tím</b> đặc trưng (phản ứng biuret), không phải màu đỏ gạch."
+        },
+        {
+          "id": "1201-p1-13",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "thong-hieu",
+          "q": "Khi pin Galvani $\\ce{Zn-Cu}$ hoạt động thì",
+          "options": [
+            "$\\ce{Zn}$ đóng vai trò cực âm, $\\ce{Cu}$ đóng vai trò cực dương.",
+            "dòng electron chạy từ $\\ce{Cu}$ sang $\\ce{Zn}$.",
+            "ở điện cực dương, cathode xảy ra quá trình oxi hóa $\\ce{Cu}$.",
+            "ở điện cực âm, anode xảy ra quá trình khử $\\ce{Zn}$."
+          ],
+          "ans": 0,
+          "exp": "$\\ce{Zn}$ có tính khử mạnh hơn $\\ce{Cu}$ nên $\\ce{Zn}$ đóng vai trò cực âm (anode, xảy ra sự oxi hóa $\\ce{Zn}$), $\\ce{Cu}$ là cực dương (cathode, xảy ra sự khử $\\ce{Cu^{2+}}$), dòng electron chạy từ $\\ce{Zn}$ sang $\\ce{Cu}$."
+        },
+        {
+          "id": "1201-p1-14",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "nhan-biet",
+          "q": "PP là polymer có nhiều ứng dụng rộng rãi (áo mưa, khăn trải bàn, túi ni-lông). Có thể điều chế PP bằng phản ứng trùng hợp monomer nào sau đây?",
+          "options": ["$\\ce{CH2=CHCl}$.", "$\\ce{CH2=CH2}$.", "$\\ce{CH2=CHCH3}$.", "$\\ce{CH3CH2CH3}$."],
+          "ans": 2,
+          "exp": "PP (polypropylene) được điều chế từ phản ứng trùng hợp propylene ($\\ce{CH2=CH-CH3}$)."
+        },
+        {
+          "id": "1201-p1-15",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Peptide & Protein",
+          "level": "nhan-biet",
+          "q": "Cho tetrapeptide X: Gly-Ala-Gly-Val. Số liên kết peptide có trong X là",
+          "options": ["4.", "1.", "2.", "3."],
+          "ans": 3,
+          "exp": "Tetrapeptide gồm 4 gốc $\\alpha$-amino acid liên kết với nhau bởi $4 - 1 = 3$ liên kết peptide ($-\\ce{CO-NH}-$)."
+        },
+        {
+          "id": "1201-p1-16",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "nhan-biet",
+          "q": "Polymer X là chất dẻo trong suốt, có khả năng cho ánh sáng truyền qua tốt nên được dùng chế tạo thủy tinh hữu cơ plexiglas. Tên gọi của X là",
+          "options": [
+            "poly(vinyl chloride).",
+            "poly(methyl methacrylate).",
+            "polyethylene.",
+            "polypropylene."
+          ],
+          "ans": 1,
+          "exp": "Thủy tinh hữu cơ plexiglas được chế tạo từ poly(methyl methacrylate) (PMMA)."
+        },
+        {
+          "id": "1201-p1-17",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Ester – Lipid",
+          "level": "thong-hieu",
+          "q": "Ethyl acetate được dùng nhiều trong tách chiết (tách caffein khỏi cà phê), là do",
+          "options": [
+            "có mùi thơm, an toàn với người.",
+            "chất lỏng dễ bay hơi.",
+            "có nguồn gốc từ thiên nhiên.",
+            "hòa tan tốt trong các hợp chất hữu cơ."
+          ],
+          "ans": 1,
+          "exp": "Ethyl acetate có nhiệt độ sôi thấp ($77^\\circ\\text{C}$), là chất lỏng dễ bay hơi nên dễ dàng thu hồi dung môi sau khi chiết tách caffein."
+        },
+        {
+          "id": "1201-p1-18",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "van-dung",
+          "q": "Dung dịch glucose ($\\ce{C6H12O6}$) 5%, có khối lượng riêng là $1,02\\text{ g/mL}$, phản ứng oxi hoá 1 mol glucose tạo thành $\\ce{CO2(g)}$ và $\\ce{H2O(l)}$ tỏa ra nhiệt lượng là $2803,0\\text{ kJ}$. Một người bệnh được truyền một chai chứa $500\\text{ mL}$ dung dịch glucose 5%. Năng lượng tối đa từ phản ứng oxi hoá hoàn toàn glucose mà bệnh nhân đó có thể nhận được là",
+          "options": ["+397,09 kJ.", "-397,09 kJ.", "+416,02 kJ.", "-416,02 kJ."],
+          "ans": 0,
+          "exp": "$m_{\\text{dd}} = 500 \\times 1,02 = 510\\text{ g} \\Rightarrow m_{\\text{glucose}} = 510 \\times 5\\% = 25,5\\text{ g}$.<br>$n_{\\text{glucose}} = \\frac{25,5}{180} = \\frac{17}{120}\\text{ mol}$.<br>Năng lượng bệnh nhân nhận được: $Q = \\frac{17}{120} \\times 2803,0 \\approx 397,09\\text{ kJ}$."
+        }
+      ],
+      "part2": [
+        {
+          "id": "1201-p2-1",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "van-dung",
+          "q": "Cho bảng thế điện cực chuẩn ($E^\\circ$) của các cặp oxi hóa - khử: $\\ce{Zn^{2+}/Zn}$ ($-0,763\\text{ V}$); $\\ce{Fe^{2+}/Fe}$ ($-0,440\\text{ V}$); $\\ce{Cu^{2+}/Cu}$ ($+0,340\\text{ V}$); $\\ce{Fe^{3+}/Fe^{2+}}$ ($+0,771\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,799\\text{ V}$).",
+          "statements": [
+            { "text": "a) $\\ce{Zn}$ có tính khử mạnh nhất.", "ans": true, "level": "nhan-biet" },
+            { "text": "b) $E^\\circ_{\\text{(Zn-Cu)}} < E^\\circ_{\\text{(Fe-Cu)}}$ (V).", "ans": false, "level": "thong-hieu" },
+            { "text": "c) Ion $\\ce{Ag^+}$ có tính oxi hoá mạnh hơn ion $\\ce{Fe^{2+}}$.", "ans": true, "level": "thong-hieu" },
+            { "text": "d) Nhúng một thanh $\\ce{Zn}$ dư vào các dung dịch chứa các chất sau: $\\ce{Cu(NO3)2}$; $\\ce{Fe(NO3)3}$; $\\ce{AgNO3}$ có 4 phản ứng xảy ra.", "ans": true, "level": "van-dung" }
+          ],
+          "exp": "a) Đúng vì $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,763\\text{ V}$ nhỏ nhất.<br>b) Sai vì $E^\\circ(\\ce{Zn-Cu}) = 0,340 - (-0,763) = 1,103\\text{ V} > E^\\circ(\\ce{Fe-Cu}) = 0,340 - (-0,440) = 0,780\\text{ V}$.<br>c) Đúng vì $E^\\circ(\\ce{Ag^+/Ag}) = +0,799\\text{ V} > E^\\circ(\\ce{Fe^{2+}/Fe}) = -0,440\\text{ V}$.<br>d) Đúng: (1) $\\ce{Zn + Cu^{2+} -> Zn^{2+} + Cu}$; (2) $\\ce{Zn + 2Fe^{3+} -> Zn^{2+} + 2Fe^{2+}}$; (3) $\\ce{Zn + Fe^{2+} -> Zn^{2+} + Fe}$; (4) $\\ce{Zn + 2Ag^+ -> Zn^{2+} + 2Ag}$."
+        },
+        {
+          "id": "1201-p2-2",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amine & Amino acid",
+          "level": "van-dung",
+          "q": "Cho các chất sau: Lysine, Ethylamine, Valine, Alanine.",
+          "statements": [
+            { "text": "a) Các dung dịch Lysine, Valine, Alanine đều có tính lưỡng tính.", "ans": true, "level": "nhan-biet" },
+            { "text": "b) Valine là một amino acid thiết yếu. Dung dịch valine ($\\ce{C5H11NO2}$) làm đổi màu quỳ tím.", "ans": false, "level": "thong-hieu" },
+            { "text": "c) Cho từ từ dung dịch ethylamine vào ống nghiệm chứa dung dịch hỗn hợp acid $\\ce{HCl}$ và $\\ce{NaNO2}$ ở nhiệt độ thường, thu được ethanol.", "ans": true, "level": "thong-hieu" },
+            { "text": "d) Có 3 dung dịch làm quỳ tím hóa xanh.", "ans": false, "level": "thong-hieu" }
+          ],
+          "exp": "a) Đúng (đều là amino acid chứa nhóm $-\\ce{NH2}$ và $-\\ce{COOH}$).<br>b) Sai vì valine có 1 nhóm $-\\ce{NH2}$ và 1 nhóm $-\\ce{COOH}$ nên không làm đổi màu quỳ tím.<br>c) Đúng: $\\ce{C2H5NH2 + HONO -> C2H5OH + N2 + H2O}$.<br>d) Sai, chỉ có 2 chất làm quỳ hóa xanh là Lysine và Ethylamine."
+        },
+        {
+          "id": "1201-p2-3",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Ester & Polymer",
+          "level": "van-dung",
+          "q": "Cho ester X có công thức phân tử $\\ce{C5H8O2}$ (mạch hở) dùng để sản xuất thủy tinh hữu cơ.",
+          "statements": [
+            { "text": "a) X là methyl methacrylate có công thức cấu tạo là $\\ce{CH2=C(CH3)COOCH3}$.", "ans": true, "level": "nhan-biet" },
+            { "text": "b) X có khả năng làm mất màu nước bromine.", "ans": true, "level": "thong-hieu" },
+            { "text": "c) X thuộc loại ester no, đơn chức, mạch hở.", "ans": false, "level": "nhan-biet" },
+            { "text": "d) Từ 1 tấn X sản xuất được 800 kg thủy tinh hữu cơ, biết hiệu suất phản ứng trùng hợp đạt 80%.", "ans": true, "level": "van-dung" }
+          ],
+          "exp": "a) Đúng. b) Đúng vì phân tử có 1 liên kết đôi $\\ce{C=C}$. c) Sai vì X là ester không no (có 1 liên kết đôi $\\ce{C=C}$). d) Đúng vì phản ứng trùng hợp bảo toàn khối lượng: $m_{\\text{PMMA}} = 1000 \\times 80\\% = 800\\text{ kg}$."
+        },
+        {
+          "id": "1201-p2-4",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Protein",
+          "level": "thong-hieu",
+          "q": "Trong tự nhiên có các protein sau: keratin (có ở tóc, móng); tơ tằm; albumine (có trong lòng trắng trứng); hemoglobin (có trong máu).",
+          "statements": [
+            { "text": "a) Albumine; hemoglobin tan trong nước tạo thành dung dịch keo.", "ans": true, "level": "nhan-biet" },
+            { "text": "b) Các chất trên đều bị thuỷ phân trong môi trường acid hoặc môi trường kiềm.", "ans": true, "level": "thong-hieu" },
+            { "text": "c) Keratin tan được trong nước.", "ans": false, "level": "nhan-biet" },
+            { "text": "d) Albumine (lòng trắng trứng) có phản ứng với $\\ce{Cu(OH)2}$ trong dung dịch $\\ce{NaOH}$ cho màu xanh lam.", "ans": false, "level": "thong-hieu" }
+          ],
+          "exp": "a) Đúng (protein hình cầu tan trong nước tạo dung dịch keo).<br>b) Đúng.<br>c) Sai (keratin là protein hình sợi, không tan trong nước).<br>d) Sai (cho phức chất <b>màu tím</b> đặc trưng, không phải xanh lam)."
+        }
+      ],
+      "part3": [
+        {
+          "id": "1201-p3-1",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "van-dung",
+          "q": "Cho bảng thế điện cực chuẩn: $\\ce{Al^{3+}/Al}$ ($-1,676\\text{ V}$); $\\ce{Zn^{2+}/Zn}$ ($-0,763\\text{ V}$); $\\ce{Fe^{2+}/Fe}$ ($-0,440\\text{ V}$); $\\ce{Cu^{2+}/Cu}$ ($+0,340\\text{ V}$); $\\ce{Fe^{3+}/Fe^{2+}}$ ($+0,770\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,799\\text{ V}$).<br>Xét các phản ứng sau ở điều kiện chuẩn:<br>(1) $\\ce{Cu + Fe^{2+} ->}$<br>(2) $\\ce{Al + Cu^{2+} ->}$<br>(3) $\\ce{Zn + Cu^{2+} ->}$<br>(4) $\\ce{Al^{3+} + Zn ->}$<br>(5) $\\ce{Fe + Cu^{2+} ->}$<br>(6) $\\ce{Fe^{2+} + Ag^+ ->}$<br>Liệt kê các phản ứng có thể xảy ra theo thứ tự tăng dần (ví dụ: 125, 2356,...)?",
+          "ans": "2356",
+          "exp": "Áp dụng quy tắc alpha ($E^\\circ_{\\text{oxi hóa}} > E^\\circ_{\\text{khử}}$):<br>(2) $E^\\circ(\\ce{Cu^{2+}/Cu}) > E^\\circ(\\ce{Al^{3+}/Al})$ (xảy ra).<br>(3) $E^\\circ(\\ce{Cu^{2+}/Cu}) > E^\\circ(\\ce{Zn^{2+}/Zn})$ (xảy ra).<br>(5) $E^\\circ(\\ce{Cu^{2+}/Cu}) > E^\\circ(\\ce{Fe^{2+}/Fe})$ (xảy ra).<br>(6) $E^\\circ(\\ce{Ag^+/Ag}) > E^\\circ(\\ce{Fe^{3+}/Fe^{2+}})$ (xảy ra).<br>Vậy các phản ứng xảy ra là <b>2356</b>."
+        },
+        {
+          "id": "1201-p3-2",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Chất béo",
+          "level": "van-dung",
+          "q": "Thủy phân hoàn toàn một triglyceride X bằng dung dịch $\\ce{NaOH}$, đun nóng, thu được hỗn hợp muối gồm sodium stearate, sodium palmitate (có tỉ lệ mol tương ứng $1:2$) và glycerol. Khối lượng mol phân tử của X là bao nhiêu?",
+          "ans": "834",
+          "exp": "X được tạo bởi 1 gốc stearic acid ($\\ce{C17H35COOH}$) và 2 gốc palmitic acid ($\\ce{C15H31COOH}$) với glycerol ($\\ce{C3H5(OH)3}$).<br>$M_X = 283 + 2 \\times 255 + 41 = 834\\text{ (g/mol)}$."
+        },
+        {
+          "id": "1201-p3-3",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "van-dung-cao",
+          "q": "Từ $10,125\\text{ kg}$ gạo có chứa $80\\%$ tinh bột, có thể sản xuất được bao nhiêu lít dung dịch ethanol (có độ cồn là $40^\\circ$ và khối lượng riêng của ethanol nguyên chất là $0,8\\text{ g/mL}$) nếu hiệu suất toàn bộ quá trình là $75\\%$. Biết độ cồn là thể tích (mL) của ethanol nguyên chất trong $100\\text{ mL}$ dung dịch ethanol. (Làm tròn kết quả đến hàng phần mười)",
+          "ans": "10.8",
+          "exp": "$m_{\\text{tinh bột}} = 10,125 \\times 80\\% = 8,1\\text{ kg}$.<br>$\\ce{(C6H10O5)_n ->[H=75\\%] 2nC2H5OH}$<br>$m_{\\text{C2H5OH}} = 8,1 \\times \\frac{92}{162} \\times 75\\% = 3,45\\text{ kg} = 3450\\text{ g}$.<br>$V_{\\text{C2H5OH nguyên chất}} = \\frac{3450}{0,8} = 4312,5\\text{ mL} = 4,3125\\text{ lít}$.<br>$V_{\\text{dd ethanol } 40^\\circ} = \\frac{4,3125 \\times 100}{40} = 10,78125\\text{ lít} \\approx 10,8\\text{ lít}$."
+        }
+      ]
+    },
+    {
   "id": "de-1202-tran-van-on",
   "title": "Đề Kiểm Tra Cuối Kì 1 • THPT Trần Văn Ơn (Mã đề 1202)",
   "part1": [
