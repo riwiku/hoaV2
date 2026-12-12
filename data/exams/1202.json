@@ -1,0 +1,329 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+  "id": "de-1202-tran-van-on",
+  "title": "Đề Kiểm Tra Cuối Kì 1 • THPT Trần Văn Ơn (Mã đề 1202)",
+  "part1": [
+    {
+      "id": "1202_p1_01",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "nhan-biet",
+      "q": "Xà phòng có thành phần chính là",
+      "options": [
+        "muối sodium hoặc potassium của các carboxylic acid.",
+        "muối sodium hoặc potassium của acid bất kì.",
+        "muối sodium hoặc potassium của các acid béo.",
+        "glycerol."
+      ],
+      "ans": 2,
+      "exp": "Xà phòng là hỗn hợp muối sodium hoặc potassium của các acid béo (như palmitic acid, stearic acid) kèm chất phụ gia."
+    },
+    {
+      "id": "1202_p1_02",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "nhan-biet",
+      "q": "Carbohydrate là những hợp chất hữu cơ tạp chức và thường có công thức chung là $\\ce{C_n(H2O)_m}$. Chất nào sau đây thuộc loại carbohydrate?",
+      "options": ["Triolein.", "Glycerol.", "Maltose.", "Lysine."],
+      "ans": 2,
+      "exp": "Maltose ($\\ce{C12H22O11}$) là disaccharide thuộc nhóm carbohydrate."
+    },
+    {
+      "id": "1202_p1_03",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "nhan-biet",
+      "q": "Amine nào sau đây tồn tại ở trạng thái lỏng trong điều kiện thường?",
+      "options": ["Aniline.", "Dimethylamine.", "Trimethylamine.", "Ethylamine."],
+      "ans": 0,
+      "exp": "Aniline ($\\ce{C6H5NH2}$) là chất lỏng không màu ở điều kiện thường; các amine nhỏ còn lại đều là chất khí."
+    },
+    {
+      "id": "1202_p1_04",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "thong-hieu",
+      "q": "Vật liệu polymer tổng hợp E có hình sợi dài, mảnh, dai, bền với nhiệt và giữ nhiệt tốt nên thường được dùng để dệt vải may quần áo ấm, vải bạt, mái hiên ngoài trời. Vật liệu E là",
+      "options": ["Bông.", "Tơ nitron.", "Tơ tằm.", "Tơ visco."],
+      "ans": 1,
+      "exp": "Tơ nitron (olon) là tơ tổng hợp bền nhiệt, giữ nhiệt tốt dùng may quần áo ấm."
+    },
+    {
+      "id": "1202_p1_05",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "thong-hieu",
+      "q": "Đậu nành là nguồn cung cấp protein thực vật dồi dào. Phân tích một mẫu đậu nành khô có khối lượng 500 gam, người ta thấy tổng hàm lượng protein chiếm khoảng 36% khối lượng. Trong đó, glycinin là protein chính, chiếm khoảng 40% khối lượng protein tổng số. Khối lượng glycinin có trong mẫu đậu nành trên là",
+      "options": ["180,0 gam.", "14,4 gam.", "72,0 gam.", "36,0 gam."],
+      "ans": 2,
+      "exp": "$m_{\\text{glycinin}} = 500 \\times 36\\% \\times 40\\% = 72,0\\text{ gam}$."
+    },
+    {
+      "id": "1202_p1_06",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "nhan-biet",
+      "q": "Cho các tơ sau: visco, cellulose acetate, nylon-6, nylon-6,6, nylon-7. Số tơ nhân tạo (bán tổng hợp) là",
+      "options": ["1.", "2.", "4.", "3."],
+      "ans": 1,
+      "exp": "Có 2 tơ bán tổng hợp là tơ visco và tơ cellulose acetate."
+    },
+    {
+      "id": "1202_p1_07",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "nhan-biet",
+      "q": "Benzyl acetate là một ester có mùi thơm của hoa nhài. Công thức của benzyl acetate là",
+      "image": "images/img_001.jpeg",
+      "options": [
+        "$\\ce{CH3-COO-C6H5}$",
+        "$\\ce{C6H5-COO-CH3}$",
+        "$\\ce{C6H5-CH2-COO-CH3}$",
+        "$\\ce{CH3-COO-CH2-C6H5}$"
+      ],
+      "ans": 3,
+      "exp": "Benzyl acetate tạo từ acetic acid và benzyl alcohol: $\\ce{CH3COOCH2C6H5}$."
+    },
+    {
+      "id": "1202_p1_08",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "nhan-biet",
+      "q": "Chất rắn không màu, dễ tan trong nước, kết tinh ở điều kiện thường là",
+      "options": ["$\\ce{C6H5NH2}$.", "$\\ce{H2NCH2COOH}$.", "$\\ce{CH3NH2}$.", "$\\ce{C2H5OH}$."],
+      "ans": 1,
+      "exp": "Glycine ($\\ce{H2NCH2COOH}$) là amino acid tồn tại ở dạng tinh thể rắn không màu, dễ tan trong nước."
+    },
+    {
+      "id": "1202_p1_09",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "nhan-biet",
+      "q": "PPF (poly(phenol formaldehyde)) là polymer có tính chất cách điện, cách nhiệt, được ứng dụng rộng rãi trong sản xuất các sản phẩm có độ cứng, chịu được nhiệt độ cao và chống cháy. Trong công nghiệp, PPF được điều chế bằng phản ứng trùng ngưng của hai chất nào sau đây?",
+      "options": [
+        "phenol và formaldehyde.",
+        "phenol và formic acid.",
+        "sodium phenolate và formaldehyde.",
+        "sodium phenolate và formic acid."
+      ],
+      "ans": 0,
+      "exp": "PPF được điều chế bằng phản ứng trùng ngưng phenol với formaldehyde."
+    },
+    {
+      "id": "1202_p1_10",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "thong-hieu",
+      "q": "Trong sơ đồ phản ứng sau:<br>(1) $\\text{Tinh bột} \\rightarrow \\text{glucose} \\rightarrow X + \\ce{CO2}$<br>(2) $X + \\ce{O2} \\xrightarrow{\\text{men giấm}} Y + \\ce{H2O}$<br>Các chất X, Y lần lượt là",
+      "options": [
+        "gluconic acid, acetic acid.",
+        "ethanol, carbon dioxide.",
+        "ethanol, acetic acid.",
+        "ethanol, sorbitol."
+      ],
+      "ans": 2,
+      "exp": "Lên men glucose thu được ethanol ($\\ce{C2H5OH}$); lên men giấm ethanol thu được acetic acid ($\\ce{CH3COOH}$)."
+    },
+    {
+      "id": "1202_p1_11",
+      "lessonId": "pin-dien-hoa",
+      "lessonName": "Pin điện hóa & Điện phân",
+      "level": "thong-hieu",
+      "q": "Cho một pin điện hóa được tạo bởi các cặp oxi hóa – khử $\\ce{Fe^{2+}/Fe}$ và $\\ce{Ag^+/Ag}$ ở điều kiện chuẩn. Quá trình xảy ra ở cực âm (anode) khi pin hoạt động là",
+      "options": [
+        "$\\ce{Fe -> Fe^{2+} + 2e}$",
+        "$\\ce{Fe^{2+} + 2e -> Fe}$",
+        "$\\ce{Ag^+ + 1e -> Ag}$",
+        "$\\ce{Ag -> Ag^+ + 1e}$"
+      ],
+      "ans": 0,
+      "exp": "Fe có tính khử mạnh hơn Ag nên đóng vai trò cực âm (anode), xảy ra quá trình oxi hóa $\\ce{Fe -> Fe^{2+} + 2e}$."
+    },
+    {
+      "id": "1202_p1_12",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "thong-hieu",
+      "q": "Phản ứng nào sau đây không xảy ra?",
+      "options": [
+        "$\\text{Glucose} + \\ce{AgNO3/NH3}$.",
+        "$\\text{Fructose} + \\ce{Cu(OH)2/OH^-}$.",
+        "$\\text{Saccharose} + \\ce{H2O} \\ (\\ce{H^+}, t^\\circ)$.",
+        "$\\text{Saccharose} + \\ce{Br2/H2O}$."
+      ],
+      "ans": 3,
+      "exp": "Saccharose không có nhóm $-\\text{CHO}$ và không chuyển hóa thành aldehyde nên không làm mất màu nước bromine."
+    },
+    {
+      "id": "1202_p1_13",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "nhan-biet",
+      "q": "Dung dịch làm quỳ tím chuyển sang màu xanh là",
+      "options": ["$\\ce{CH3NH2}$", "$\\ce{C6H5NH2}$", "$\\ce{CH3COOC2H5}$", "$\\ce{CH3COOH}$"],
+      "ans": 0,
+      "exp": "Methylamine ($\\ce{CH3NH2}$) có tính base mạnh hơn ammonia nên làm quỳ tím hóa xanh."
+    },
+    {
+      "id": "1202_p1_14",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "nhan-biet",
+      "q": "Tính chất vật lí chung của polymer là",
+      "options": [
+        "chất lỏng, không màu, không tan trong nước.",
+        "chất lỏng, không màu, tan tốt trong nước.",
+        "chất rắn, không bay hơi, dễ tan trong nước.",
+        "chất rắn, không bay hơi, không tan trong nước."
+      ],
+      "ans": 3,
+      "exp": "Hầu hết polymer là chất rắn, không bay hơi, không tan trong nước."
+    },
+    {
+      "id": "1202_p1_15",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "thong-hieu",
+      "q": "Phát biểu nào sau đây là sai?",
+      "options": [
+        "Cho $\\ce{Cu(OH)2}$ vào dung dịch lòng trắng trứng thấy xuất hiện màu vàng.",
+        "Dung dịch lysine làm xanh quỳ tím.",
+        "Aniline tác dụng với nước bromine tạo thành kết tủa trắng.",
+        "Dung dịch glycine không làm đổi màu quỳ tím."
+      ],
+      "ans": 0,
+      "exp": "Protein phản ứng màu biuret với $\\ce{Cu(OH)2}$ trong môi trường kiềm tạo dung dịch màu tím đặc trưng (màu vàng là phản ứng với $\\ce{HNO3}$ đặc)."
+    },
+    {
+      "id": "1202_p1_16",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "thong-hieu",
+      "q": "Cho các thí nghiệm sau:<br>• Saccharose + $\\ce{Cu(OH)2}$;<br>• Fructose + $\\ce{H2}$ ($\\text{Ni}, t^\\circ$);<br>• Fructose + dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$;<br>• Glucose + dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$;<br>• Saccharose + dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$.<br>Có bao nhiêu thí nghiệm có phản ứng hóa học xảy ra (với điều kiện, xúc tác thích hợp)?",
+      "options": ["5.", "3.", "2.", "4."],
+      "ans": 3,
+      "exp": "4 thí nghiệm đầu đều xảy ra phản ứng; chỉ có Saccharose không tham gia phản ứng tráng bạc."
+    },
+    {
+      "id": "1202_p1_17",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "van-dung",
+      "q": "Cho một loại chất béo còn chứa một lượng acid béo tự do ($\\ce{RCOOH}$). Người ta nấu 2,145 kg chất béo đó với một lượng vừa đủ dung dịch chứa 0,26 kg $\\ce{NaOH}$. Sau khi phản ứng xảy ra hoàn toàn thu được 0,184 kg glycerol. Khối lượng xà phòng thu được bằng bao nhiêu gam? Biết rằng trong loại xà phòng đó có chứa 72% khối lượng là muối sodium của các acid béo.",
+      "options": ["2212.", "3072.", "3162.", "2842."],
+      "ans": 1,
+      "exp": "$n_{\\text{glycerol}} = 184/92 = 2\\text{ mol}$; $n_{\\ce{NaOH}} = 260/40 = 6,5\\text{ mol} \\Rightarrow n_{\\text{acid tự do}} = 6,5 - 3\\times 2 = 0,5\\text{ mol} = n_{\\ce{H2O}}$.<br>Bảo toàn khối lượng: $m_{\\text{muối}} = 2145 + 260 - 184 - 0,5\\times 18 = 2212\\text{ g} \\Rightarrow m_{\\text{xà phòng}} = 2212 / 0,72 = 3072,22 \\approx 3072\\text{ g}$."
+    },
+    {
+      "id": "1202_p1_18",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "nhan-biet",
+      "q": "Alanine có công thức cấu tạo là",
+      "options": [
+        "$\\ce{CH3-CH(NH2)-COOH}$.",
+        "$\\ce{NH2-C2H4-COOH}$.",
+        "$\\ce{NH2-CH2-COOH}$.",
+        "$\\ce{C6H5-NH2}$."
+      ],
+      "ans": 0,
+      "exp": "Alanine là 2-aminopropanoic acid: $\\ce{CH3-CH(NH2)-COOH}$."
+    }
+  ],
+  "part2": [
+    {
+      "id": "1202_p2_01",
+      "lessonId": "pin-dien-hoa",
+      "lessonName": "Pin điện hóa & Điện phân",
+      "level": "thong-hieu",
+      "q": "Trong lĩnh vực kỹ thuật điện hóa và bảo vệ vật liệu, thế điện cực chuẩn ($E^\\circ$) là thông số quan trọng giúp dự đoán chiều phản ứng và tính toán sức điện động của pin. Cho bảng số liệu: $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,762\\text{ V}$; $E^\\circ(\\ce{Fe^{2+}/Fe}) = -0,440\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,340\\text{ V}$.",
+      "statements": [
+        { "text": "a) Phản ứng xảy ra trong pin điện hóa Zn – Cu là $\\ce{Zn(s) + Cu^{2+}(aq) -> Zn^{2+}(aq) + Cu(s)}$.", "ans": true, "level": "thong-hieu" },
+        { "text": "b) Ion $\\ce{Fe^{2+}}$ có tính oxi hoá mạnh hơn ion $\\ce{Cu^{2+}}$.", "ans": false, "level": "nhan-biet" },
+        { "text": "c) Trong số ba kim loại trên, Zn là kim loại có tính khử mạnh nhất.", "ans": true, "level": "nhan-biet" },
+        { "text": "d) Sức điện động chuẩn của pin điện hóa Zn – Cu có giá trị là 1,102 V.", "ans": true, "level": "thong-hieu" }
+      ],
+      "exp": "b) Sai vì $E^\\circ(\\ce{Fe^{2+}/Fe}) < E^\\circ(\\ce{Cu^{2+}/Cu})$ nên tính oxi hóa của $\\ce{Fe^{2+}}$ yếu hơn $\\ce{Cu^{2+}}$.<br>d) $E^\\circ_{\\text{pin}} = 0,340 - (-0,762) = 1,102\\text{ V}$."
+    },
+    {
+      "id": "1202_p2_02",
+      "lessonId": "este-lipit",
+      "lessonName": "Ester - Lipid",
+      "level": "van-dung",
+      "q": "Isopropyl formate là một ester có trong cà phê Arabica (còn gọi là cà phê chè).",
+      "statements": [
+        { "text": "a) Để thu được isopropyl formate tinh khiết hơn, người ta chưng cất để tách ester ra khỏi hỗn hợp phản ứng dựa trên sự khác biệt về nhiệt độ sôi.", "ans": true, "level": "thong-hieu" },
+        { "text": "b) Isopropyl formate là ester no, đơn chức, mạch hở.", "ans": true, "level": "nhan-biet" },
+        { "text": "c) Xà phòng hóa hoàn toàn 13,2 gam mẫu isopropyl formate thương mại bằng dung dịch $\\ce{NaOH}$ dư, thu được 7,8 gam isopropyl alcohol. Giả thiết các tạp chất trong mẫu không phản ứng với $\\ce{NaOH}$ để tạo ra alcohol, độ tinh khiết của mẫu ester này là 90%.", "ans": false, "level": "van-dung" },
+        { "text": "d) Công thức của isopropyl formate là $\\ce{HCOOCH(CH3)2}$.", "ans": true, "level": "nhan-biet" }
+      ],
+      "exp": "c) Sai: $n_{\\text{alcohol}} = 7,8 / 60 = 0,13\\text{ mol} \\Rightarrow m_{\\text{ester}} = 0,13 \\times 88 = 11,44\\text{ g} \\Rightarrow$ độ tinh khiết $= (11,44 / 13,2)\\times 100\\% = 86,67\\%$."
+    },
+    {
+      "id": "1202_p2_03",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "van-dung",
+      "q": "Tetrapeptide Ala-Gly-Glu-Val (B) là một peptide sinh học được ứng dụng làm hoạt chất dưỡng da trong mỹ phẩm.",
+      "statements": [
+        { "text": "a) Khi bị thủy phân hoàn toàn trong môi trường kiềm, 1 mol B phản ứng tối đa với 4 mol $\\ce{NaOH}$.", "ans": false, "level": "van-dung" },
+        { "text": "b) Amino acid đầu N của B là Ala.", "ans": true, "level": "nhan-biet" },
+        { "text": "c) Để nhận biết hoạt chất B trong serum, ta có thể dùng hỗn hợp dung dịch $\\ce{CuSO4}$ và $\\ce{NaOH}$ để tạo phản ứng màu tím đặc trưng.", "ans": true, "level": "thong-hieu" },
+        { "text": "d) Thuỷ phân không hoàn toàn B thu được tối đa 2 dipeptide và 2 tripeptide khác nhau.", "ans": false, "level": "thong-hieu" }
+      ],
+      "exp": "a) Sai: Glu có 2 nhóm $-\\text{COOH}$ nên 1 mol B phản ứng tối đa với $5\\text{ mol } \\ce{NaOH}$.<br>d) Sai: Thu được tối đa 3 dipeptide (Ala-Gly, Gly-Glu, Glu-Val) và 2 tripeptide (Ala-Gly-Glu, Gly-Glu-Val)."
+    },
+    {
+      "id": "1202_p2_04",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "thong-hieu",
+      "q": "Tơ capron là loại tơ polyamide bền, dai, được dùng dệt vải, làm lưới đánh cá.",
+      "statements": [
+        { "text": "a) Monomer dùng để điều chế tơ capron là caprolactam.", "ans": true, "level": "nhan-biet" },
+        { "text": "b) Một mẫu tơ capron có khối lượng mol phân tử trung bình là 11300 g/mol thì hệ số trùng hợp trung bình của mẫu tơ đó là 1000.", "ans": false, "level": "thong-hieu" },
+        { "text": "c) Phản ứng điều chế tơ capron từ caprolactam thuộc loại phản ứng trùng hợp.", "ans": true, "level": "nhan-biet" },
+        { "text": "d) Tơ capron bền trong cả môi trường acid và kiềm.", "ans": false, "level": "thong-hieu" }
+      ],
+      "exp": "b) Sai: Hệ số trùng hợp $n = 11300 / 113 = 100$.<br>d) Sai: Tơ polyamide có liên kết $-\\text{CO}-\\text{NH}-$ nên kém bền trong môi trường acid và kiềm."
+    }
+  ],
+  "part3": [
+    {
+      "id": "1202_p3_01",
+      "lessonId": "amine-aminoacid-protein",
+      "lessonName": "Amine - Amino acid - Protein",
+      "level": "van-dung-cao",
+      "q": "Thuốc Stalevo Novartis được sản xuất bởi Công ty Novartis – Thụy Sĩ, có thành phần chính là carbidopa, entacapone và levodopa. Thuốc Stalevo được bào chế dưới dạng viên nén, một hộp có 100 viên, mỗi viên chứa 150 mg levodopa; 37,5 mg carbidopa và 200 mg entacapone.<br>Levodopa (L-dopa) được tạo ra thông qua sinh tổng hợp gồm 4 giai đoạn từ L-tyrosin.<br>Với 50 kg L-tyrosin sẽ sản xuất được bao nhiêu hộp thuốc Stalevo nếu hiệu suất của quá trình tổng hợp là 80%?",
+      "images": [
+        "images/img_003.png",
+        "images/img_004.jpeg",
+        "images/img_005.png",
+        "images/img_006.jpeg"
+      ],
+      "ans": "2902",
+      "exp": "$M_{\\text{L-tyrosin}} = 181$, $M_{\\text{L-dopa}} = 197$.<br>$m_{\\text{L-dopa}} = 50 \\times \\frac{197}{181} \\times 0,8 = 43,5359\\text{ kg} = 43.535.911,6\\text{ mg}$.<br>Mỗi hộp chứa $100 \\times 150 = 15.000\\text{ mg}$ levodopa $\\Rightarrow \\text{Số hộp} = 43.535.911,6 / 15.000 = 2902,39 \\Rightarrow 2902$ hộp."
+    },
+    {
+      "id": "1202_p3_02",
+      "lessonId": "carbohydrate",
+      "lessonName": "Carbohydrate",
+      "level": "nhan-biet",
+      "q": "Glucose là một trong hai dạng monosaccharide phổ biến trong đời sống. Dưới đây là các dạng cấu tạo thường gặp của glucose.<br>Ở dạng mạch vòng, nhóm $-\\text{OH}$ hemiacetal của glucose ở vị trí C số mấy?",
+      "image": "images/img_007.jpeg",
+      "ans": "1",
+      "exp": "Nhóm $-\\text{OH}$ hemiacetal hình thành do nhóm $-\\text{OH}$ ở C5 cộng vào nhóm $-\\text{CH=O}$ ở C1 nên nằm tại vị trí carbon số 1."
+    },
+    {
+      "id": "1202_p3_03",
+      "lessonId": "polymer",
+      "lessonName": "Polymer",
+      "level": "van-dung",
+      "q": "Cao su lưu hóa (loại cao su được tạo thành khi cho cao su thiên nhiên tác dụng với lưu huỳnh) có khoảng 2,0% lưu huỳnh về khối lượng. Giả thiết rằng S đã thay thế cho H ở cầu methylene trong mạch cao su. Vậy khoảng bao nhiêu mắt xích isoprene có một cầu disulfur $-\\text{S}-\\text{S}-$? (Làm tròn kết quả đến hàng đơn vị)",
+      "ans": "46",
+      "exp": "Một cầu $-\\text{S}-\\text{S}-$ thay thế 2 nguyên tử H ở $n$ mắt xích isoprene ($\\ce{C5H8}$, $M = 68$):<br>$\\%m_{\\ce{S}} = \\frac{64}{68n - 2 + 64} = 0,02 \\Rightarrow 68n + 62 = 3200 \\Rightarrow n = 46,15 \\approx 46$."
+    }
+  ]
+}
