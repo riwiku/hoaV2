@@ -6,21 +6,22 @@
       "chapter": "Chương 1: Ester – Lipid",
       "title": "Bài 1 & 2: Ester – Lipid – Xà phòng và Chất giặt rửa",
       "summary": "Công thức chung, tính chất vật lí, phản ứng thủy phân thuận nghịch/xà phòng hóa và phân biệt xà phòng với chất giặt rửa tổng hợp.",
-      "image": "images/chuong1_so_do_ester_lipid.png",
+      "image": "images/img_040.jpeg",
       "blocks": [
         {
           "heading": "1. Khái niệm, danh pháp và tính chất vật lí của Ester",
           "content": "• Ester no, đơn chức, mạch hở có công thức phân tử chung: $\\ce{C_nH_{2n}O_2}$ ($n \\ge 2$).<br>• Một số ester có mùi thơm đặc trưng: <b>Isoamyl acetate</b> ($\\ce{CH3COOCH2CH2CH(CH3)2}$ - mùi chuối chín), <b>Benzyl acetate</b> ($\\ce{CH3COOCH2C6H5}$ - mùi hoa nhài), <b>Ethyl propionate</b> ($\\ce{C2H5COOC2H5}$ - mùi dứa chín), <b>Methyl butanoate</b> ($\\ce{C3H7COOCH3}$ - mùi táo).<br>• Các ester không tạo được liên kết hydrogen với nhau nên có nhiệt độ sôi thấp hơn alcohol và carboxylic acid có cùng phân tử khối, thường ít tan trong nước. <b>Ethyl acetate</b> được dùng tách chiết caffein khỏi cà phê do là chất lỏng dễ bay hơi, hòa tan tốt hợp chất hữu cơ và an toàn.",
-          "image": "images/chuong1_cong_thuc_khung_ester.png"
+          "image": "images/img_001.jpeg"
         },
         {
           "heading": "2. Tính chất hóa học đặc trưng của Ester",
-          "content": "• <b>Thủy phân trong môi trường acid (phản ứng thuận nghịch):</b><br>$$\\ce{RCOOR' + H2O <=>[H+, t^o] RCOOH + R'OH}$$<br>• <b>Thủy phân trong môi trường kiềm (phản ứng xà phòng hóa, 1 chiều):</b><br>$$\\ce{RCOOR' + NaOH ->[t^o] RCOONa + R'OH}$$<br>• <i>Lưu ý:</i> Aspirin ($\\ce{CH3COO-C6H4-COOH}$) là hợp chất tạp chức (chứa nhóm ester và carboxyl), thủy phân trong môi trường kiềm dư tạo 2 muối và nước."
+          "content": "• <b>Thủy phân trong môi trường acid (phản ứng thuận nghịch):</b><br>$$\\ce{RCOOR' + H2O <=>[H+, t^o] RCOOH + R'OH}$$<br>• <b>Thủy phân trong môi trường kiềm (phản ứng xà phòng hóa, 1 chiều):</b><br>$$\\ce{RCOOR' + NaOH ->[t^o] RCOONa + R'OH}$$<br>• <i>Lưu ý:</i> Aspirin ($\\ce{CH3COO-C6H4-COOH}$) là hợp chất tạp chức (chứa nhóm ester và carboxyl), thủy phân trong môi trường kiềm dư tạo 2 muối và nước.",
+          "image": "images/img_018.jpeg"
         },
         {
           "heading": "3. Chất béo (Triglyceride) – Xà phòng và Chất giặt rửa",
           "content": "• <b>Chất béo thường gặp:</b> Tristearin ($\\ce{(C17H35COO)3C3H5}$, $M = 890$), Tripalmitin ($\\ce{(C15H31COO)3C3H5}$, $M = 806$), Triolein ($\\ce{(C17H33COO)3C3H5}$, $M = 884$), Trilinolein ($\\ce{(C17H31COO)3C3H5}$, $M = 878$).<br>• <b>Acid béo omega-3:</b> Có liên kết đôi đầu tiên ở vị trí C số 3 tính từ đầu nhóm $-\\ce{CH3}$ (như $\\alpha$-linolenic acid, EPA, DHA).<br>• <b>Xà phòng:</b> Thành phần chính là muối sodium hoặc potassium của acid béo ($\\ce{C17H35COONa}$, $\\ce{C15H31COONa}$...). Giảm tác dụng giặt rửa trong nước cứng do tạo kết tủa với $\\ce{Ca^{2+}, Mg^{2+}}$.<br>• <b>Chất giặt rửa tổng hợp:</b> Muối sodium alkylsulfate ($\\ce{R-OSO3Na}$ như sodium laurylsulfate) hoặc sodium alkylbenzenesulfonate ($\\ce{R-C6H4-SO3Na}$). Dùng được với nước cứng.",
-          "image": "images/chuong1_cau_tao_chat_giat_rua.png"
+          "image": "images/img_048.png"
         }
       ]
     },
@@ -29,16 +30,16 @@
       "chapter": "Chương 2: Carbohydrate",
       "title": "Bài 3 & 4: Glucose, Fructose, Saccharose, Maltose, Tinh bột và Cellulose",
       "summary": "Cấu tạo dạng mạch hở/mạch vòng, tính chất polyalcohol, nhóm chức aldehyde/hemiketal và phản ứng thủy phân.",
-      "image": "images/chuong2_mach_vong_glucose_fructose.png",
+      "image": "images/img_007.jpeg",
       "blocks": [
         {
           "heading": "1. Monosaccharide: Glucose và Fructose (C6H12O6)",
-          "content": "• <b>Glucose</b> (có nhiều trong quả nho chín): Mạch hở có 5 nhóm $-\\ce{OH}$ và 1 nhóm $-\\ce{CHO}$. Mạch vòng 6 cạnh ($\\alpha$ và $\\beta$-glucose) có nhóm $-\\ce{OH}$ hemiacetal ở <b>C số 1</b>.<br>• <b>Fructose</b> (có nhiều trong mật ong): Mạch hở có 5 nhóm $-\\ce{OH}$ và 1 nhóm $-\\ce{CO}-$. Mạch vòng 5 cạnh có nhóm $-\\ce{OH}$ hemiketal ở <b>C số 2</b>.<br>• <b>Phản ứng phân biệt:</b> Cả hai đều hòa tan $\\ce{Cu(OH)2}$ tạo dung dịch xanh lam, tạo kết tủa đỏ gạch $\\ce{Cu2O}$ khi đun nóng, và tráng bạc với thuốc thử Tollens. Chỉ <b>Glucose làm mất màu nước bromine</b> (Fructose không phản ứng)."
+          "content": "• <b>Glucose</b> (có nhiều trong quả nho chín): Mạch hở có 5 nhóm $-\\ce{OH}$ và 1 nhóm $-\\ce{CHO}$. Mạch vòng 6 cạnh ($\\alpha$ và $\\beta$-glucose) có nhóm $-\\ce{OH}$ hemiacetal ở <b>C số 1</b>.<br>• <b>Fructose</b> (có nhiều trong mật ong): Mạch hở có 5 nhóm $-\\ce{OH}$ và 1 nhóm $-\\ce{CO}-$. Mạch vòng 5 cạnh có nhóm $-\\ce{OH}$ hemiketal ở <b>C số 2</b>.<br>• <b>Phản ứng phân biệt:</b> Cả hai đều hòa tan $\\ce{Cu(OH)2}$ tạo dung dịch xanh lam, tạo kết tủa đỏ gạch $\\ce{Cu2O}$ khi đun nóng, và tráng bạc với thuốc thử Tollens. Chỉ <b>Glucose làm mất màu nước bromine</b> (Fructose không phản ứng).",
+          "image": "images/img_015.jpeg"
         },
         {
           "heading": "2. Disaccharide: Saccharose và Maltose (C12H22O11)",
-          "content": "• <b>Saccharose</b> (đường mía, củ cải đường, hoa thốt nốt): Tạo bởi 1 gốc $\\alpha$-glucose và 1 gốc $\\beta$-fructose qua liên kết $\\alpha$-1,2-glycoside. Không còn nhóm $-\\ce{OH}$ hemiacetal tự do nên <b>không có tính khử</b> (không tráng bạc, không mất màu nước $\\ce{Br2}$). Thủy phân thu được glucose và fructose.<br>• <b>Maltose</b> (đường mạch nha): Tạo bởi 2 gốc $\\alpha$-glucose qua liên kết $\\alpha$-1,4-glycoside, còn nhóm $-\\ce{OH}$ hemiacetal nên có phản ứng tráng bạc.",
-          "image": "images/chuong2_cau_tao_saccharose_maltose.png"
+          "content": "• <b>Saccharose</b> (đường mía, củ cải đường, hoa thốt nốt): Tạo bởi 1 gốc $\\alpha$-glucose và 1 gốc $\\beta$-fructose qua liên kết $\\alpha$-1,2-glycoside. Không còn nhóm $-\\ce{OH}$ hemiacetal tự do nên <b>không có tính khử</b> (không tráng bạc, không mất màu nước $\\ce{Br2}$). Thủy phân thu được glucose và fructose.<br>• <b>Maltose</b> (đường mạch nha): Tạo bởi 2 gốc $\\alpha$-glucose qua liên kết $\\alpha$-1,4-glycoside, còn nhóm $-\\ce{OH}$ hemiacetal nên có phản ứng tráng bạc."
         },
         {
           "heading": "3. Polysaccharide: Tinh bột và Cellulose (C6H10O5)n",
@@ -51,19 +52,22 @@
       "chapter": "Chương 3: Hợp chất chứa Nitrogen",
       "title": "Bài 5, 6 & 7: Amine – Amino acid – Peptide và Protein",
       "summary": "Bậc amine, tính base, tính lưỡng tính, điện di amino acid, phản ứng màu biuret và tính chất của protein.",
-      "image": "images/chuong3_dien_di_amino_acid.png",
+      "image": "images/img_017.jpeg",
       "blocks": [
         {
           "heading": "1. Amine",
-          "content": "• <b>Phân loại bậc amine:</b> Bậc I ($\\ce{R-NH2}$ như $\\ce{CH3NH2}$, $\\ce{C6H5NH2}$), bậc II ($\\ce{R-NH-R'}$ như $\\ce{(CH3)2NH}$), bậc III ($\\ce{R3N}$ như $\\ce{(CH3)3N}$). Số đồng phân amine bậc I của $\\ce{C4H11N}$ là <b>4</b>.<br>• <b>Trạng thái & Tính base:</b> Methylamine, dimethylamine, trimethylamine, ethylamine là chất khí mùi khai, tan tốt trong nước, làm quỳ tím hóa xanh. <b>Aniline</b> ($\\ce{C6H5NH2}$) là chất lỏng, ít tan trong nước, không làm đổi màu quỳ tím, tác dụng với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline ($\\ce{C6H4Br3N}$).<br>• <b>Phản ứng với $\\ce{HNO2}$:</b> Alkylamine bậc I (như ethylamine) tác dụng $\\ce{HCl + NaNO2}$ tạo alcohol ($\\ce{C2H5OH}$) và khí $\\ce{N2}$."
+          "content": "• <b>Phân loại bậc amine:</b> Bậc I ($\\ce{R-NH2}$ như $\\ce{CH3NH2}$, $\\ce{C6H5NH2}$), bậc II ($\\ce{R-NH-R'}$ như $\\ce{(CH3)2NH}$), bậc III ($\\ce{R3N}$ như $\\ce{(CH3)3N}$). Số đồng phân amine bậc I của $\\ce{C4H11N}$ là <b>4</b>.<br>• <b>Trạng thái & Tính base:</b> Methylamine, dimethylamine, trimethylamine, ethylamine là chất khí mùi khai, tan tốt trong nước, làm quỳ tím hóa xanh. <b>Aniline</b> ($\\ce{C6H5NH2}$) là chất lỏng, ít tan trong nước, không làm đổi màu quỳ tím, tác dụng với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline ($\\ce{C6H4Br3N}$).<br>• <b>Phản ứng với $\\ce{HNO2}$:</b> Alkylamine bậc I (như ethylamine) tác dụng $\\ce{HCl + NaNO2}$ tạo alcohol ($\\ce{C2H5OH}$) và khí $\\ce{N2}$." ,
+          "image": "images/img_052.png"
         },
         {
           "heading": "2. Amino acid và Tính điện di",
-          "content": "• Các amino acid thường gặp: <b>Glycine</b> ($\\ce{H2N-CH2-COOH}$, $M=75$, $pI=6,0$), <b>Alanine</b> ($\\ce{CH3-CH(NH2)-COOH}$, $M=89$, $pI=6,0$), <b>Valine</b> ($\\ce{(CH3)2CH-CH(NH2)-COOH}$, $M=117$), <b>Glutamic acid</b> ($\\ce{HOOC-CH2-CH2-CH(NH2)-COOH}$, $M=147$, $pI=3,2$, làm quỳ tím hóa đỏ), <b>Lysine</b> ($\\ce{H2N-[CH2]4-CH(NH2)-COOH}$, $M=146$, $pI=9,7$, làm quỳ tím hóa xanh).<br>• <b>Tính điện di:</b> Tại $pH = 6,0$: Gly/Ala tồn tại dạng ion lưỡng cực (đứng yên); Glutamic acid ($pI = 3,2 < 6$) tích điện âm nên di chuyển về <b>cực dương (+)</b>; Lysine ($pI = 9,7 > 6$) tích điện dương nên di chuyển về <b>cực âm (–)</b>."
+          "content": "• Các amino acid thường gặp: <b>Glycine</b> ($\\ce{H2N-CH2-COOH}$, $M=75$, $pI=6,0$), <b>Alanine</b> ($\\ce{CH3-CH(NH2)-COOH}$, $M=89$, $pI=6,0$), <b>Valine</b> ($\\ce{(CH3)2CH-CH(NH2)-COOH}$, $M=117$), <b>Glutamic acid</b> ($\\ce{HOOC-CH2-CH2-CH(NH2)-COOH}$, $M=147$, $pI=3,2$, làm quỳ tím hóa đỏ), <b>Lysine</b> ($\\ce{H2N-[CH2]4-CH(NH2)-COOH}$, $M=146$, $pI=9,7$, làm quỳ tím hóa xanh).<br>• <b>Tính điện di:</b> Tại $pH = 6,0$: Gly/Ala tồn tại dạng ion lưỡng cực (đứng yên); Glutamic acid ($pI = 3,2 < 6$) tích điện âm nên di chuyển về <b>cực dương (+)</b>; Lysine ($pI = 9,7 > 6$) tích điện dương nên di chuyển về <b>cực âm (–)</b>.",
+          "image": "images/img_050.png"
         },
         {
           "heading": "3. Peptide và Protein",
-          "content": "• <b>Peptide:</b> Trong phân tử $n$-peptide mạch hở có $(n - 1)$ liên kết peptide ($-\\ce{CO-NH}-$). Amino acid đầu N viết bên trái, đầu C viết bên phải.<br>• <b>Phản ứng màu Biuret:</b> Tripeptide trở lên và protein tác dụng với $\\ce{Cu(OH)2}$ trong môi trường kiềm tạo phức chất <b>màu tím</b> đặc trưng (dipeptide như Gly-Ala không có phản ứng này).<br>• <b>Protein:</b> Protein hình cầu (albumin lòng trắng trứng, hemoglobin) tan trong nước tạo dung dịch keo; protein hình sợi (keratin tóc/móng, tơ tằm) không tan trong nước. Đun nóng hoặc thêm acid/base gây đông tụ protein; tác dụng với $\\ce{HNO3}$ đặc tạo kết tủa màu vàng."
+          "content": "• <b>Peptide:</b> Trong phân tử $n$-peptide mạch hở có $(n - 1)$ liên kết peptide ($-\\ce{CO-NH}-$). Amino acid đầu N viết bên trái, đầu C viết bên phải.<br>• <b>Phản ứng màu Biuret:</b> Tripeptide trở lên và protein tác dụng với $\\ce{Cu(OH)2}$ trong môi trường kiềm tạo phức chất <b>màu tím</b> đặc trưng (dipeptide như Gly-Ala không có phản ứng này).<br>• <b>Protein:</b> Protein hình cầu (albumin lòng trắng trứng, hemoglobin) tan trong nước tạo dung dịch keo; protein hình sợi (keratin tóc/móng, tơ tằm) không tan trong nước. Đun nóng hoặc thêm acid/base gây đông tụ protein; tác dụng với $\\ce{HNO3}$ đặc tạo kết tủa màu vàng.",
+          "image": "images/img_019.jpeg"
         }
       ]
     },
@@ -72,7 +76,7 @@
       "chapter": "Chương 4 & 5: Polymer – Pin điện hóa",
       "title": "Bài 8, 9 & 10: Vật liệu Polymer và Pin điện hóa Galvani",
       "summary": "Phân loại tơ, phương pháp điều chế polymer, quy tắc tính sức điện động chuẩn và hoạt động của pin Galvani.",
-      "image": "images/chuong5_pin_galvani_zn_cu.png",
+      "image": "images/img_057.png",
       "blocks": [
         {
           "heading": "1. Polymer và Vật liệu Polymer",
@@ -80,7 +84,8 @@
         },
         {
           "heading": "2. Thế điện cực chuẩn và Pin Galvani",
-          "content": "• <b>Quy tắc so sánh:</b> Cặp oxi hóa – khử có $E^\\circ$ càng nhỏ thì dạng khử có tính khử càng mạnh, dạng oxi hóa có tính oxi hóa càng yếu.<br>• <b>Sức điện động chuẩn của pin:</b> $$E^\\circ_{\\text{pin}} = E^\\circ_{(+)} - E^\\circ_{(-)} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$$<br>• <b>Hoạt động của pin Galvani (VD: Zn – Cu):</b><br>  - Cực âm (anode): xảy ra quá trình <b>oxi hóa</b> kim loại mạnh hơn: $\\ce{Zn -> Zn^{2+} + 2e}$ (thanh Zn mòn dần, $[\\ce{Zn^{2+}}]$ tăng).<br>  - Cực dương (cathode): xảy ra quá trình <b>khử</b> ion kim loại yếu hơn: $\\ce{Cu^{2+} + 2e -> Cu}$ (thanh Cu dày lên, $[\\ce{Cu^{2+}}]$ giảm).<br>  - Mạch ngoài: dòng electron di chuyển từ <b>anode (–) sang cathode (+)</b>. Qua cầu muối/màng bán thẩm: anion di chuyển về phía anode, cation di chuyển về phía cathode."
+          "content": "• <b>Quy tắc so sánh:</b> Cặp oxi hóa – khử có $E^\\circ$ càng nhỏ thì dạng khử có tính khử càng mạnh, dạng oxi hóa có tính oxi hóa càng yếu.<br>• <b>Sức điện động chuẩn của pin:</b> $$E^\\circ_{\\text{pin}} = E^\\circ_{(+)} - E^\\circ_{(-)} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$$<br>• <b>Hoạt động của pin Galvani (VD: Zn – Cu):</b><br>  - Cực âm (anode): xảy ra quá trình <b>oxi hóa</b> kim loại mạnh hơn: $\\ce{Zn -> Zn^{2+} + 2e}$ (thanh Zn mòn dần, $[\\ce{Zn^{2+}}]$ tăng).<br>  - Cực dương (cathode): xảy ra quá trình <b>khử</b> ion kim loại yếu hơn: $\\ce{Cu^{2+} + 2e -> Cu}$ (thanh Cu dày lên, $[\\ce{Cu^{2+}}]$ giảm).<br>  - Mạch ngoài: dòng electron di chuyển từ <b>anode (–) sang cathode (+)</b>. Qua cầu muối/màng bán thẩm: anion di chuyển về phía anode, cation di chuyển về phía cathode.",
+          "image": "images/img_055.png"
         }
       ]
     }
