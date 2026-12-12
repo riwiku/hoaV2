@@ -3406,7 +3406,7 @@
         "images/img_003.png",
         "images/img_004.jpeg",
         "images/img_005.png",
-        "images/img_006.jpeg",
+        "images/img_006.jpeg"
       ],
       "ans": "2902",
       "exp": "$m_{\\text{L-dopa}} = 50 \\times \\frac{197}{181} \\times 0,8 = 43,5359\\text{ kg} \\Rightarrow \\text{Số hộp} = \\frac{43.535.911,6\\text{ mg}}{15.000\\text{ mg/hộp}} = 2902$."
