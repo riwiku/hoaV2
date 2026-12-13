@@ -3206,18 +3206,33 @@ function shufflePart1Options(q) {
       return list;
     }
 
+    // Chuẩn hóa dữ liệu Phần II: hỗ trợ cả schema cũ `statements` và schema JSON `subs`.
+    // `subs` dùng { text, ans }, còn giao diện chấm/hiển thị nội bộ dùng cùng cấu trúc đó.
+    function getPart2Statements(q) {
+      if (!q) return [];
+      if (Array.isArray(q.statements) && q.statements.length) return q.statements;
+      if (Array.isArray(q.subs) && q.subs.length) {
+        return q.subs.map(st => ({
+          ...st,
+          text: st.text ?? st.statement ?? st.q ?? '',
+          ans: st.ans
+        }));
+      }
+      return Array.isArray(q.statements) ? q.statements : [];
+    }
+
     function isQuestionAnswered(q) {
       const val = state.userAnswers[q.id];
       if (q._part === 1 || q.options) return val !== undefined && val !== null;
-      if (q._part === 2 || q.statements) return val && Object.keys(val).length === (q.statements?.length || 4);
+      if (q._part === 2 || q.statements || q.subs) return val && Object.keys(val).length === (getPart2Statements(q).length || 4);
       return val !== undefined && String(val).trim() !== '';
     }
 
     function isQuestionCorrect(q) {
       if (q._part === 1 || q.options) return state.userAnswers[q.id] === q.ans;
-      if (q._part === 2 || q.statements) {
+      if (q._part === 2 || q.statements || q.subs) {
         const ansObj = state.userAnswers[q.id] || {};
-        const stmts = Array.isArray(q.statements) ? q.statements : [];
+        const stmts = getPart2Statements(q);
         return stmts.length > 0 && stmts.every((st, i) => ansObj[i] === st.ans);
       }
       const u = String(state.userAnswers[q.id] || '').trim().replace(/,/g, '.').toLowerCase();
@@ -3595,7 +3610,7 @@ function shufflePart1Options(q) {
 
       if (q._part === 2) {
         const ansObj = state.userAnswers[q.id] || {};
-        const stmts = Array.isArray(q.statements) ? q.statements : [];
+        const stmts = getPart2Statements(q);
         return `
           <div id="${cardId}" data-box-id="${boxId}" class="custom-box p-4 sm:p-5 space-y-3">
             <button class="box-paint-btn" onclick="openBoxCustomizer('${boxId}')" title="Tùy chỉnh khung câu hỏi này">🎨</button>
@@ -3709,7 +3724,7 @@ function shufflePart1Options(q) {
       p2.forEach(q => {
         maxRawPoints += 1.0;
         const ansObj = state.userAnswers[q.id];
-        const stmts = Array.isArray(q.statements) ? q.statements : [];
+        const stmts = getPart2Statements(q);
         if (ansObj && Object.keys(ansObj).length > 0) {
           answered++;
           let correctSubs = 0;
@@ -3792,7 +3807,7 @@ function shufflePart1Options(q) {
 
       p2.forEach(q => {
         const ansObj = state.userAnswers[q.id] || {};
-        const stmts = Array.isArray(q.statements) ? q.statements : [];
+        const stmts = getPart2Statements(q);
         let subOk = 0;
         stmts.forEach((st, idx) => {
           p2SubTotal++;
