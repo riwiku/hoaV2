@@ -752,6 +752,11 @@
             <span class="hdr-tool-icon bg-indigo-600/15 text-indigo-700 dark:text-indigo-300">🔑</span>
             <span>API AI</span>
           </button>
+          <button onclick="openExperimentModal()" class="hdr-tool-btn hover:border-emerald-500/60" title="Phòng Thí Nghiệm Ảo AI & Video thí nghiệm">
+            <span class="hdr-tool-icon bg-emerald-600/15 text-emerald-700 dark:text-emerald-300">🧪</span>
+            <span>Thí nghiệm</span>
+            <span id="api-status-dot" class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          </button>
           <button onclick="openModal('modal-progress')" class="hdr-tool-btn hover:border-sky-500/60" title="Xem tiến trình & Sao lưu">
             <span class="hdr-tool-icon bg-sky-600/15 text-sky-700 dark:text-sky-300">📊</span>
             <span>Tiến trình</span>
@@ -4631,5 +4636,590 @@ if (musicDrawer) {
       syncFromGithub(true);
     });
   </script>
+
+
+<!-- MODULE PHÒNG THÍ NGHIỆM ẢO AI: được ghép từ bản có sẵn -->
+<script>
+// MODULE PHÒNG THÍ NGHIỆM ẢO & CẤU HÌNH API (GEMINI + YOUTUBE)
+// ==========================================
+const DEFAULT_EXP_GEMINI_KEY = ""; 
+const DEFAULT_EXP_GEMINI_MODEL = "gemini-2.5-flash";
+const DEFAULT_EXP_YOUTUBE_KEY = "";
+const PRESET_GEMINI_MODELS = [
+    "gemini-2.5-flash",
+    "gemini-2.5-pro",
+    "gemini-2.5-flash-lite",
+    "gemini-2.0-flash"
+];
+
+function getExpKeys() {
+    const savedModel = (localStorage.getItem('hoa12_exp_gemini_model') || '').trim();
+    const mainGeminiKey = localStorage.getItem('chem12_ai_key') || '';
+    const mainGeminiModel = (localStorage.getItem('chem12_ai_model') || '').trim();
+    return {
+        // Ưu tiên key riêng của phòng thí nghiệm; nếu chưa có thì dùng key Gemini của hệ thống Hóa mới.
+        gemini: localStorage.getItem('hoa12_exp_gemini_key') || DEFAULT_EXP_GEMINI_KEY || mainGeminiKey,
+        geminiModel: savedModel || mainGeminiModel || DEFAULT_EXP_GEMINI_MODEL,
+        youtube: localStorage.getItem('hoa12_exp_yt_key') || DEFAULT_EXP_YOUTUBE_KEY
+    };
+}
+
+function updateApiStatusIndicators() {
+    const keys = getExpKeys();
+    const dot = document.getElementById('api-status-dot');
+    if (dot) {
+        dot.className = keys.gemini
+            ? 'w-1.5 h-1.5 rounded-full bg-emerald-500'
+            : 'w-1.5 h-1.5 rounded-full bg-amber-400';
+    }
+    const badge = document.getElementById('exp-active-model-badge');
+    if (badge) {
+        badge.textContent = `🤖 ${keys.geminiModel}`;
+    }
+}
+
+function syncApiFormsUI() {
+    const keys = getExpKeys();
+    const isPreset = PRESET_GEMINI_MODELS.includes(keys.geminiModel);
+
+    // Sync Modal chính (#api-settings-modal)
+    const mGKey = document.getElementById('modal-gemini-key');
+    const mMPreset = document.getElementById('modal-gemini-model-preset');
+    const mMInput = document.getElementById('modal-gemini-model-input');
+    const mYKey = document.getElementById('modal-yt-key');
+    if (mGKey) mGKey.value = keys.gemini;
+    if (mMPreset) mMPreset.value = isPreset ? keys.geminiModel : 'custom';
+    if (mMInput) mMInput.value = keys.geminiModel;
+    if (mYKey) mYKey.value = keys.youtube;
+
+    // Sync Panel nhanh trong Phòng Thí Nghiệm (#exp-api-panel)
+    const eGKey = document.getElementById('exp-gemini-key');
+    const eMPreset = document.getElementById('exp-gemini-model-preset');
+    const eMInput = document.getElementById('exp-gemini-model-input');
+    const eYKey = document.getElementById('exp-yt-key');
+    if (eGKey) eGKey.value = keys.gemini;
+    if (eMPreset) eMPreset.value = isPreset ? keys.geminiModel : 'custom';
+    if (eMInput) eMInput.value = keys.geminiModel;
+    if (eYKey) eYKey.value = keys.youtube;
+
+    updateApiStatusIndicators();
+}
+
+function onGeminiModelPresetChange(source) {
+    const presetEl = document.getElementById(source === 'modal' ? 'modal-gemini-model-preset' : 'exp-gemini-model-preset');
+    const inputEl = document.getElementById(source === 'modal' ? 'modal-gemini-model-input' : 'exp-gemini-model-input');
+    if (!presetEl || !inputEl) return;
+    if (presetEl.value !== 'custom') {
+        inputEl.value = presetEl.value;
+    } else {
+        inputEl.focus();
+        inputEl.select();
+    }
+}
+
+function onGeminiModelInputChange(source) {
+    const presetEl = document.getElementById(source === 'modal' ? 'modal-gemini-model-preset' : 'exp-gemini-model-preset');
+    const inputEl = document.getElementById(source === 'modal' ? 'modal-gemini-model-input' : 'exp-gemini-model-input');
+    if (!presetEl || !inputEl) return;
+    const val = inputEl.value.trim();
+    presetEl.value = PRESET_GEMINI_MODELS.includes(val) ? val : 'custom';
+}
+
+function togglePasswordVisibility(inputId, btn) {
+    const el = document.getElementById(inputId);
+    if (!el) return;
+    const isHidden = el.type === 'password';
+    el.type = isHidden ? 'text' : 'password';
+    if (btn) btn.textContent = isHidden ? '🙈' : '👁️';
+}
+
+function openApiSettingsModal() {
+    syncApiFormsUI();
+    const fb = document.getElementById('api-test-feedback');
+    if (fb) fb.classList.add('hidden');
+    const modal = document.getElementById('api-settings-modal');
+    if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+    }
+}
+
+function closeApiSettingsModal() {
+    const modal = document.getElementById('api-settings-modal');
+    if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+    }
+}
+
+function saveApiSettingsFromModal() {
+    const gKey = (document.getElementById('modal-gemini-key')?.value || '').trim();
+    const gModel = (document.getElementById('modal-gemini-model-input')?.value || '').trim() || DEFAULT_EXP_GEMINI_MODEL;
+    const yKey = (document.getElementById('modal-yt-key')?.value || '').trim();
+
+    localStorage.setItem('hoa12_exp_gemini_key', gKey);
+    localStorage.setItem('hoa12_exp_gemini_model', gModel);
+    localStorage.setItem('hoa12_exp_yt_key', yKey);
+    syncApiFormsUI();
+    closeApiSettingsModal();
+    if (typeof showEncouragementToast === 'function') {
+        showEncouragementToast(`✅ Đã lưu API & Model (${gModel})!`);
+    } else {
+        alert(`Đã lưu cấu hình API & Model (${gModel}) thành công!`);
+    }
+}
+
+function clearAllApiKeys() {
+    localStorage.removeItem('hoa12_exp_gemini_key');
+    localStorage.removeItem('hoa12_exp_gemini_model');
+    localStorage.removeItem('hoa12_exp_yt_key');
+    syncApiFormsUI();
+    const fb = document.getElementById('api-test-feedback');
+    if (fb) {
+        fb.className = 'p-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 text-xs';
+        fb.textContent = '🗑️ Đã xóa toàn bộ khóa API khỏi trình duyệt.';
+        fb.classList.remove('hidden');
+    }
+}
+
+async function testApiConnections(source = 'modal') {
+    const gKey = (document.getElementById(source === 'modal' ? 'modal-gemini-key' : 'exp-gemini-key')?.value || '').trim();
+    const gModel = (document.getElementById(source === 'modal' ? 'modal-gemini-model-input' : 'exp-gemini-model-input')?.value || '').trim() || DEFAULT_EXP_GEMINI_MODEL;
+    const yKey = (document.getElementById(source === 'modal' ? 'modal-yt-key' : 'exp-yt-key')?.value || '').trim();
+
+    const fb = document.getElementById(source === 'modal' ? 'api-test-feedback' : 'exp-api-test-feedback');
+    const btn = document.getElementById(source === 'modal' ? 'btn-test-api-modal' : 'btn-test-api-exp');
+    if (!fb) return;
+
+    if (!gKey && !yKey) {
+        fb.className = 'p-2.5 rounded-xl border border-amber-200 bg-amber-50 text-amber-800 text-xs';
+        fb.textContent = '⚠️ Vui lòng nhập ít nhất Gemini API Key hoặc YouTube API Key để kiểm tra.';
+        fb.classList.remove('hidden');
+        return;
+    }
+
+    if (btn) btn.disabled = true;
+    fb.className = 'p-2.5 rounded-xl border border-blue-200 bg-blue-50 text-blue-800 text-xs animate-pulse';
+    fb.textContent = '⏳ Đang kiểm tra kết nối API...';
+    fb.classList.remove('hidden');
+
+    const logs = [];
+    let hasError = false;
+
+    if (gKey) {
+        try {
+            const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(gModel)}:generateContent?key=${encodeURIComponent(gKey)}`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    contents: [{ parts: [{ text: 'Trả lời 1 từ: OK' }] }],
+                    generationConfig: { maxOutputTokens: 10 }
+                })
+            });
+            if (res.ok) {
+                logs.push(`✅ Gemini API (${gModel}): Kết nối thành công!`);
+            } else {
+                const errData = await res.json().catch(() => ({}));
+                const msg = errData?.error?.message || `Mã lỗi ${res.status}`;
+                logs.push(`❌ Gemini API (${gModel}): ${msg}`);
+                hasError = true;
+            }
+        } catch (e) {
+            logs.push(`❌ Gemini API: Lỗi mạng (${e.message})`);
+            hasError = true;
+        }
+    } else {
+        logs.push('ℹ️ Gemini API: Chưa nhập key.');
+    }
+
+    if (yKey) {
+        try {
+            const ytRes = await fetch(`https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=1&q=chemistry&key=${encodeURIComponent(yKey)}`);
+            if (ytRes.ok) {
+                logs.push('✅ YouTube Data API v3: Kết nối thành công!');
+            } else {
+                const errData = await ytRes.json().catch(() => ({}));
+                const msg = errData?.error?.message || `Mã lỗi ${ytRes.status}`;
+                logs.push(`❌ YouTube API: ${msg}`);
+                hasError = true;
+            }
+        } catch (e) {
+            logs.push(`❌ YouTube API: Lỗi mạng (${e.message})`);
+            hasError = true;
+        }
+    } else {
+        logs.push('ℹ️ YouTube API: Chưa nhập key (Tùy chọn).');
+    }
+
+    fb.className = hasError
+        ? 'p-2.5 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 text-xs space-y-1'
+        : 'p-2.5 rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-800 text-xs space-y-1';
+    fb.innerHTML = logs.map(line => `<div>${line}</div>`).join('');
+    if (btn) btn.disabled = false;
+}
+
+function openExperimentModal() {
+    const modal = document.getElementById('experiment-modal');
+    if (!modal) return;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    
+    syncApiFormsUI();
+    const keys = getExpKeys();
+    
+    // Tự mở khung nhập key nếu chưa có Gemini key
+    if (!keys.gemini) {
+        document.getElementById('exp-api-panel').classList.remove('hidden');
+    }
+    setTimeout(() => document.getElementById('exp-query-input')?.focus(), 100);
+}
+
+function closeExperimentModal() {
+    const modal = document.getElementById('experiment-modal');
+    if (!modal) return;
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    // Dừng video đang phát khi đóng modal để tiết kiệm tài nguyên
+    const iframe = document.getElementById('exp-yt-iframe');
+    if (iframe) iframe.src = '';
+    document.getElementById('exp-player-wrapper')?.classList.add('hidden');
+}
+
+function toggleExpApiSettings() {
+    syncApiFormsUI();
+    document.getElementById('exp-api-panel')?.classList.toggle('hidden');
+}
+
+function saveExpApiKeys() {
+    const gKey = (document.getElementById('exp-gemini-key')?.value || '').trim();
+    const gModel = (document.getElementById('exp-gemini-model-input')?.value || '').trim() || DEFAULT_EXP_GEMINI_MODEL;
+    const yKey = (document.getElementById('exp-yt-key')?.value || '').trim();
+    localStorage.setItem('hoa12_exp_gemini_key', gKey);
+    localStorage.setItem('hoa12_exp_gemini_model', gModel);
+    localStorage.setItem('hoa12_exp_yt_key', yKey);
+    syncApiFormsUI();
+    document.getElementById('exp-api-panel')?.classList.add('hidden');
+    if (typeof showEncouragementToast === 'function') {
+        showEncouragementToast(`✅ Đã lưu API Keys & Model (${gModel})!`);
+    } else {
+        alert(`Đã lưu API Keys & Model (${gModel}) thành công!`);
+    }
+}
+
+function quickExpSearch(text) {
+    document.getElementById('exp-query-input').value = text;
+    searchChemistryExperiment();
+}
+
+// Tạm dừng nhạc nền trên trang ôn tập nếu đang phát để tránh chồng tiếng
+function pauseBackgroundMusicIfPlaying() {
+    const bgAudio = document.querySelector('audio');
+    if (bgAudio && !bgAudio.paused) bgAudio.pause();
+    const ytBgFrame = document.querySelector('#music-player-bar iframe');
+    if (ytBgFrame && ytBgFrame.contentWindow) {
+        ytBgFrame.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+    }
+}
+
+function playExperimentVideo(videoId, title) {
+    pauseBackgroundMusicIfPlaying();
+    const wrapper = document.getElementById('exp-player-wrapper');
+    const iframe = document.getElementById('exp-yt-iframe');
+    wrapper.classList.remove('hidden');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+    document.getElementById('exp-now-playing').textContent = `Đang phát: ${title}`;
+    wrapper.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+// Hàm định dạng công thức hóa học an toàn (tận dụng fmtChem nếu trang đã có)
+function formatChemText(str) {
+    if (!str) return '';
+    if (typeof fmtChem === 'function') return fmtChem(str);
+    return str.replace(/([A-Za-z\)])(\d+)/g, '$1<sub>$2</sub>');
+}
+
+async function searchChemistryExperiment() {
+    const rawQuery = document.getElementById('exp-query-input').value.trim();
+    if (!rawQuery) return;
+
+    const keys = getExpKeys();
+    if (!keys.gemini) {
+        document.getElementById('exp-api-panel').classList.remove('hidden');
+        alert('Vui lòng nhập Gemini API Key trước khi tra cứu!');
+        return;
+    }
+
+    const statusEl = document.getElementById('exp-status');
+    const resultArea = document.getElementById('exp-result-area');
+    const searchBtn = document.getElementById('exp-search-btn');
+
+    const activeModel = keys.geminiModel || DEFAULT_EXP_GEMINI_MODEL;
+
+    // Kiểm tra Cache để tiết kiệm quota YouTube API
+    const cacheKey = 'exp_cache_' + activeModel + '_' + rawQuery.toLowerCase().replace(/\s+/g, '_');
+    const cachedData = localStorage.getItem(cacheKey);
+    if (cachedData) {
+        renderExperimentResults(JSON.parse(cachedData), true);
+        return;
+    }
+
+    statusEl.classList.remove('hidden');
+    statusEl.innerHTML = `<div class="animate-pulse">⏳ AI (${activeModel}) đang phân tích phương trình và tìm video thí nghiệm chuẩn...</div>`;
+    resultArea.classList.add('hidden');
+    searchBtn.disabled = true;
+
+    try {
+        // BƯỚC 1: Gọi Gemini (theo model tùy chỉnh) phân tích hóa học & sinh từ khóa tìm YouTube
+        const prompt = `Bạn là giáo viên Hóa học THPT Việt Nam (chương trình GDPT 2018 lớp 12).
+Người dùng muốn xem thí nghiệm: "${rawQuery}".
+Hãy trả về đúng định dạng JSON (không bọc markdown) gồm các trường sau:
+- "title": Tên thí nghiệm ngắn gọn bằng tiếng Việt.
+- "equation": Phương trình hóa học minh họa (dùng ký tự →, ghi rõ trạng thái kết tủa ↓ hoặc bay hơi ↑ nếu có).
+- "phenomenon": Mô tả ngắn gọn, chính xác hiện tượng quan sát được (màu sắc, kết tủa, sủi bọt khí, mùi...).
+- "note": Điều kiện phản ứng hoặc lưu ý an toàn/bẫy đề thi (1 câu ngắn).
+- "ytQueryVi": Từ khóa tìm video thí nghiệm thực tế bằng tiếng Việt ngắn gọn (ví dụ: "thí nghiệm glucose tác dụng Cu(OH)2").
+- "ytQueryEn": Từ khóa tiếng Anh tương đương (ví dụ: "glucose Benedict test experiment") để dự phòng nếu tiếng Việt ít video.`;
+
+        const geminiRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(activeModel)}:generateContent?key=${encodeURIComponent(keys.gemini)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                contents: [{ parts: [{ text: prompt }] }],
+                generationConfig: { responseMimeType: "application/json", temperature: 0.2 }
+            })
+        });
+
+        if (!geminiRes.ok) {
+            const errJson = await geminiRes.json().catch(() => ({}));
+            const detail = errJson?.error?.message ? ` (${errJson.error.message})` : '';
+            throw new Error(`Lỗi kết nối Gemini API [${activeModel}]${detail}. Kiểm tra lại Key, tên Model hoặc hạn mức.`);
+        }
+        const geminiJson = await geminiRes.json();
+        const rawText = geminiJson.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
+        const cleanJsonText = rawText.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+        const aiData = JSON.parse(cleanJsonText);
+
+        // BƯỚC 2: Gọi YouTube Data API v3 lấy danh sách video thật (ưu tiên tiếng Việt, dự phòng tiếng Anh)
+        let videos = [];
+        if (keys.youtube) {
+            const fetchYtVideos = async (q) => {
+                if (!q) return [];
+                const ytUrl = `https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&videoEmbeddable=true&maxResults=6&q=${encodeURIComponent(q)}&key=${encodeURIComponent(keys.youtube)}`;
+                const ytRes = await fetch(ytUrl);
+                if (!ytRes.ok) return [];
+                const ytJson = await ytRes.json();
+                return (ytJson.items || []).map(item => ({
+                    id: item.id.videoId,
+                    title: item.snippet.title,
+                    channel: item.snippet.channelTitle,
+                    thumb: item.snippet.thumbnails.medium?.url || item.snippet.thumbnails.default?.url
+                }));
+            };
+            videos = await fetchYtVideos(aiData.ytQueryVi);
+            if (videos.length === 0 && aiData.ytQueryEn) {
+                videos = await fetchYtVideos(aiData.ytQueryEn);
+            }
+        }
+
+        const finalPayload = { ai: aiData, videos };
+        // Lưu cache nếu có video
+        if (videos.length > 0) {
+            try { localStorage.setItem(cacheKey, JSON.stringify(finalPayload)); } catch (e) {}
+        }
+        renderExperimentResults(finalPayload, false);
+
+    } catch (err) {
+        statusEl.innerHTML = `<div class="text-rose-500 font-medium">❌ ${err.message}</div>`;
+    } finally {
+        searchBtn.disabled = false;
+    }
+}
+
+function renderExperimentResults(data, isCached) {
+    const { ai, videos } = data;
+    document.getElementById('exp-status').classList.add('hidden');
+    document.getElementById('exp-result-area').classList.remove('hidden');
+    document.getElementById('exp-player-wrapper').classList.add('hidden');
+    document.getElementById('exp-yt-iframe').src = '';
+
+    document.getElementById('exp-title').textContent = ai.title;
+    document.getElementById('exp-equation').innerHTML = formatChemText(ai.equation);
+    document.getElementById('exp-phenomenon').innerHTML = formatChemText(ai.phenomenon);
+    document.getElementById('exp-note').innerHTML = formatChemText(ai.note);
+    
+    const cacheBadge = document.getElementById('exp-cache-badge');
+    isCached ? cacheBadge.classList.remove('hidden') : cacheBadge.classList.add('hidden');
+
+    // Link dự phòng mở trực tiếp YouTube
+    document.getElementById('exp-fallback-yt-link').href = `https://www.youtube.com/results?search_query=${encodeURIComponent(ai.ytQueryVi)}`;
+
+    const listEl = document.getElementById('exp-video-list');
+    if (!videos || videos.length === 0) {
+        listEl.innerHTML = `
+            <div class="col-span-full p-4 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-center text-xs space-y-2">
+                <p>Chưa nhập YouTube API Key hoặc không tìm thấy video nhúng trực tiếp.</p>
+                <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(ai.ytQueryVi)}" target="_blank" class="inline-block px-3 py-1.5 rounded-lg bg-rose-600 text-white font-semibold">
+                    ▶ Xem "${ai.ytQueryVi}" trên YouTube
+                </a>
+            </div>`;
+        return;
+    }
+
+    listEl.innerHTML = videos.map(v => `
+        <div onclick="playExperimentVideo('${v.id}', '${v.title.replace(/'/g, "\\'")}')" 
+             class="group cursor-pointer rounded-xl overflow-hidden bg-slate-100/80 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700/80 hover:border-emerald-500 transition flex sm:flex-col">
+            <div class="relative w-32 sm:w-full aspect-video bg-black shrink-0 overflow-hidden">
+                <img src="${v.thumb}" alt="" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                <div class="absolute inset-0 bg-black/25 flex items-center justify-center opacity-90 group-hover:opacity-100">
+                    <span class="w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center text-xs shadow">▶</span>
+                </div>
+            </div>
+            <div class="p-2.5 flex flex-col justify-between flex-1 min-w-0">
+                <p class="text-xs font-semibold line-clamp-2 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">${v.title}</p>
+                <p class="text-[10px] text-slate-500 dark:text-slate-400 truncate mt-1">${v.channel}</p>
+            </div>
+        </div>
+    `).join('');
+}
+</script>
+
+<!-- MODAL TRA CỨU THÍ NGHIỆM HÓA 12 -->
+<div id="experiment-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-3 sm:p-5 bg-slate-900/60 backdrop-blur-sm">
+    <div class="relative w-full max-w-4xl max-h-[92vh] flex flex-col rounded-2xl bg-white/95 dark:bg-slate-900/95 border border-slate-200/80 dark:border-slate-700/80 shadow-2xl overflow-hidden text-slate-800 dark:text-slate-100">
+        
+        <!-- Header Modal -->
+        <div class="flex items-center justify-between px-4 py-3 border-b border-slate-200/70 dark:border-slate-700/70">
+            <div class="flex items-center gap-2">
+                <span class="text-xl">🧪</span>
+                <div>
+                    <h3 class="font-bold text-base sm:text-lg leading-tight">Phòng Thí Nghiệm Ảo AI</h3>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400">Phân tích hiện tượng & tìm video thực hành Hóa 12</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <span id="exp-active-model-badge" class="hidden sm:inline-flex px-2 py-1 rounded-lg bg-blue-500/15 text-blue-700 dark:text-blue-300 border border-blue-500/25 text-[11px] font-mono font-semibold">
+                    🤖 gemini-2.5-flash
+                </span>
+                <button type="button" onclick="toggleExpApiSettings()" title="Cấu hình API Key & Model" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                    🔑 API &amp; Model
+                </button>
+                <button type="button" onclick="closeExperimentModal()" class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-rose-500/15 hover:text-rose-500 transition text-lg font-bold">
+                    &times;
+                </button>
+            </div>
+        </div>
+
+        <!-- Panel cài đặt API Key & Model Gemini (Ẩn mặc định nếu đã lưu key) -->
+        <div id="exp-api-panel" class="hidden px-4 py-3 bg-sky-500/10 border-b border-sky-500/20 text-xs space-y-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <label class="font-semibold text-slate-700 dark:text-slate-300">Gemini API Key:</label>
+                        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener" class="text-[11px] text-blue-600 dark:text-blue-400 hover:underline">Lấy key ↗</a>
+                    </div>
+                    <div class="relative flex items-center">
+                        <input id="exp-gemini-key" type="password" placeholder="AIzaSy..." class="w-full pr-8 pl-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 font-mono focus:outline-none focus:border-emerald-500">
+                        <button type="button" onclick="togglePasswordVisibility('exp-gemini-key', this)" class="absolute right-2 text-slate-500 text-xs">👁️</button>
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">YouTube Data API v3 Key:</label>
+                    <div class="relative flex items-center">
+                        <input id="exp-yt-key" type="password" placeholder="AIzaSy... (Tùy chọn)" class="w-full pr-8 pl-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 font-mono focus:outline-none focus:border-emerald-500">
+                        <button type="button" onclick="togglePasswordVisibility('exp-yt-key', this)" class="absolute right-2 text-slate-500 text-xs">👁️</button>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div>
+                    <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">Chọn nhanh Model Gemini:</label>
+                    <select id="exp-gemini-model-preset" onchange="onGeminiModelPresetChange('exp')" class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 font-semibold focus:outline-none focus:border-emerald-500">
+                        <option value="gemini-2.5-flash">gemini-2.5-flash (Khuyên dùng)</option>
+                        <option value="gemini-2.5-pro">gemini-2.5-pro (Chuyên sâu)</option>
+                        <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (Tiết kiệm)</option>
+                        <option value="gemini-2.0-flash">gemini-2.0-flash (Ổn định)</option>
+                        <option value="custom">✏️ Tự nhập model tùy chỉnh...</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">Tên Model Gemini tùy chỉnh:</label>
+                    <input id="exp-gemini-model-input" type="text" oninput="onGeminiModelInputChange('exp')" placeholder="vd: gemini-2.5-flash" class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 font-mono focus:outline-none focus:border-emerald-500">
+                </div>
+            </div>
+            <div id="exp-api-test-feedback" class="hidden"></div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+                <span class="text-[11px] text-slate-500 dark:text-slate-400">Lưu cục bộ trên trình duyệt của bạn.</span>
+                <div class="flex items-center gap-1.5">
+                    <button type="button" id="btn-test-api-exp" onclick="testApiConnections('exp')" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-800 dark:text-amber-300 font-semibold transition">⚡ Kiểm tra</button>
+                    <button type="button" onclick="saveExpApiKeys()" class="px-3 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition">💾 Lưu Key &amp; Model</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nội dung chính (Cuộn độc lập) -->
+        <div class="p-4 overflow-y-auto space-y-4 flex-1">
+            <!-- Thanh tìm kiếm + Gợi ý nhanh -->
+            <div class="space-y-2">
+                <form onsubmit="event.preventDefault(); searchChemistryExperiment();" class="flex gap-2">
+                    <input id="exp-query-input" type="text" placeholder="Nhập chất phản ứng hoặc tên thí nghiệm (vd: Glucose + Cu(OH)2, tráng bạc, điện phân CuSO4)..." 
+                        class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-100/80 dark:bg-slate-800/80 border border-slate-300/80 dark:border-slate-600/80 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    <button id="exp-search-btn" type="submit" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm shrink-0 transition flex items-center gap-1.5">
+                        <span>🔍</span><span>Tìm</span>
+                    </button>
+                </form>
+
+                <!-- Chip gợi ý 5 chuyên đề Hóa 12 -->
+                <div class="flex flex-wrap gap-1.5 pt-0.5">
+                    <button type="button" onclick="quickExpSearch('Thủy phân ethyl acetate trong NaOH')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/15 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition">Xà phòng hóa Ester</button>
+                    <button type="button" onclick="quickExpSearch('Glucose tác dụng với Cu(OH)2 ở nhiệt độ thường và đun nóng')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/15 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition">Glucose + Cu(OH)₂</button>
+                    <button type="button" onclick="quickExpSearch('Phản ứng tráng bạc Tollens của glucose')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/15 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition">Tráng gương Tollens</button>
+                    <button type="button" onclick="quickExpSearch('Aniline tác dụng với nước bromine')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/15 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition">Aniline + Br₂</button>
+                    <button type="button" onclick="quickExpSearch('Phản ứng màu biuret của lòng trắng trứng với Cu(OH)2')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/15 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition">Màu Biuret Protein</button>
+                    <button type="button" onclick="quickExpSearch('Pin điện hóa Zn - Cu')" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/15 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition">Pin điện Zn - Cu</button>
+                </div>
+            </div>
+
+            <!-- Trạng thái Loading / Lỗi -->
+            <div id="exp-status" class="hidden text-center py-6 text-sm text-slate-500 dark:text-slate-400"></div>
+
+            <!-- Khu vực kết quả (Ẩn cho đến khi có dữ liệu) -->
+            <div id="exp-result-area" class="hidden space-y-4">
+                
+                <!-- 1. Tóm tắt kiến thức từ Gemini AI -->
+                <div class="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 space-y-2 text-sm">
+                    <div class="flex items-center justify-between">
+                        <span id="exp-title" class="font-bold text-emerald-700 dark:text-emerald-300 text-base"></span>
+                        <span id="exp-cache-badge" class="hidden text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 font-medium">⚡ Đã lưu đệm</span>
+                    </div>
+                    <div class="p-2.5 rounded-lg bg-white/70 dark:bg-slate-900/70 font-mono text-xs sm:text-sm overflow-x-auto border border-emerald-500/15">
+                        <span class="text-slate-400 select-none">PTHH: </span><span id="exp-equation" class="font-semibold"></span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm pt-1">
+                        <div><strong class="text-emerald-700 dark:text-emerald-400">👁️ Hiện tượng:</strong> <span id="exp-phenomenon"></span></div>
+                        <div><strong class="text-amber-600 dark:text-amber-400">⚠️ Lưu ý / Điều kiện:</strong> <span id="exp-note"></span></div>
+                    </div>
+                </div>
+
+                <!-- 2. Trình phát Video nhúng trực tiếp -->
+                <div id="exp-player-wrapper" class="hidden space-y-1.5">
+                    <div class="relative w-full pt-[56.25%] rounded-xl overflow-hidden bg-black shadow-lg border border-slate-700/50">
+                        <iframe id="exp-yt-iframe" class="absolute inset-0 w-full h-full" src="" title="Video thí nghiệm" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <p id="exp-now-playing" class="text-xs font-medium text-slate-600 dark:text-slate-300 truncate"></p>
+                </div>
+
+                <!-- 3. Danh sách Video gợi ý -->
+                <div>
+                    <div class="flex items-center justify-between mb-2">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Video thực hành liên quan</h4>
+                        <a id="exp-fallback-yt-link" href="#" target="_blank" rel="noopener" class="text-xs text-emerald-600 dark:text-emerald-400 hover:underline">Mở rộng trên YouTube ↗</a>
+                    </div>
+                    <div id="exp-video-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
 </body>
 </html>
