@@ -4220,18 +4220,18 @@ function shufflePart1Options(q) {
     /* ---------- 11. GEMINI AI EXPLANATION ---------- */
     function loadAiConfig() {
       document.getElementById('ai-api-key').value = localStorage.getItem('chem12_ai_key') || '';
-      document.getElementById('ai-model-custom').value = localStorage.getItem('chem12_ai_model') || 'gemini-2.5-flash';
+      document.getElementById('ai-model-custom').value = localStorage.getItem('chem12_ai_model') || 'gemini-3.5-flash';
     }
     function toggleApiKeyVis() { const i = document.getElementById('ai-api-key'); i.type = i.type === 'password' ? 'text' : 'password'; }
     function saveAiConfig() {
       localStorage.setItem('chem12_ai_key', document.getElementById('ai-api-key').value.trim());
-      localStorage.setItem('chem12_ai_model', document.getElementById('ai-model-custom').value.trim() || 'gemini-2.5-flash');
+      localStorage.setItem('chem12_ai_model', document.getElementById('ai-model-custom').value.trim() || 'gemini-3.5-flash');
       closeModal('modal-ai'); showToast('✅ Đã lưu cấu hình Gemini AI!');
     }
     async function askAiExplain(qId) {
       const key = localStorage.getItem('chem12_ai_key');
       if (!key) { openModal('modal-ai'); showToast('⚠️ Vui lòng nhập Gemini API Key trước!'); return; }
-      const model = localStorage.getItem('chem12_ai_model') || 'gemini-2.5-flash';
+      const model = localStorage.getItem('chem12_ai_model') || 'gemini-3.5-flash';
       const activeEx = state.isExamRoom ? state.roomExam : getDisplayedPracticeExam();
       const q = [...(activeEx?.part1 || []), ...(activeEx?.part2 || []), ...(activeEx?.part3 || [])].find(x => x.id === qId);
       if (!q) return;
@@ -4323,8 +4323,8 @@ function shufflePart1Options(q) {
     });
   
 /* ---------- PHÒNG THÍ NGHIỆM ẢO: GEMINI + YOUTUBE DATA API ---------- */
-const DEFAULT_EXP_GEMINI_MODEL = 'gemini-2.5-flash';
-const EXP_GEMINI_MODELS = ['gemini-2.5-flash','gemini-2.5-pro','gemini-2.5-flash-lite','gemini-2.0-flash'];
+const DEFAULT_EXP_GEMINI_MODEL = 'gemini-3.5-flash';
+const EXP_GEMINI_MODELS = ['gemini-3.5-flash','gemini-2.5-pro','gemini-3.5-flash-lite','gemini-3.1-flash'];
 
 function getExpKeys() {
   return {
@@ -4563,7 +4563,7 @@ window.addEventListener('DOMContentLoaded', () => { expSyncConfigUI(); });
             </div>
             <div class="flex items-center gap-1.5">
                 <span id="exp-active-model-badge" class="hidden sm:inline-flex px-2 py-1 rounded-lg bg-blue-500/15 text-blue-700 text-blue-700 border border-blue-500/25 text-[11px] font-mono font-semibold">
-                    🤖 gemini-2.5-flash
+                    🤖 gemini-3.5-flash
                 </span>
                 <button type="button" onclick="toggleExpApiSettings()" title="Cấu hình API Key & Model" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 bg-slate-100 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
                     🔑 API &amp; Model
@@ -4599,16 +4599,16 @@ window.addEventListener('DOMContentLoaded', () => { expSyncConfigUI(); });
                 <div>
                     <label class="block font-semibold mb-1 text-slate-700 text-slate-600">Chọn nhanh Model Gemini:</label>
                     <select id="exp-gemini-model-preset" onchange="onGeminiModelPresetChange('exp')" class="w-full px-2.5 py-1.5 rounded-lg bg-white bg-slate-100 border border-slate-300 border-slate-300 font-semibold focus:outline-none focus:border-emerald-500">
-                        <option value="gemini-2.5-flash">gemini-2.5-flash (Khuyên dùng)</option>
-                        <option value="gemini-2.5-pro">gemini-2.5-pro (Chuyên sâu)</option>
-                        <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (Tiết kiệm)</option>
-                        <option value="gemini-2.0-flash">gemini-2.0-flash (Ổn định)</option>
+                        <option value="gemini-3.1-flash" class="text-slate-900">gemini-3.1-flash (Nhanh & Tiết kiệm)</option>
+            <option value="gemini-3.1-flash-lite" class="text-slate-900">gemini-3.1-flash-lite (Nhanh & Tiết kiệm)</option>
+            <option value="gemini-3.5-flash" class="text-slate-900">gemini-3.5-flash (Nhanh & Tiết kiệm)</option>
+            <option value="gemini-3.5-flash-lite" class="text-slate-900">gemini-3.5-flash-lite (Phân tích chuyên sâu)</option>
                         <option value="custom">✏️ Tự nhập model tùy chỉnh...</option>
                     </select>
                 </div>
                 <div>
                     <label class="block font-semibold mb-1 text-slate-700 text-slate-600">Tên Model Gemini tùy chỉnh:</label>
-                    <input id="exp-gemini-model-input" type="text" oninput="onGeminiModelInputChange('exp')" placeholder="vd: gemini-2.5-flash" class="w-full px-2.5 py-1.5 rounded-lg bg-white bg-slate-100 border border-slate-300 border-slate-300 font-mono focus:outline-none focus:border-emerald-500">
+                    <input id="exp-gemini-model-input" type="text" oninput="onGeminiModelInputChange('exp')" placeholder="vd: gemini-3.5-flash" class="w-full px-2.5 py-1.5 rounded-lg bg-white bg-slate-100 border border-slate-300 border-slate-300 font-mono focus:outline-none focus:border-emerald-500">
                 </div>
             </div>
             <div id="exp-api-test-feedback" class="hidden"></div>
