@@ -581,7 +581,7 @@
       transform: translateX(-50%);
       grid-template-columns: minmax(260px, .9fr) minmax(300px, 1.25fr);
       gap: 14px; width: min(1100px, calc(100vw - 48px));
-      height: auto; min-height: 192px; max-height: min(48vh, 330px); margin: 0;
+      height: 192px; max-height: min(42vh, 300px); margin: 0;
       padding: 10px 14px; overflow: hidden; color: #e5e7eb;
       background: #111827; border: 1px solid #263449; border-bottom: 0;
       border-radius: 14px 14px 0 0; box-shadow: 0 -10px 30px rgba(2,6,23,.25);
@@ -592,17 +592,17 @@
     #music-player-bar #music-drawer > .music-playlist-column { min-width: 0; }
     #music-player-bar #music-drawer > .music-library-column {
       display: flex; flex-direction: column; gap: 7px; padding-right: 10px;
-      border-right: 1px solid #263449; overflow-y: auto;
+      border-right: 1px solid #263449;
     }
     #music-player-bar #music-drawer input:not([type=file]) {
       color: #e5e7eb; background: #1e293b; border: 1px solid #334155;
     }
     #music-player-bar #music-drawer #playlist-items {
-      max-height: 140px; overflow-y: auto; color: #e5e7eb; border-color: #334155;
+      max-height: 125px; overflow-y: auto; color: #e5e7eb; border-color: #334155;
     }
     #music-player-bar #music-drawer #playlist-items > div { border-color: #263449; }
     #music-player-bar #music-drawer #playlist-items button { color: inherit; }
-    #music-player-bar #music-drawer #yt-embed-box { height: 86px; flex-shrink: 0; }
+    #music-player-bar #music-drawer #yt-embed-box { height: 82px; }
     #music-player-bar .music-player-content button { color: #e5e7eb; }
     #music-player-bar #music-title { color: #f8fafc; }
     #music-player-bar #music-sub { color: #94a3b8; }
@@ -610,33 +610,38 @@
     #music-player-bar #btn-play-pause { background: #10b981; color: #052e2b; width: 34px; height: 34px; }
     #music-player-bar #music-disc { background: #020617; }
     #music-player-bar #music-compact-toggle { display: none !important; }
-    #music-player-bar #music-close-btn { display: none !important; }
-
     @media (max-width: 767px) {
       body { padding-bottom: 76px; }
       #music-player-bar {
-        height: auto; min-height: 0; left: 50% !important;
+        height: auto; left: 50% !important;
         right: auto !important;
         transform: translateX(-50%);
         bottom: max(12px, env(safe-area-inset-bottom));
         z-index: 60;
         width: auto;
         max-width: calc(100vw - 24px);
-        padding: 0 !important;
-        border: 0 !important;
+        padding: 0;
+        border: 0;
         border-radius: 999px;
         overflow: visible;
         background: transparent !important;
         box-shadow: none;
         backdrop-filter: none;
+        background: transparent !important;
       }
+      #music-player-bar #music-drawer { display: none !important; }
+      #music-player-bar.music-expanded #music-drawer {
+        display: grid !important; grid-template-columns: 1fr; height: auto; max-height: 38vh;
+        overflow-y: auto; margin-bottom: 8px; padding: 8px; background: #111827;
+        border: 1px solid #334155; border-radius: 14px;
+      }
+      #music-player-bar.music-expanded .music-library-column { border-right: 0; padding-right: 0; }
       #music-player-bar:not(.music-expanded) .music-player-content,
-      #music-player-bar:not(.music-expanded) #music-drawer,
-      #music-player-bar:not(.music-expanded) #music-close-btn {
+      #music-player-bar:not(.music-expanded) #music-drawer {
         display: none !important;
       }
       #music-player-bar:not(.music-expanded) #music-compact-toggle {
-        display: inline-flex !important;
+        display: inline-flex;
       }
       #music-player-bar.music-expanded {
         left: 10px !important;
@@ -644,28 +649,34 @@
         transform: none;
         bottom: calc(68px + env(safe-area-inset-bottom));
         width: auto;
-        max-width: none;
-        max-height: 72vh;
-        flex-direction: column;
-        align-items: stretch;
-        overflow-y: auto;
-        border: 1px solid #334155 !important;
+        max-height: 48vh;
+        overflow: visible;
+        border: 1px solid var(--border-color);
         border-radius: 18px;
-        padding: 12px 42px 12px 12px !important;
-        background: #111827 !important;
-        color: #e5e7eb !important;
-        box-shadow: 0 12px 35px rgba(2,6,23,.45);
-      }
-      #music-player-bar.music-expanded #music-compact-toggle {
-        display: none !important;
-      }
-      #music-player-bar.music-expanded #music-close-btn {
-        display: inline-flex !important;
+        padding: 10px 42px 10px 10px;
+        background-color: var(--card-bg) !important;
+        box-shadow: 0 12px 35px rgba(15,23,42,.22);
+        backdrop-filter: blur(14px);
       }
       #music-player-bar.music-expanded .music-player-content {
-        display: flex !important;
+        display: flex;
+      }
+      #music-player-bar.music-expanded #music-compact-toggle {
+        display: none;
+      }
+      #music-player-bar.music-expanded #music-close-btn {
+        display: inline-flex;
+      }
+      #music-player-bar.music-expanded #music-drawer {
+        display: grid !important;
+        max-height: min(38vh, 340px);
+        overflow-y: auto;
+      }
+      #music-player-bar.music-expanded #music-drawer.hidden {
+        display: none;
+      }
+      #music-player-bar.music-expanded .music-player-content {
         flex-wrap: wrap;
-        gap: 8px;
       }
       #music-player-bar.music-expanded .music-player-content > div:first-child {
         min-width: 0;
@@ -674,39 +685,6 @@
       #music-player-bar.music-expanded .music-player-content > div:last-child {
         width: 100%;
         justify-content: space-between;
-        gap: 2px;
-      }
-      #music-player-bar.music-expanded #music-volume {
-        width: 48px;
-      }
-      #music-player-bar.music-expanded #music-drawer {
-        position: static;
-        left: auto;
-        bottom: auto;
-        transform: none;
-        width: 100%;
-        order: 2;
-        display: grid !important;
-        grid-template-columns: 1fr;
-        height: auto;
-        min-height: 0;
-        max-height: 40vh;
-        overflow-y: auto;
-        margin-top: 10px;
-        padding: 10px;
-        background: #0f172a;
-        border: 1px solid #334155;
-        border-radius: 14px;
-        box-shadow: none;
-      }
-      #music-player-bar.music-expanded #music-drawer.hidden {
-        display: none !important;
-      }
-      #music-player-bar.music-expanded .music-library-column {
-        border-right: 0;
-        border-bottom: 1px solid #263449;
-        padding-right: 0;
-        padding-bottom: 8px;
       }
       #mobile-inline-submit-bar,
       #mobile-room-submit-bar {
@@ -1366,7 +1344,7 @@
         <div id="playlist-items" class="mt-1 max-h-32 overflow-y-auto divide-y text-xs" style="border-color:#263449"></div>
       </div>
     </div>
-    <button id="music-close-btn" onclick="toggleMusicPlayer()" aria-label="Đóng trình phát nhạc" title="Đóng" class="hidden absolute top-2 right-2 z-10 w-8 h-8 rounded-full bg-rose-700 text-white text-lg font-black items-center justify-center shadow-lg border border-white/30">×</button>
+    <button id="music-close-btn" onclick="toggleMusicDrawer()" aria-label="Đóng trình phát nhạc" title="Đóng" class="hidden absolute top-2 right-2 z-10 w-8 h-8 rounded-full bg-rose-700 text-white text-lg font-black items-center justify-center shadow-lg border border-white/30">×</button>
     <div class="music-player-content max-w-7xl mx-auto flex items-center justify-between gap-2">
       <div class="flex items-center gap-2.5 min-w-0 flex-1">
         <div id="music-disc" class="w-9 h-9 rounded-full bg-slate-950 text-white flex items-center justify-center text-sm shadow shrink-0 disc-spin disc-paused">🎵</div>
@@ -1379,7 +1357,7 @@
         <button onclick="togglePlayMusic()" id="btn-play-pause" class="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold shadow">▶</button>
         <button onclick="nextTrack()" class="p-1.5 rounded-lg text-xs">⏭</button>
         <button onclick="toggleLoop()" id="btn-loop" class="p-1.5 rounded-lg text-xs opacity-60">🔁</button>
-        <label class="flex items-center gap-1 text-[10px] text-slate-300">🔊<input type="range" id="music-volume" min="0" max="1" step="0.05" value="0.6" oninput="setMusicVolume(this.value)" class="w-16 sm:w-20 cursor-pointer" /></label>
+        <label class="hidden md:flex items-center gap-1 text-[10px] text-slate-400">🔊<input type="range" id="music-volume" min="0" max="1" step="0.05" value="0.6" oninput="setMusicVolume(this.value)" class="w-20" /></label>
         <button onclick="openBoxCustomizer('music-player-box')" class="px-2 py-1.5 rounded-lg text-xs" title="Tùy chỉnh giao diện thanh nhạc">🎨</button>
       </div>
     </div>
@@ -3206,33 +3184,18 @@ function shufflePart1Options(q) {
       return list;
     }
 
-    // Chuẩn hóa dữ liệu Phần II: hỗ trợ cả schema cũ `statements` và schema JSON `subs`.
-    // `subs` dùng { text, ans }, còn giao diện chấm/hiển thị nội bộ dùng cùng cấu trúc đó.
-    function getPart2Statements(q) {
-      if (!q) return [];
-      if (Array.isArray(q.statements) && q.statements.length) return q.statements;
-      if (Array.isArray(q.subs) && q.subs.length) {
-        return q.subs.map(st => ({
-          ...st,
-          text: st.text ?? st.statement ?? st.q ?? '',
-          ans: st.ans
-        }));
-      }
-      return Array.isArray(q.statements) ? q.statements : [];
-    }
-
     function isQuestionAnswered(q) {
       const val = state.userAnswers[q.id];
       if (q._part === 1 || q.options) return val !== undefined && val !== null;
-      if (q._part === 2 || q.statements || q.subs) return val && Object.keys(val).length === (getPart2Statements(q).length || 4);
+      if (q._part === 2 || q.statements) return val && Object.keys(val).length === (q.statements?.length || 4);
       return val !== undefined && String(val).trim() !== '';
     }
 
     function isQuestionCorrect(q) {
       if (q._part === 1 || q.options) return state.userAnswers[q.id] === q.ans;
-      if (q._part === 2 || q.statements || q.subs) {
+      if (q._part === 2 || q.statements) {
         const ansObj = state.userAnswers[q.id] || {};
-        const stmts = getPart2Statements(q);
+        const stmts = Array.isArray(q.statements) ? q.statements : [];
         return stmts.length > 0 && stmts.every((st, i) => ansObj[i] === st.ans);
       }
       const u = String(state.userAnswers[q.id] || '').trim().replace(/,/g, '.').toLowerCase();
@@ -3240,7 +3203,7 @@ function shufflePart1Options(q) {
       return u !== '' && u === a;
     }
 
-    function renderInlineQuestions(ex) {
+    function renderInlineQuestions(ex, updateProgressOnly = false) {
       const container = document.getElementById('inline-questions-container');
       const paletteEl = document.getElementById('inline-question-palette');
       const badgeEl = document.getElementById('inline-nav-badge');
@@ -3263,9 +3226,13 @@ function shufflePart1Options(q) {
       }).join('');
       badgeEl.textContent = `${doneCount}/${allQs.length} câu`;
 
-      container.innerHTML = buildQuestionsListHTML(ex, isSubmitted, false);
-      applyAllSavedBoxStyles();
-      renderMathIfAvailable();
+      // Khi đang nhập câu trả lời ngắn, chỉ cập nhật bảng số câu và tiến độ.
+      // Không dựng lại toàn bộ thẻ câu hỏi để tránh mất focus và nhảy vị trí cuộn.
+      if (!updateProgressOnly) {
+        container.innerHTML = buildQuestionsListHTML(ex, isSubmitted, false);
+        applyAllSavedBoxStyles();
+        renderMathIfAvailable();
+      }
     }
 
     function scrollToInlineQ(qId) {
@@ -3610,7 +3577,7 @@ function shufflePart1Options(q) {
 
       if (q._part === 2) {
         const ansObj = state.userAnswers[q.id] || {};
-        const stmts = getPart2Statements(q);
+        const stmts = Array.isArray(q.statements) ? q.statements : [];
         return `
           <div id="${cardId}" data-box-id="${boxId}" class="custom-box p-4 sm:p-5 space-y-3">
             <button class="box-paint-btn" onclick="openBoxCustomizer('${boxId}')" title="Tùy chỉnh khung câu hỏi này">🎨</button>
@@ -3700,7 +3667,7 @@ function shufflePart1Options(q) {
       saveProgressToLocal();
 
       if (state.isExamRoom) renderExamRoomPalette();
-      else renderInlineQuestions(activeEx);
+      else if (activeEx) renderInlineQuestions(activeEx, true);
     }
 
     /* ---------- 9. TÍNH ĐIỂM & BÁO CÁO TỔNG KẾT ---------- */
@@ -3724,7 +3691,7 @@ function shufflePart1Options(q) {
       p2.forEach(q => {
         maxRawPoints += 1.0;
         const ansObj = state.userAnswers[q.id];
-        const stmts = getPart2Statements(q);
+        const stmts = Array.isArray(q.statements) ? q.statements : [];
         if (ansObj && Object.keys(ansObj).length > 0) {
           answered++;
           let correctSubs = 0;
@@ -3807,7 +3774,7 @@ function shufflePart1Options(q) {
 
       p2.forEach(q => {
         const ansObj = state.userAnswers[q.id] || {};
-        const stmts = getPart2Statements(q);
+        const stmts = Array.isArray(q.statements) ? q.statements : [];
         let subOk = 0;
         stmts.forEach((st, idx) => {
           p2SubTotal++;
@@ -3960,134 +3927,12 @@ function shufflePart1Options(q) {
     }
 
     let playlist = [], currentTrackIdx = -1, isPlaying = false, isShuffle = false, isLoop = false;
-    let ytPlayer = null, ytApiReady = false, pendingYtVideoId = null;
-
-    // Nạp YouTube IFrame Player API để điều khiển âm lượng, Play/Pause và sự kiện hết bài
-    (function loadYoutubeIframeApi() {
-      if (window.YT && window.YT.Player) {
-        ytApiReady = true;
-        return;
-      }
-      const prevReady = window.onYouTubeIframeAPIReady;
-      window.onYouTubeIframeAPIReady = function () {
-        ytApiReady = true;
-        if (typeof prevReady === 'function') prevReady();
-        if (pendingYtVideoId) {
-          const vid = pendingYtVideoId;
-          pendingYtVideoId = null;
-          createOrLoadYtPlayer(vid);
-        }
-      };
-      if (!document.querySelector('script[src*="youtube.com/iframe_api"]')) {
-        const tag = document.createElement('script');
-        tag.src = 'https://www.youtube.com/iframe_api';
-        document.head.appendChild(tag);
-      }
-    })();
-
-    function getCurrentVolumeFloat() {
-      const slider = document.getElementById('music-volume');
-      const v = slider ? parseFloat(slider.value) : 0.6;
-      return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0.6;
-    }
-
-    function createOrLoadYtPlayer(vid) {
-      const ytBox = document.getElementById('yt-embed-box');
-      if (!ytBox) return;
-      ytBox.classList.remove('hidden');
-
-      if (!ytApiReady || !window.YT || !window.YT.Player) {
-        pendingYtVideoId = vid;
-        // Hiển thị tạm iframe chuẩn trong lúc API tải xong
-        ytBox.innerHTML = `<div id="yt-player-target" class="w-full h-full"></div>`;
-        return;
-      }
-
-      if (ytPlayer && typeof ytPlayer.loadVideoById === 'function') {
-        ytPlayer.loadVideoById(vid);
-        ytPlayer.unMute();
-        ytPlayer.setVolume(Math.round(getCurrentVolumeFloat() * 100));
-        return;
-      }
-
-      const playerVars = {
-        autoplay: 1,
-        playsinline: 1,
-        rel: 0,
-        modestbranding: 1
-      };
-      if (window.location.protocol.startsWith('http')) {
-        playerVars.origin = window.location.origin;
-      }
-
-      ytBox.innerHTML = `<div id="yt-player-target" class="w-full h-full"></div>`;
-      ytPlayer = new YT.Player('yt-player-target', {
-        height: '100%',
-        width: '100%',
-        videoId: vid,
-        playerVars,
-        events: {
-          onReady: (e) => {
-            e.target.unMute();
-            e.target.setVolume(Math.round(getCurrentVolumeFloat() * 100));
-            e.target.playVideo();
-          },
-          onStateChange: (e) => {
-            if (e.data === YT.PlayerState.PLAYING) {
-              isPlaying = true;
-              e.target.setVolume(Math.round(getCurrentVolumeFloat() * 100));
-              updatePlayUI();
-            } else if (e.data === YT.PlayerState.PAUSED) {
-              isPlaying = false;
-              updatePlayUI();
-            } else if (e.data === YT.PlayerState.ENDED) {
-              if (isLoop) {
-                e.target.seekTo(0);
-                e.target.playVideo();
-              } else {
-                nextTrack();
-              }
-            }
-          },
-          onError: () => {
-            showToast('⚠️ Video YouTube này chặn nhúng ngoài hoặc không khả dụng.');
-          }
-        }
-      });
-    }
-
-    function destroyYtPlayer() {
-      pendingYtVideoId = null;
-      if (ytPlayer && typeof ytPlayer.destroy === 'function') {
-        try { ytPlayer.destroy(); } catch (e) {}
-      }
-      ytPlayer = null;
-      const ytBox = document.getElementById('yt-embed-box');
-      if (ytBox) {
-        ytBox.classList.add('hidden');
-        ytBox.innerHTML = '';
-      }
-    }
-
     async function initMusicSystem() {
       const ytSaved = JSON.parse(localStorage.getItem('chem12_yt_tracks') || '[]');
       const localSaved = await dbGetAll('music');
-      // Lọc bỏ global_bg_blob (hình/video nền toàn trang) khỏi danh sách nhạc
-      const validAudios = localSaved.filter(item => item && item.id !== 'global_bg_blob' && item.blob);
-      playlist = [
-        ...ytSaved,
-        ...validAudios.map(item => ({
-          id: item.id,
-          type: 'local',
-          title: item.name,
-          url: URL.createObjectURL(item.blob)
-        }))
-      ];
-      const audioEl = document.getElementById('bg-audio-el');
-      if (audioEl) audioEl.volume = getCurrentVolumeFloat();
+      playlist = [...ytSaved, ...localSaved.map(item => ({ id: item.id, type: 'local', title: item.name, url: URL.createObjectURL(item.blob) }))];
       renderPlaylist();
     }
-
     function toggleMusicPlayer() {
       const bar = document.getElementById('music-player-bar');
       const isOpen = bar.classList.toggle('music-expanded');
@@ -4096,244 +3941,91 @@ function shufflePart1Options(q) {
       const stateLabel = document.getElementById('music-compact-state');
       if (stateLabel) stateLabel.textContent = isOpen ? 'Đóng' : 'Mở';
     }
+    
+function toggleMusicDrawer() {
+    const bar = document.getElementById('music-player-bar');
+    const drawer = document.getElementById('music-drawer');
 
-    function toggleMusicDrawer() {
-      const bar = document.getElementById('music-player-bar');
-      const drawer = document.getElementById('music-drawer');
-      if (!bar || !drawer) return;
+    if (!bar || !drawer) return;
 
-      const isOpen = !bar.classList.contains('playlist-open');
-      bar.classList.toggle('playlist-open', isOpen);
-      drawer.classList.toggle('hidden', !isOpen);
+    const isOpen = !bar.classList.contains('playlist-open');
 
-      const button = [...bar.querySelectorAll('button')]
+    bar.classList.toggle('playlist-open', isOpen);
+    drawer.classList.toggle('hidden', !isOpen);
+
+    const button = [...bar.querySelectorAll('button')]
         .find(b => /Playlist|Đóng Playlist/i.test(b.textContent));
-      if (button) {
+
+    if (button) {
         button.setAttribute('aria-expanded', String(isOpen));
-        button.textContent = isOpen ? '✕ Đóng Playlist' : '🎵 Playlist';
-      }
+        button.textContent = isOpen
+            ? '✕ Đóng Playlist'
+            : '🎵 Playlist';
     }
+}
 
-    function extractYoutubeId(url) {
-      const m = url.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([a-zA-Z0-9_-]{11})/);
-      return m ? m[1] : null;
-    }
-
+    function extractYoutubeId(url) { const m = url.match(/(?:v=|youtu\.be\/|embed\/)([a-zA-Z0-9_-]{11})/); return m ? m[1] : null; }
     function addYoutubeTrack() {
-      const inp = document.getElementById('yt-url-input');
-      const vid = extractYoutubeId(inp.value.trim());
+      const inp = document.getElementById('yt-url-input'); const vid = extractYoutubeId(inp.value.trim());
       if (!vid) { showToast('⚠️ Link YouTube không hợp lệ!'); return; }
       playlist.push({ id: 'yt_' + Date.now(), type: 'youtube', title: `YouTube (${vid})`, vid });
       localStorage.setItem('chem12_yt_tracks', JSON.stringify(playlist.filter(t => t.type === 'youtube')));
-      inp.value = '';
-      renderPlaylist();
-      playTrack(playlist.length - 1);
+      inp.value = ''; renderPlaylist(); playTrack(playlist.length - 1);
     }
-
     async function uploadLocalAudioTracks(files) {
-      const fileList = Array.from(files || []);
-      if (!fileList.length) return;
-      const startIdx = playlist.length;
-
-      for (const f of fileList) {
-        try {
-          const mime = f.type || 'audio/mpeg';
-          const buf = await f.arrayBuffer();
-          const audioBlob = new Blob([buf], { type: mime });
-          const id = 'loc_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
-          await dbPut('music', { id, name: f.name, blob: audioBlob });
-          playlist.push({
-            id,
-            type: 'local',
-            title: f.name,
-            url: URL.createObjectURL(audioBlob)
-          });
-        } catch (err) {
-          console.error('Lỗi nạp file nhạc:', f.name, err);
-          showToast(`❌ Không đọc được file: ${f.name}`);
-        }
+      for (const f of files) {
+        const id = 'loc_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
+        await dbPut('music', { id, name: f.name, blob: f });
+        playlist.push({ id, type: 'local', title: f.name, url: URL.createObjectURL(f) });
       }
-
-      renderPlaylist();
-      if (playlist.length > startIdx && (currentTrackIdx === -1 || !isPlaying)) {
-        playTrack(startIdx);
-      }
+      renderPlaylist(); if (currentTrackIdx === -1 && playlist.length) playTrack(0);
     }
-
     function renderPlaylist() {
       const el = document.getElementById('playlist-items');
-      const countEl = document.getElementById('playlist-count');
-      if (countEl) countEl.textContent = playlist.length;
-      if (!el) return;
-
       el.innerHTML = playlist.length ? playlist.map((t, i) => `
-        <div class="py-1.5 px-2 flex items-center justify-between gap-2 ${i === currentTrackIdx ? 'bg-teal-700/15 font-bold text-emerald-400' : ''}">
+        <div class="py-1.5 px-2 flex items-center justify-between gap-2 ${i === currentTrackIdx ? 'bg-teal-700/10 font-bold text-teal-600' : ''}">
           <button onclick="playTrack(${i})" class="truncate text-left flex-1">${t.type === 'youtube' ? '📺' : '🎵'} ${t.title}</button>
-          <button onclick="removeTrack(${i})" class="text-slate-400 hover:text-rose-500 px-1">✕</button>
-        </div>`).join('') : `<div class="py-2 text-center text-slate-400">Chưa có bài nhạc nào.</div>`;
+          <button onclick="removeTrack(${i})" class="text-slate-400 hover:text-rose-600 px-1">✕</button>
+        </div>`).join('') : `<div class="py-2 text-center" style="color: var(--muted-color);">Chưa có bài nhạc nào.</div>`;
     }
-
     async function removeTrack(idx) {
-      const target = playlist[idx];
-      if (!target) return;
-      if (target.type === 'local') {
-        if (target.url) URL.revokeObjectURL(target.url);
-        await dbDelete('music', target.id);
-      }
+      if (playlist[idx].type === 'local') await dbDelete('music', playlist[idx].id);
       playlist.splice(idx, 1);
       localStorage.setItem('chem12_yt_tracks', JSON.stringify(playlist.filter(x => x.type === 'youtube')));
-
-      if (idx === currentTrackIdx) {
-        const audioEl = document.getElementById('bg-audio-el');
-        if (audioEl) { audioEl.pause(); audioEl.removeAttribute('src'); }
-        destroyYtPlayer();
-        currentTrackIdx = -1;
-        isPlaying = false;
-        document.getElementById('music-title').textContent = 'Chưa chọn nhạc nền học tập';
-        document.getElementById('music-sub').textContent = 'Hỗ trợ YouTube & MP3 Offline';
-        updatePlayUI();
-      } else if (idx < currentTrackIdx) {
-        currentTrackIdx--;
-      }
       renderPlaylist();
     }
-
-    async function clearPlaylist() {
-      for (const t of playlist) {
-        if (t.type === 'local') {
-          if (t.url) URL.revokeObjectURL(t.url);
-          await dbDelete('music', t.id);
-        }
-      }
-      playlist = [];
-      localStorage.removeItem('chem12_yt_tracks');
-      const audioEl = document.getElementById('bg-audio-el');
-      if (audioEl) { audioEl.pause(); audioEl.removeAttribute('src'); }
-      destroyYtPlayer();
-      currentTrackIdx = -1;
-      isPlaying = false;
-      document.getElementById('music-title').textContent = 'Chưa chọn nhạc nền học tập';
-      document.getElementById('music-sub').textContent = 'Hỗ trợ YouTube & MP3 Offline';
-      updatePlayUI();
-      renderPlaylist();
-    }
-
     function playTrack(idx) {
       if (!playlist[idx]) return;
-      currentTrackIdx = idx;
-      const t = playlist[idx];
-      const audioEl = document.getElementById('bg-audio-el');
+      currentTrackIdx = idx; const t = playlist[idx];
+      const audioEl = document.getElementById('bg-audio-el'), ytBox = document.getElementById('yt-embed-box');
       document.getElementById('music-title').textContent = t.title;
-      document.getElementById('music-sub').textContent = t.type === 'local' ? 'Nhạc từ thiết bị (Offline)' : 'Đang phát từ YouTube';
-
       if (t.type === 'local') {
-        destroyYtPlayer();
-        audioEl.pause();
-        audioEl.src = t.url;
-        audioEl.volume = getCurrentVolumeFloat();
-        audioEl.load();
-        audioEl.play().then(() => {
-          isPlaying = true;
-          updatePlayUI();
-        }).catch(err => {
-          console.warn('Lỗi phát audio:', err);
-          isPlaying = false;
-          updatePlayUI();
-          showToast('⚠️ Trình duyệt chặn tự phát hoặc không hỗ trợ định dạng file này. Hãy bấm nút ▶.');
-        });
+        ytBox.classList.add('hidden'); ytBox.innerHTML = ''; audioEl.src = t.url; audioEl.play();
       } else {
-        audioEl.pause();
-        audioEl.removeAttribute('src');
-        createOrLoadYtPlayer(t.vid);
-        isPlaying = true;
+        audioEl.pause(); ytBox.classList.remove('hidden');
+        ytBox.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${t.vid}?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
       }
-      updatePlayUI();
-      renderPlaylist();
+      isPlaying = true; updatePlayUI(); renderPlaylist();
     }
-
     function togglePlayMusic() {
       if (!playlist.length) { toggleMusicDrawer(); return; }
       if (currentTrackIdx === -1) { playTrack(0); return; }
-      const cur = playlist[currentTrackIdx];
-
-      if (cur.type === 'local') {
-        const audioEl = document.getElementById('bg-audio-el');
-        if (audioEl.paused) {
-          audioEl.volume = getCurrentVolumeFloat();
-          audioEl.play().then(() => {
-            isPlaying = true;
-            updatePlayUI();
-          }).catch(() => showToast('⚠️ Không thể phát file nhạc này.'));
-        } else {
-          audioEl.pause();
-          isPlaying = false;
-          updatePlayUI();
-        }
-      } else if (cur.type === 'youtube') {
-        if (ytPlayer && typeof ytPlayer.getPlayerState === 'function') {
-          const st = ytPlayer.getPlayerState();
-          if (st === YT.PlayerState.PLAYING) {
-            ytPlayer.pauseVideo();
-            isPlaying = false;
-          } else {
-            ytPlayer.unMute();
-            ytPlayer.setVolume(Math.round(getCurrentVolumeFloat() * 100));
-            ytPlayer.playVideo();
-            isPlaying = true;
-          }
-          updatePlayUI();
-        } else {
-          playTrack(currentTrackIdx);
-        }
+      const audioEl = document.getElementById('bg-audio-el');
+      if (playlist[currentTrackIdx].type === 'local') {
+        if (audioEl.paused) { audioEl.play(); isPlaying = true; } else { audioEl.pause(); isPlaying = false; }
+        updatePlayUI();
       }
     }
-
     function updatePlayUI() {
       document.getElementById('btn-play-pause').textContent = isPlaying ? '⏸' : '▶';
       document.getElementById('music-disc').classList.toggle('disc-paused', !isPlaying);
     }
-
-    function nextTrack() {
-      if (playlist.length) {
-        playTrack(isShuffle ? Math.floor(Math.random() * playlist.length) : (currentTrackIdx + 1) % playlist.length);
-      }
-    }
-
-    function prevTrack() {
-      if (playlist.length) {
-        playTrack((currentTrackIdx - 1 + playlist.length) % playlist.length);
-      }
-    }
-
-    function onAudioEnded() {
-      if (isLoop) playTrack(currentTrackIdx);
-      else nextTrack();
-    }
-
-    function toggleShuffle() {
-      isShuffle = !isShuffle;
-      document.getElementById('btn-shuffle').classList.toggle('opacity-60', !isShuffle);
-    }
-
-    function toggleLoop() {
-      isLoop = !isLoop;
-      document.getElementById('btn-loop').classList.toggle('opacity-60', !isLoop);
-    }
-
-    function setMusicVolume(v) {
-      const vol = Math.min(1, Math.max(0, parseFloat(v) || 0));
-      const audioEl = document.getElementById('bg-audio-el');
-      if (audioEl) audioEl.volume = vol;
-
-      if (ytPlayer && typeof ytPlayer.setVolume === 'function') {
-        try {
-          if (vol > 0 && typeof ytPlayer.isMuted === 'function' && ytPlayer.isMuted()) {
-            ytPlayer.unMute();
-          }
-          ytPlayer.setVolume(Math.round(vol * 100));
-        } catch (e) {}
-      }
-    }
+    function nextTrack() { if (playlist.length) playTrack(isShuffle ? Math.floor(Math.random() * playlist.length) : (currentTrackIdx + 1) % playlist.length); }
+    function prevTrack() { if (playlist.length) playTrack((currentTrackIdx - 1 + playlist.length) % playlist.length); }
+    function onAudioEnded() { if (isLoop) playTrack(currentTrackIdx); else nextTrack(); }
+    function toggleShuffle() { isShuffle = !isShuffle; document.getElementById('btn-shuffle').classList.toggle('opacity-50', !isShuffle); }
+    function toggleLoop() { isLoop = !isLoop; document.getElementById('btn-loop').classList.toggle('opacity-50', !isLoop); }
+    function setMusicVolume(v) { document.getElementById('bg-audio-el').volume = parseFloat(v); }
 
     let encConfig = { enabled: true, interval: 3, mode: 'basic' }, encAudios = [];
     async function initEncourageSystem() {
@@ -5225,19 +4917,11 @@ function quickExpSearch(text) {
 
 // Tạm dừng nhạc nền trên trang ôn tập nếu đang phát để tránh chồng tiếng
 function pauseBackgroundMusicIfPlaying() {
-    const bgAudio = document.getElementById('bg-audio-el');
+    const bgAudio = document.querySelector('audio');
     if (bgAudio && !bgAudio.paused) bgAudio.pause();
-    if (ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
-        try { ytPlayer.pauseVideo(); } catch (e) {}
-    } else {
-        const ytBgFrame = document.querySelector('#music-player-bar iframe');
-        if (ytBgFrame && ytBgFrame.contentWindow) {
-            ytBgFrame.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
-        }
-    }
-    if (typeof isPlaying !== 'undefined' && isPlaying) {
-        isPlaying = false;
-        if (typeof updatePlayUI === 'function') updatePlayUI();
+    const ytBgFrame = document.querySelector('#music-player-bar iframe');
+    if (ytBgFrame && ytBgFrame.contentWindow) {
+        ytBgFrame.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
     }
 }
 
@@ -5540,7 +5224,6 @@ function renderExperimentResults(data, isCached) {
         </div>
     </div>
 </div>
-<script data-goatcounter="https://huyhuy13.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+
 </body>
 </html>
