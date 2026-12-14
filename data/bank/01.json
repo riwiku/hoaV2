@@ -4,7 +4,7 @@
   "part1": [
     {
       "id": "p1-001",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Polymer nào dưới đây được điều chế bằng phản ứng trùng hợp?",
@@ -19,7 +19,7 @@
     },
     {
       "id": "p1-002",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Chất nào sau đây là amine bậc II?",
@@ -34,7 +34,7 @@
     },
     {
       "id": "p1-003",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Thuốc thử được dùng để phân biệt Ala - Ala - Gly với Gly - Ala là",
@@ -49,7 +49,7 @@
     },
     {
       "id": "p1-004",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Sức điện động chuẩn của pin điện hóa được xác định:",
@@ -64,7 +64,7 @@
     },
     {
       "id": "p1-005",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine & Amino acid",
       "level": "thong-hieu",
       "q": "Cho các chất: aniline, phenylammonium chloride, alanine, Gly-Ala. Số chất phản ứng được với $\\ce{NaOH}$ trong dung dịch là",
@@ -79,7 +79,7 @@
     },
     {
       "id": "p1-006",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Trong phản ứng với các chất hoặc cặp chất dưới đây, phản ứng nào giữ nguyên mạch polymer?",
@@ -94,7 +94,7 @@
     },
     {
       "id": "p1-007",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "nhan-biet",
       "q": "Amino acid X có phân tử khối bằng 147. Tên gọi của X là",
@@ -109,7 +109,7 @@
     },
     {
       "id": "p1-008",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Hợp chất đường chiếm thành phần chủ yếu trong cây mía, hoa thốt nốt và củ cải đường là",
@@ -124,7 +124,7 @@
     },
     {
       "id": "p1-009",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "thong-hieu",
       "q": "Thuốc thử được dùng để phân biệt 3 ống nghiệm đựng 3 dung dịch riêng biệt Lysine, Alanine, Glutamic acid là",
@@ -139,7 +139,7 @@
     },
     {
       "id": "p1-010",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "nhan-biet",
       "q": "Amino acid đầu N của phân tử tetrapeptide Val-Ala-Lys-Gly là",
@@ -154,7 +154,7 @@
     },
     {
       "id": "p1-011",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Chất nào sau đây là ester?",
@@ -169,7 +169,7 @@
     },
     {
       "id": "p1-012",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Để thử tính chất hóa học của protein một học sinh có làm một số thí nghiệm, kết quả của thí nghiệm nào sau đây không chính xác?",
@@ -184,7 +184,7 @@
     },
     {
       "id": "p1-013",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Khi pin Galvani $\\ce{Zn-Cu}$ hoạt động thì",
@@ -199,7 +199,7 @@
     },
     {
       "id": "p1-014",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "PP là polymer có nhiều ứng dụng rộng rãi (áo mưa, khăn trải bàn, túi ni-lông). Có thể điều chế PP bằng phản ứng trùng hợp monomer nào sau đây?",
@@ -214,7 +214,7 @@
     },
     {
       "id": "p1-015",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "nhan-biet",
       "q": "Cho tetrapeptide X: Gly-Ala-Gly-Val. Số liên kết peptide có trong X là",
@@ -229,7 +229,7 @@
     },
     {
       "id": "p1-016",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Polymer X là chất dẻo trong suốt, có khả năng cho ánh sáng truyền qua tốt nên được dùng chế tạo thủy tinh hữu cơ plexiglas. Tên gọi của X là",
@@ -244,7 +244,7 @@
     },
     {
       "id": "p1-017",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Ethyl acetate được dùng nhiều trong tách chiết (tách caffein khỏi cà phê), là do",
@@ -259,7 +259,7 @@
     },
     {
       "id": "p1-018",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "van-dung",
       "q": "Dung dịch glucose ($\\ce{C6H12O6}$) 5%, có khối lượng riêng là $1,02\\text{ g/mL}$, phản ứng oxi hoá 1 mol glucose tạo thành $\\ce{CO2(g)}$ và $\\ce{H2O(l)}$ tỏa ra nhiệt lượng là $2803,0\\text{ kJ}$. Một người bệnh được truyền một chai chứa $500\\text{ mL}$ dung dịch glucose 5%. Năng lượng tối đa từ phản ứng oxi hoá hoàn toàn glucose mà bệnh nhân đó có thể nhận được là",
@@ -274,7 +274,7 @@
     },
     {
       "id": "p1-019",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Xà phòng có thành phần chính là",
@@ -289,7 +289,7 @@
     },
     {
       "id": "p1-020",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Carbohydrate là những hợp chất hữu cơ tạp chức và thường có công thức chung là $\\ce{C_n(H2O)_m}$. Chất nào sau đây thuộc loại carbohydrate?",
@@ -304,7 +304,7 @@
     },
     {
       "id": "p1-021",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Amine nào sau đây tồn tại ở trạng thái lỏng trong điều kiện thường?",
@@ -319,7 +319,7 @@
     },
     {
       "id": "p1-022",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Vật liệu polymer tổng hợp E có hình sợi dài, mảnh, dai, bền với nhiệt và giữ nhiệt tốt nên thường được dùng để dệt vải may quần áo ấm, vải bạt, mái hiên ngoài trời. Vật liệu E là",
@@ -334,7 +334,7 @@
     },
     {
       "id": "p1-023",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Đậu nành là nguồn cung cấp protein thực vật dồi dào. Phân tích một mẫu đậu nành khô có khối lượng 500 gam, người ta thấy tổng hàm lượng protein chiếm khoảng 36% khối lượng. Trong đó, glycinin là protein chính, chiếm khoảng 40% khối lượng protein tổng số. Khối lượng glycinin có trong mẫu đậu nành trên là",
@@ -349,7 +349,7 @@
     },
     {
       "id": "p1-024",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Cho các tơ sau: visco, cellulose acetate, nylon-6, nylon-6,6, nylon-7. Số tơ nhân tạo (bán tổng hợp) là",
@@ -364,7 +364,7 @@
     },
     {
       "id": "p1-025",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Benzyl acetate là một ester có mùi thơm của hoa nhài. Công thức của benzyl acetate là",
@@ -380,7 +380,7 @@
     },
     {
       "id": "p1-026",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "nhan-biet",
       "q": "Chất rắn không màu, dễ tan trong nước, kết tinh ở điều kiện thường là",
@@ -395,7 +395,7 @@
     },
     {
       "id": "p1-027",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "PPF (poly(phenol formaldehyde)) là polymer có tính chất cách điện, cách nhiệt, được ứng dụng rộng rãi trong sản xuất các sản phẩm có độ cứng, chịu được nhiệt độ cao và chống cháy. Trong công nghiệp, PPF được điều chế bằng phản ứng trùng ngưng của hai chất nào sau đây?",
@@ -410,7 +410,7 @@
     },
     {
       "id": "p1-028",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Trong sơ đồ phản ứng sau:<br>(1) $\\text{Tinh bột} \\rightarrow \\text{glucose} \\rightarrow X + \\ce{CO2}$<br>(2) $X + \\ce{O2} \\xrightarrow{\\text{men giấm}} Y + \\ce{H2O}$<br>Các chất X, Y lần lượt là",
@@ -425,7 +425,7 @@
     },
     {
       "id": "p1-029",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho một pin điện hóa được tạo bởi các cặp oxi hóa – khử $\\ce{Fe^{2+}/Fe}$ và $\\ce{Ag^+/Ag}$ ở điều kiện chuẩn. Quá trình xảy ra ở cực âm (anode) khi pin hoạt động là",
@@ -440,7 +440,7 @@
     },
     {
       "id": "p1-030",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Phản ứng nào sau đây không xảy ra?",
@@ -455,7 +455,7 @@
     },
     {
       "id": "p1-031",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Dung dịch làm quỳ tím chuyển sang màu xanh là",
@@ -470,7 +470,7 @@
     },
     {
       "id": "p1-032",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Tính chất vật lí chung của polymer là",
@@ -485,7 +485,7 @@
     },
     {
       "id": "p1-033",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Phát biểu nào sau đây là sai?",
@@ -500,7 +500,7 @@
     },
     {
       "id": "p1-034",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Cho các thí nghiệm sau:<br>• Saccharose + $\\ce{Cu(OH)2}$;<br>• Fructose + $\\ce{H2}$ ($\\text{Ni}, t^\\circ$);<br>• Fructose + dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$;<br>• Glucose + dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$;<br>• Saccharose + dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$.<br>Có bao nhiêu thí nghiệm có phản ứng hóa học xảy ra (với điều kiện, xúc tác thích hợp)?",
@@ -515,7 +515,7 @@
     },
     {
       "id": "p1-035",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Cho một loại chất béo còn chứa một lượng acid béo tự do ($\\ce{RCOOH}$). Người ta nấu 2,145 kg chất béo đó với một lượng vừa đủ dung dịch chứa 0,26 kg $\\ce{NaOH}$. Sau khi phản ứng xảy ra hoàn toàn thu được 0,184 kg glycerol. Khối lượng xà phòng thu được bằng bao nhiêu gam? Biết rằng trong loại xà phòng đó có chứa 72% khối lượng là muối sodium của các acid béo.",
@@ -530,7 +530,7 @@
     },
     {
       "id": "p1-036",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "nhan-biet",
       "q": "Alanine có công thức cấu tạo là",
@@ -545,7 +545,7 @@
     },
     {
       "id": "p1-037",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Công thức cấu tạo của methyl propionate là",
@@ -560,7 +560,7 @@
     },
     {
       "id": "p1-038",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Chất nào sau đây thuộc loại acid béo omega-3?",
@@ -581,7 +581,7 @@
     },
     {
       "id": "p1-039",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Chất nào sau đây là thành phần chủ yếu của xà phòng?",
@@ -596,7 +596,7 @@
     },
     {
       "id": "p1-040",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Khi thủy phân hoàn toàn 8,90 gam một loại chất béo X (chứa 90% tristearin về khối lượng, còn lại là tạp chất trơ không phản ứng với kiềm) bằng dung dịch $\\ce{NaOH}$ vừa đủ, thu được dung dịch chứa $m$ gam muối sodium stearate. Giá trị của $m$ là",
@@ -611,7 +611,7 @@
     },
     {
       "id": "p1-041",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Cho công thức khung phân tử của acid béo sau:<br>Tên gọi của acid béo trên là",
@@ -627,7 +627,7 @@
     },
     {
       "id": "p1-042",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "“Tinh bột là …(1)… thiên nhiên, gồm amylose và amylopectin, có công thức chung là …(2)… Trong cấu tạo amylose dạng mạch dài, không nhánh, xoắn lại được hình thành từ các đơn vị …(3)… liên kết với nhau bằng liên kết …(4)…”. Nội dung phù hợp trong ô trống (1), (2) và (4) lần lượt là:",
@@ -642,7 +642,7 @@
     },
     {
       "id": "p1-043",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Công thức cấu tạo dạng mạch vòng $\\alpha$-fructose là",
@@ -663,7 +663,7 @@
     },
     {
       "id": "p1-044",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "X và Y là hai carbohydrate. X là chất rắn, ở dạng bột vô định hình, màu trắng, không tan trong nước lạnh. Y là loại đường phổ biến nhất, có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Tên gọi của X, Y lần lượt là",
@@ -678,7 +678,7 @@
     },
     {
       "id": "p1-045",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Hợp chất nào dưới đây thuộc loại arylamine?",
@@ -693,7 +693,7 @@
     },
     {
       "id": "p1-046",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "thong-hieu",
       "q": "Cho hình vẽ sau của amino acid X trong môi trường $\\text{pH} = 6$ dưới tác dụng của điện trường:<br>X có thể là",
@@ -709,7 +709,7 @@
     },
     {
       "id": "p1-047",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "nhan-biet",
       "q": "Trong môi trường kiềm, chất tác dụng với $\\ce{Cu(OH)2}$ tạo sản phẩm màu tím là",
@@ -724,7 +724,7 @@
     },
     {
       "id": "p1-048",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "van-dung",
       "q": "Thủy phân hoàn toàn 14,6 gam một dipeptide mạch hở X (tạo bởi hai $\\alpha$-amino acid no, mạch hở, phân tử chứa 1 nhóm $-\\ce{NH2}$ và 1 nhóm $-\\ce{COOH}$) bằng dung dịch $\\ce{NaOH}$ dư, thu được 20,8 gam hỗn hợp muối khan. Công thức của X là",
@@ -739,7 +739,7 @@
     },
     {
       "id": "p1-049",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Trùng hợp propylene thu được polymer có tên gọi là",
@@ -754,7 +754,7 @@
     },
     {
       "id": "p1-050",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Tơ nào sau đây thuộc loại tơ tổng hợp?",
@@ -769,7 +769,7 @@
     },
     {
       "id": "p1-051",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?",
@@ -784,7 +784,7 @@
     },
     {
       "id": "p1-052",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Kí hiệu cặp oxi hóa – khử ứng với quá trình khử: $\\ce{Fe^{3+} + 1e -> Fe^{2+}}$ là",
@@ -799,7 +799,7 @@
     },
     {
       "id": "p1-053",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho thế điện cực chuẩn của hai cặp oxi hóa – khử: $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,76\\text{ V}$ và $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,34\\text{ V}$. Nhận xét nào sau đây đúng ở điều kiện chuẩn?",
@@ -814,7 +814,7 @@
     },
     {
       "id": "p1-054",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Ester no, đơn chức, mạch hở có công thức phân tử là",
@@ -829,7 +829,7 @@
     },
     {
       "id": "p1-055",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Thủy phân ethyl acetate trong môi trường acid hoặc trong môi trường kiềm đều thu được chất nào sau đây?",
@@ -844,7 +844,7 @@
     },
     {
       "id": "p1-056",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Phát biểu nào sau đây không đúng?",
@@ -859,7 +859,7 @@
     },
     {
       "id": "p1-057",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Trong số các chất sau đây, chất nào có nhiệt độ sôi nhỏ nhất?",
@@ -874,7 +874,7 @@
     },
     {
       "id": "p1-058",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Phản ứng hóa học nào sau đây xảy ra thuận nghịch?",
@@ -889,7 +889,7 @@
     },
     {
       "id": "p1-059",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Thành phần chính của chất giặt rửa tổng hợp thường là",
@@ -904,7 +904,7 @@
     },
     {
       "id": "p1-060",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Thuỷ phân saccharose, thu được hai monosaccharide X và Y. Chất X có nhiều trong quả nho chín. Phát biểu nào sau đây đúng?",
@@ -919,7 +919,7 @@
     },
     {
       "id": "p1-061",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Monosaccharide X dùng trong công nghiệp để tráng bạc lên bề mặt thuỷ tinh trong sản xuất ruột phích. Cùng với $\\ce{Ag}$, sản phẩm hữu cơ được tạo thành khi cho X tác dụng với lượng dư dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$ là",
@@ -934,7 +934,7 @@
     },
     {
       "id": "p1-062",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Nhận xét nào dưới đây là không đúng khi nói về glucose và fructose?",
@@ -949,7 +949,7 @@
     },
     {
       "id": "p1-063",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "Phát biểu nào dưới đây không đúng?",
@@ -964,7 +964,7 @@
     },
     {
       "id": "p1-064",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "van-dung",
       "q": "Một công ty sản xuất nylon-6,6 từ adipic acid và hexamethylenediamine theo phương trình phản ứng:<br>$n\\ce{HOOC(CH2)4COOH} + n\\ce{H2N(CH2)6NH2 -> [-OC(CH2)4CONH(CH2)6NH-]_n} + 2n\\ce{H2O}$<br>Trong một lô hàng nhập nguyên liệu:<br>- Adipic acid: Nhập kho 1460 kg, nhưng 10% khối lượng bị hư hỏng trong quá trình bảo quản.<br>- Hexamethylenediamine: Nhập kho 713 kg (khối lượng đảm bảo không có hỏng hóc hay thiếu hụt).<br>Khối lượng nylon-6,6 tối đa có thể thu được trong điều kiện thực tế là bao nhiêu kg, biết rằng hiệu suất phản ứng của quá trình sản xuất đạt 92%?",
@@ -979,7 +979,7 @@
     },
     {
       "id": "p1-065",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Cây cao su là loại cây công nghiệp có giá trị kinh tế cao. Chất lỏng thu được từ cây cao su giống như nhựa cây (gọi là mủ cao su) được dùng để sản xuất cao su tự nhiên. Cao su tự nhiên là một loại polymer có chứa các mắt xích của chất nào sau đây?",
@@ -994,7 +994,7 @@
     },
     {
       "id": "p1-066",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Polysaccharide mạch phân nhánh, có nhiều trong các loại ngũ cốc, thường được sử dụng làm lương thực là",
@@ -1009,7 +1009,7 @@
     },
     {
       "id": "p1-067",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Trong phân tử amine, nguyên tử nitrogen còn một cặp electron chưa liên kết nên có thể tạo ra liên kết …… (giống $\\ce{NH3}$), do đó các amine có tính chất hóa học tương tự ammonia. Cụm từ điền vào khoảng trống là",
@@ -1024,7 +1024,7 @@
     },
     {
       "id": "p1-068",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "nhan-biet",
       "q": "Chất X vừa tác dụng được với acid, vừa tác dụng được với base. Chất X là",
@@ -1039,7 +1039,7 @@
     },
     {
       "id": "p1-069",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Cho các phát biểu sau:<br>(a) Protein dạng hình cầu và dạng hình sợi đều tan tốt trong nước.<br>(b) Một trong những tính chất hóa học đặc trưng của protein là phản ứng thủy phân.<br>(c) Phản ứng của protein với nitric acid cho kết tủa màu tím.<br>(d) Sự đông tụ sẽ làm cấu tạo ban đầu của protein bị biến đổi.<br>(e) Trong cơ thể, enzyme đóng vai trò là chất xúc tác sinh học.<br>Những phát biểu đúng là",
@@ -1054,7 +1054,7 @@
     },
     {
       "id": "p1-070",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Vật liệu composite là loại vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau tạo nên vật liệu mới có các tính chất vượt trội so với các vật liệu ban đầu. Vật liệu composite thường bao gồm hai thành phần chính là",
@@ -1069,7 +1069,7 @@
     },
     {
       "id": "p1-071",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Khi thế điện cực chuẩn của hai cặp oxi hóa - khử được so sánh, cặp nào có giá trị thế điện cực chuẩn nhỏ hơn thì",
@@ -1084,7 +1084,7 @@
     },
     {
       "id": "p1-072",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Khi pin Galvani $\\ce{Zn - Cu}$ hoạt động thì nồng độ",
@@ -1099,7 +1099,7 @@
     },
     {
       "id": "p1-073",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Xà phòng hoá hoàn toàn ester có công thức hoá học $\\ce{CH3COOC2H5}$ trong dung dịch $\\ce{KOH}$ dư đun nóng, thu được sản phẩm gồm",
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "p1-074",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Cho các chất sau: $\\ce{CH2=CHCl}$, $\\ce{CH2=CH-CH3}$, $\\ce{CH2=CH-CH=CH2}$, $\\ce{CH3-CH2-CH2-CH3}$ và $\\ce{H2N[CH2]5COOH}$. Số chất có khả năng tham gia phản ứng trùng hợp là",
@@ -1129,7 +1129,7 @@
     },
     {
       "id": "p1-075",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Xét phản ứng hoá học giữa hai cặp oxi hoá - khử của kim loại: $\\ce{R + 2M^+ -> R^{2+} + 2M}$. Biết giá trị thế điện cực chuẩn các cặp oxi hoá - khử $\\ce{M^+/M}$ và $\\ce{R^{2+}/R}$ lần lượt là $x\\text{ (V)}$ và $y\\text{ (V)}$. Nhận xét nào sau đây đúng?",
@@ -1144,7 +1144,7 @@
     },
     {
       "id": "p1-076",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Cho các chất: ethanol, acetic acid, methyl formate, propionic acid. Chất nào có nhiệt độ sôi thấp nhất?",
@@ -1159,7 +1159,7 @@
     },
     {
       "id": "p1-077",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Cặp chất nào sau đây có thể phân biệt bằng thuốc thử Tollens?",
@@ -1174,7 +1174,7 @@
     },
     {
       "id": "p1-078",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "van-dung",
       "q": "Theo thống kê của các chuyên gia, trong 100 gam gạo trắng có chứa tới 80 gam tinh bột. Từ 400 gói bột gạo trắng có khối lượng tịnh là 400 g nếu sử dụng phương pháp phổ biến và hiệu quả nhất là sử dụng enzyme glucoamylase trong điều kiện tối ưu có thể đạt hiệu suất chuyển hóa 90% glucose từ khối lượng tinh bột ban đầu. Tính khối lượng (kg) glucose thu được với hiệu suất toàn bộ quá trình là 90% (làm tròn kết quả đến hàng đơn vị).",
@@ -1189,7 +1189,7 @@
     },
     {
       "id": "p1-079",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Methyl acrylate là một chất kích thích mạnh, có thể gây chóng mặt, đau đầu, hoa mắt và khó thở khi tiếp xúc với da hoặc hít phải. Ester này có công thức cấu tạo thu gọn là",
@@ -1204,7 +1204,7 @@
     },
     {
       "id": "p1-080",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Cellulose có cấu tạo mạch không phân nhánh, mỗi gốc $\\ce{C6H10O5}$ có 3 nhóm $-\\ce{OH}$, nên có thể viết là",
@@ -1219,7 +1219,7 @@
     },
     {
       "id": "p1-081",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Ở nhiệt độ thường, nhỏ vài giọt dung dịch iodine vào hồ tinh bột thấy xuất hiện màu",
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "p1-082",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Chất được dùng nhiều làm màng mỏng, vật liệu cách điện, bình chứa là",
@@ -1249,7 +1249,7 @@
     },
     {
       "id": "p1-083",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "nhan-biet",
       "q": "Dung dịch chất nào sau đây làm quỳ tím chuyển thành màu xanh?",
@@ -1264,7 +1264,7 @@
     },
     {
       "id": "p1-084",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Poly(vinyl chloride) (PVC) là một loại chất dẻo phổ biến, được sử dụng làm vỏ dây điện, ống dẫn nước thải, áo mưa, vải giả da,... PVC có công thức cấu tạo là",
@@ -1285,7 +1285,7 @@
     },
     {
       "id": "p1-085",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Để hạn chế tình trạng ô nhiễm môi trường khi sử dụng đồ nhựa, có thể thực hiện biện pháp như hình bên. Nội dung của biện pháp này là",
@@ -1301,7 +1301,7 @@
     },
     {
       "id": "p1-086",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Thế điện cực chuẩn của một kim loại là gì?",
@@ -1316,7 +1316,7 @@
     },
     {
       "id": "p1-087",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Phát biểu nào sau đây là không đúng khi nói về pin nhiên liệu?",
@@ -1331,7 +1331,7 @@
     },
     {
       "id": "p1-088",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Xà phòng hóa chất nào sau đây thu được glycerol?",
@@ -1346,7 +1346,7 @@
     },
     {
       "id": "p1-089",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Mạch nha là tên gọi khác của carbohydrate nào sau đây?",
@@ -1361,7 +1361,7 @@
     },
     {
       "id": "p1-090",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Phát biểu nào sau đây về xà phòng là đúng?",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "p1-091",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "Cho từ từ đến dư methylamine vào dung dịch $\\ce{FeCl3}$, hiện tượng quan sát được là",
@@ -1391,7 +1391,7 @@
     },
     {
       "id": "p1-092",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "Cho các phát biểu sau:<br>(a) Ở nhiệt độ thường, $\\ce{Cu(OH)2}$ tan được trong dung dịch glycerol.<br>(b) Triolein phản ứng được với nước bromine.<br>(c) Ứng với công thức phân tử $\\ce{C3H9N}$ có 4 đồng phân amine.<br>(d) Aniline là chất lỏng tan tốt trong nước do tạo liên kết hydrogen với nước.<br>Số phát biểu đúng là",
@@ -1406,7 +1406,7 @@
     },
     {
       "id": "p1-093",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Cho các phát biểu sau về carbohydrate:<br>(a) Saccharose và fructose không phải là đường khử.<br>(b) Amylopectin phân nhánh là do sự xuất hiện của liên kết $\\alpha$-1,6-glycoside.<br>(c) Cellulose không phân nhánh do chỉ xuất hiện liên kết $\\beta$-1,4-glycoside.<br>(d) Saccharose và maltose đều bị thủy phân trong môi trường acid.<br>Số phát biểu đúng là",
@@ -1421,7 +1421,7 @@
     },
     {
       "id": "p1-094",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Chất giặt rửa tổng hợp sodium laurylsulfate có công thức cấu tạo như hình. Nhóm được khoanh tròn trong công thức trên là",
@@ -1437,7 +1437,7 @@
     },
     {
       "id": "p1-095",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Hai chất đồng phân của nhau là",
@@ -1452,7 +1452,7 @@
     },
     {
       "id": "p1-096",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Dung dịch chất nào sau đây hòa tan $\\ce{Cu(OH)2}$ thu được dung dịch có màu xanh lam?",
@@ -1467,7 +1467,7 @@
     },
     {
       "id": "p1-097",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Chất nào sau đây là amine bậc ba?",
@@ -1482,7 +1482,7 @@
     },
     {
       "id": "p1-098",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "Cho từ từ đến dư methylamine vào dung dịch $\\ce{CuSO4}$, hiện tượng quan sát được là",
@@ -1497,7 +1497,7 @@
     },
     {
       "id": "p1-099",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "nhan-biet",
       "q": "Chất nào sau đây là tripeptide?",
@@ -1512,7 +1512,7 @@
     },
     {
       "id": "p1-100",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "thong-hieu",
       "q": "Cho hình vẽ sau của amino acid X trong môi trường $\\text{pH} = 6$ dưới tác dụng của điện trường:<br>Chất X không thể là",
@@ -1528,7 +1528,7 @@
     },
     {
       "id": "p1-101",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "nhan-biet",
       "q": "Trong thành phần cấu tạo phân tử của protein ngoài các nguyên tố C, H, O thì nhất thiết phải có nguyên tố",
@@ -1543,7 +1543,7 @@
     },
     {
       "id": "p1-102",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Cao su là vật liệu polymer có tính chất nào sau đây?",
@@ -1558,7 +1558,7 @@
     },
     {
       "id": "p1-103",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Phản ứng hóa học sau thuộc loại phản ứng nào?",
@@ -1574,7 +1574,7 @@
     },
     {
       "id": "p1-104",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Vật liệu composite được dùng trong ngành hàng không vì",
@@ -1589,7 +1589,7 @@
     },
     {
       "id": "p1-105",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Cặp oxi hoá-khử nào sau đây có giá trị thế điện cực chuẩn lớn hơn 0?",
@@ -1604,7 +1604,7 @@
     },
     {
       "id": "p1-106",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "van-dung",
       "q": "Cho biết sức điện động chuẩn của các pin Galvani: $E^\\circ_{\\text{(X - Y)}} = 0,20\\text{ V}$; $E^\\circ_{\\text{(M - Y)}} = 0,60\\text{ V}$; $E^\\circ_{\\text{(M - Z)}} = 0,30\\text{ V}$ (trong mỗi pin, kim loại viết trước đóng vai trò anode). Sự sắp xếp nào sau đây đúng với tính khử của các kim loại?",
@@ -1619,7 +1619,7 @@
     },
     {
       "id": "p1-107",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Pin điện hóa Zinc–carbon ($\\ce{Zn-C}$) được dùng phổ biến cho điều khiển tivi, đồng hồ treo tường, đèn pin. Khi pin này hoạt động thì",
@@ -1634,7 +1634,7 @@
     },
     {
       "id": "p1-108",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Biết $E^\\circ(\\ce{Al^{3+}/Al}) = -1,68\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,34\\text{ V}$. Sức điện động chuẩn của pin điện hoá $\\ce{Al-Cu}$ là",
@@ -1649,7 +1649,7 @@
     },
     {
       "id": "p1-109",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "nhan-biet",
       "q": "“Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm chức … (1) … và nhóm chức … (2) …”. Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
@@ -1664,7 +1664,7 @@
     },
     {
       "id": "p1-110",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "thong-hieu",
       "q": "Phần trăm khối lượng carbon trong glycine ($\\ce{H2N-CH2-COOH}$) là",
@@ -1679,7 +1679,7 @@
     },
     {
       "id": "p1-111",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Chất dẻo nào sau đây chứa chlorine?",
@@ -1694,7 +1694,7 @@
     },
     {
       "id": "p1-112",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Phát biểu nào sau đây đúng?",
@@ -1709,7 +1709,7 @@
     },
     {
       "id": "p1-113",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Phát biểu nào sau đây về xà phòng và chất giặt rửa tổng hợp không đúng?",
@@ -1724,7 +1724,7 @@
     },
     {
       "id": "p1-114",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Chất nào sau đây thuộc loại ester no, đơn chức, mạch hở?",
@@ -1739,7 +1739,7 @@
     },
     {
       "id": "p1-115",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Chất nào sau đây không tham gia phản ứng thủy phân?",
@@ -1754,7 +1754,7 @@
     },
     {
       "id": "p1-116",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Chất nào sau đây là amine bậc một?",
@@ -1769,7 +1769,7 @@
     },
     {
       "id": "p1-117",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Phát biểu nào sau đây là đúng khi nói về pin Galvani?",
@@ -1784,7 +1784,7 @@
     },
     {
       "id": "p1-118",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "van-dung",
       "q": "Cellulose trinitrate được điều chế từ phản ứng giữa nitric acid với cellulose (hiệu suất phản ứng 60% tính theo cellulose). Nếu dùng 1,62 tấn cellulose thì khối lượng cellulose trinitrate điều chế được là (Làm tròn kết quả đến hàng phần trăm)",
@@ -1799,7 +1799,7 @@
     },
     {
       "id": "p1-119",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Tơ nào sau đây thuộc loại tơ tự nhiên?",
@@ -1814,7 +1814,7 @@
     },
     {
       "id": "p1-120",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Phản ứng điều chế ethanol từ glucose theo phương trình hóa học: $\\ce{C6H12O6 -> 2C2H5OH + 2CO2}$ là phản ứng",
@@ -1829,7 +1829,7 @@
     },
     {
       "id": "p1-121",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Chất nào sau đây có nhiệt độ sôi thấp nhất?",
@@ -1844,7 +1844,7 @@
     },
     {
       "id": "p1-122",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Fructose có công thức phân tử $\\ce{C6H12O6}$. Tương tự glucose, fructose tồn tại đồng thời dạng mạch hở và dạng mạch vòng chuyển hóa qua lại. Cho các phát biểu sau:<br>(1) Ở dạng mạch hở, phân tử fructose có 5 nhóm hydroxy và một nhóm aldehyde.<br>(2) Nhóm $-\\ce{OH}$ ở vị trí số 2 trong fructose dạng mạch vòng gọi là $-\\ce{OH}$ hemiketal.<br>(3) Từ công thức cấu tạo ta thấy fructose có tính chất polyalcohol.<br>(4) Fructose không có nhóm $-\\ce{CHO}$, vì vậy fructose không bị oxi hóa bởi thuốc thử Tollens và $\\ce{Cu(OH)2}$ trong môi trường kiềm.<br>Số phát biểu đúng là",
@@ -1860,7 +1860,7 @@
     },
     {
       "id": "p1-123",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Cho thế điện cực chuẩn: $E^\\circ(\\ce{Mg^{2+}/Mg}) = -2,356\\text{ V}$; $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,763\\text{ V}$; $E^\\circ(\\ce{2H^+/H2}) = 0\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,340\\text{ V}$; $E^\\circ(\\ce{Ag^+/Ag}) = +0,799\\text{ V}$. Ở điều kiện chuẩn, kim loại có tính khử mạnh nhất trong dãy trên là",
@@ -1875,7 +1875,7 @@
     },
     {
       "id": "p1-124",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho thế điện cực chuẩn: $E^\\circ(\\ce{Mg^{2+}/Mg}) = -2,356\\text{ V}$; $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,763\\text{ V}$; $E^\\circ(\\ce{2H^+/H2}) = 0\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,340\\text{ V}$; $E^\\circ(\\ce{Ag^+/Ag}) = +0,799\\text{ V}$. Số kim loại khử được ion $\\ce{H^+}$ thành khí $\\ce{H2}$ ở điều kiện chuẩn là",
@@ -1890,7 +1890,7 @@
     },
     {
       "id": "p1-125",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Từ quả đào chín, người ta tách ra được chất A là một ester có công thức phân tử $\\ce{C3H6O2}$. Khi thuỷ phân A trong dung dịch $\\ce{NaOH}$ dư, thu được sodium formate và một alcohol. Công thức của A là",
@@ -1905,7 +1905,7 @@
     },
     {
       "id": "p1-126",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Cho biểu đồ thành phần gốc acid béo trong một số loại dầu, mỡ tự nhiên sau:<br>Phát biểu nào sau đây là không đúng?",
@@ -1921,7 +1921,7 @@
     },
     {
       "id": "p1-127",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Tinh bột thuộc loại polysaccharide, có nhiều trong các loại ngũ cốc như hạt lúa, hạt ngô, củ khoai, củ sắn, …. Công thức của tinh bột là",
@@ -1936,7 +1936,7 @@
     },
     {
       "id": "p1-128",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Trong điều kiện thích hợp glucose lên men tạo thành khí $\\ce{CO2}$ và",
@@ -1951,7 +1951,7 @@
     },
     {
       "id": "p1-129",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "nhan-biet",
       "q": "Amine nào sau đây là amine bậc hai?",
@@ -1966,7 +1966,7 @@
     },
     {
       "id": "p1-130",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "Tiến hành thí nghiệm theo các bước sau:<br>- Bước 1: Cho khoảng 1 mL nước bromine vào ống nghiệm.<br>- Bước 2: Thêm từ từ vài giọt dung dịch aniline loãng vào ống nghiệm.<br>Cho các nhận định sau:<br>(a) Phản ứng trên chứng minh aniline có tính base.<br>(b) Ở bước 2 thì dung dịch bromine nhạt màu dần và có kết tủa trắng xuất hiện.<br>(c) Phản ứng trên dùng để nhận biết aniline.<br>(d) Kết thúc bước 2, thu được sản phẩm hữu cơ có công thức phân tử là $\\ce{C6H4Br3N}$.<br>Số nhận định đúng là",
@@ -1981,7 +1981,7 @@
     },
     {
       "id": "p1-131",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "thong-hieu",
       "q": "$\\ce{CH3CH(NH2)COOH}$ lần lượt tác dụng với các dung dịch chứa các chất sau: $\\ce{HCl}$, $\\ce{NaOH}$, $\\ce{NaCl}$, $\\ce{CH3OH}$ (xúc tác $\\ce{HCl}$ khí) và $\\ce{H2NCH2COOH}$. Số phản ứng có thể xảy ra là",
@@ -1996,7 +1996,7 @@
     },
     {
       "id": "p1-132",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "van-dung",
       "q": "Phân tích thành phần một peptide X thu được kết quả thành phần khối lượng các nguyên tố như sau: $\\%\\text{C} = 41,10\\%; \\%\\text{H} = 6,85\\%; \\%\\text{N} = 19,18\\%$; còn lại là oxygen. Từ phổ khối lượng, xác định được phân tử khối của X bằng 146. Phát biểu nào sau đây là đúng?",
@@ -2011,7 +2011,7 @@
     },
     {
       "id": "p1-133",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "van-dung",
       "q": "Cho các giá trị điểm đẳng điện ($\\text{pI}$) của các chất sau: $\\ce{H2NCH2COOH}$ ($\\text{pI} = 6,0$); $\\ce{HOOCCH2CH2CH(NH2)COOH}$ ($\\text{pI} = 3,2$); $\\ce{H2N[CH2]4CH(NH2)COOH}$ ($\\text{pI} = 9,7$). Trong các giá trị pH cho dưới đây, giá trị nào là tối ưu nhất để tách ba chất trên ra khỏi dung dịch hỗn hợp của chúng bằng phương pháp điện di?",
@@ -2026,7 +2026,7 @@
     },
     {
       "id": "p1-134",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Quá trình lưu hóa cao su thuộc loại phản ứng",
@@ -2041,7 +2041,7 @@
     },
     {
       "id": "p1-135",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Nhận xét nào sau đây không đúng về polymer?",
@@ -2056,7 +2056,7 @@
     },
     {
       "id": "p1-136",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "van-dung",
       "q": "Cho sơ đồ phản ứng:<br>(a) $\\ce{CH#CH + HCN -> X}$<br>(b) $\\ce{X ->[trùng hợp] Polymer Y}$<br>(c) $\\ce{X + CH2=CH-CH=CH2 ->[đồng trùng hợp] Polymer Z}$<br>Các chất Y và Z lần lượt dùng để chế tạo vật liệu polymer nào sau đây?",
@@ -2071,7 +2071,7 @@
     },
     {
       "id": "p1-137",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "nhan-biet",
       "q": "Ở điều kiện chuẩn, thiết lập được điện cực zinc (Zn) bằng cách nhúng thanh Zn vào dung dịch",
@@ -2086,7 +2086,7 @@
     },
     {
       "id": "p1-138",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho các cặp oxi hoá − khử của các kim loại và thế điện cực chuẩn tương ứng: $\\ce{Cu^{2+}/Cu}$ ($+0,340\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,799\\text{ V}$); $\\ce{Fe^{2+}/Fe}$ ($-0,44\\text{ V}$); $\\ce{Ni^{2+}/Ni}$ ($-0,257\\text{ V}$). Trong số các ion kim loại trên, ion có tính oxi hóa mạnh nhất là",
@@ -2101,7 +2101,7 @@
     },
     {
       "id": "p1-139",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho biết $E^\\circ(\\ce{Ag^+/Ag}) = +0,799\\text{ V}$ và $E^\\circ(\\ce{Hg^{2+}/Hg}) = +0,854\\text{ V}$. Phản ứng hoá học nào sau đây xảy ra được ở điều kiện chuẩn?",
@@ -2116,7 +2116,7 @@
     },
     {
       "id": "p1-140",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Công thức của triolein là",
@@ -2131,7 +2131,7 @@
     },
     {
       "id": "p1-141",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "nhan-biet",
       "q": "Thành phần chính của chất giặt rửa tổng hợp là",
@@ -2146,7 +2146,7 @@
     },
     {
       "id": "p1-142",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Chất thuộc loại monosaccharide là",
@@ -2161,7 +2161,7 @@
     },
     {
       "id": "p1-143",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Tiến hành thí nghiệm theo các bước sau:<br>– Bước 1: Cho 5 giọt dung dịch $\\ce{CuSO4}$ 0,5% vào ống nghiệm.<br>– Bước 2: Thêm 1 mL dung dịch $\\ce{NaOH}$ 10% vào ống nghiệm, lắc đều gạn phần dung dịch, giữ lại kết tủa.<br>– Bước 3: Thêm tiếp 2 mL dung dịch glucose 1% vào ống nghiệm, lắc đều.<br>Phát biểu nào sau đây sai?",
@@ -2176,7 +2176,7 @@
     },
     {
       "id": "p1-144",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Tiến hành thí nghiệm phản ứng của hồ tinh bột với iodine theo các bước sau đây:<br>Bước 1: Cho vài giọt dung dịch iodine vào ống nghiệm đựng sẵn 1 - 2 mL dung dịch hồ tinh bột.<br>Bước 2: Đun nóng dung dịch một lát, sau đó để nguội.<br>Phát biểu nào sau đây sai?",
@@ -2191,7 +2191,7 @@
     },
     {
       "id": "p1-145",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "Hợp chất $\\ce{C4H11N}$ có bao nhiêu đồng phân amine bậc I?",
@@ -2206,7 +2206,7 @@
     },
     {
       "id": "p1-146",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "nhan-biet",
       "q": "Số nhóm carboxyl ($-\\ce{COOH}$) trong phân tử alanine là",
@@ -2221,7 +2221,7 @@
     },
     {
       "id": "p1-147",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Tiến hành thí nghiệm theo các bước sau:<br>Bước 1: Cho vào ống nghiệm 1 mL dung dịch lòng trắng trứng 10% và 1 mL dung dịch $\\ce{NaOH}$ 30%.<br>Bước 2: Cho tiếp vào ống nghiệm 1 giọt dung dịch $\\ce{CuSO4}$ 2%. Lắc nhẹ ống nghiệm, sau đó để yên vài phút.<br>Phát biểu nào sau đây sai?",
@@ -2236,7 +2236,7 @@
     },
     {
       "id": "p1-148",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Polystyrene (PS) là chất nhiệt dẻo thường được sử dụng để sản xuất đồ nhựa dùng một lần. Monomer được dùng để điều chế PS là",
@@ -2251,7 +2251,7 @@
     },
     {
       "id": "p1-149",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Qua nghiên cứu thực nghiệm cho thấy cao su thiên nhiên là polymer của monomer nào sau đây?",
@@ -2266,7 +2266,7 @@
     },
     {
       "id": "p1-150",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Keo dán là vật liệu polymer có",
@@ -2281,7 +2281,7 @@
     },
     {
       "id": "p1-151",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Trong pin điện hóa $\\ce{Zn - Cu}$, phản ứng hoá học nào xảy ra ở điện cực âm?",
@@ -2298,7 +2298,7 @@
   "part2": [
     {
       "id": "p2-001",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "van-dung",
       "q": "Cho bảng thế điện cực chuẩn ($E^\\circ$) của các cặp oxi hóa - khử: $\\ce{Zn^{2+}/Zn}$ ($-0,763\\text{ V}$); $\\ce{Fe^{2+}/Fe}$ ($-0,440\\text{ V}$); $\\ce{Cu^{2+}/Cu}$ ($+0,340\\text{ V}$); $\\ce{Fe^{3+}/Fe^{2+}}$ ($+0,771\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,799\\text{ V}$).",
@@ -2328,7 +2328,7 @@
     },
     {
       "id": "p2-002",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine & Amino acid",
       "level": "van-dung",
       "q": "Cho các chất sau: Lysine, Ethylamine, Valine, Alanine.",
@@ -2358,7 +2358,7 @@
     },
     {
       "id": "p2-003",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester & Polymer",
       "level": "van-dung",
       "q": "Cho ester X có công thức phân tử $\\ce{C5H8O2}$ (mạch hở) dùng để sản xuất thủy tinh hữu cơ.",
@@ -2388,7 +2388,7 @@
     },
     {
       "id": "p2-004",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Protein",
       "level": "thong-hieu",
       "q": "Trong tự nhiên có các protein sau: keratin (có ở tóc, móng); tơ tằm; albumine (có trong lòng trắng trứng); hemoglobin (có trong máu).",
@@ -2418,7 +2418,7 @@
     },
     {
       "id": "p2-005",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho bảng số liệu thế điện cực chuẩn: $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,762\\text{ V}$; $E^\\circ(\\ce{Fe^{2+}/Fe}) = -0,440\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,340\\text{ V}$.",
@@ -2448,7 +2448,7 @@
     },
     {
       "id": "p2-006",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Isopropyl formate là một ester có trong cà phê Arabica (còn gọi là cà phê chè).",
@@ -2478,7 +2478,7 @@
     },
     {
       "id": "p2-007",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "van-dung",
       "q": "Tetrapeptide Ala-Gly-Glu-Val (B) là một peptide sinh học được ứng dụng làm hoạt chất dưỡng da trong mỹ phẩm.",
@@ -2508,7 +2508,7 @@
     },
     {
       "id": "p2-008",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Tơ capron là loại tơ polyamide bền, dai, được dùng dệt vải, làm lưới đánh cá.",
@@ -2538,7 +2538,7 @@
     },
     {
       "id": "p2-009",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể sẽ tạo thành salicylic acid.",
@@ -2569,7 +2569,7 @@
     },
     {
       "id": "p2-010",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "van-dung",
       "q": "Ethanol sinh học (bio-ethanol) được sản xuất từ nguồn nguyên liệu chứa tinh bột (như sắn, ngô) hoặc cellulose (như rơm rạ, mùn cưa) thông qua quá trình thủy phân thành đường đơn và lên men.",
@@ -2599,7 +2599,7 @@
     },
     {
       "id": "p2-011",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Cho công thức cấu tạo của peptide sau:",
@@ -2630,7 +2630,7 @@
     },
     {
       "id": "p2-012",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Một nhóm học sinh lắp ráp pin Galvani Fe–Cu ở điều kiện chuẩn gồm điện cực Fe nhúng trong $\\ce{FeSO4}$ 1 M và điện cực Cu nhúng trong $\\ce{CuSO4}$ 1 M nối qua cầu muối KCl bão hòa. Cho $E^\\circ(\\ce{Fe^{2+}/Fe}) = -0,44\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,34\\text{ V}$.",
@@ -2660,7 +2660,7 @@
     },
     {
       "id": "p2-013",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Khi cho carboxylic acid X tác dụng với alcohol Y ($\\ce{H2SO4}$ đặc, đun nóng) thu được ester Z có công thức khung phân tử như sau:",
@@ -2691,7 +2691,7 @@
     },
     {
       "id": "p2-014",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Cellulose trinitrate dùng làm thuốc súng không khói được tạo thành từ phản ứng của cellulose với dung dịch nitric acid đặc khi có mặt dung dịch sulfuric acid đặc:<br>Bước 1: Cho lần lượt 4 mL $\\ce{HNO3}$, 8 mL $\\ce{H2SO4}$ đặc vào cốc thủy tinh, lắc đều và làm lạnh.<br>Bước 2: Thêm tiếp vào cốc một nhúm bông. Đặt cốc chứa hỗn hợp phản ứng vào nồi nước nóng (khoảng $60-70^\\circ\\text{C}$) khuấy nhẹ trong 5 phút.<br>Bước 3: Lọc lấy chất rắn rửa sạch bằng nước, ép khô bằng giấy lọc sau đó sấy khô (tránh lửa).",
@@ -2721,7 +2721,7 @@
     },
     {
       "id": "p2-015",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Một pin Galvani Zn–Cu có màng bán thẩm chỉ cho nước và các anion đi qua. Thể tích các dung dịch đều là 0,50 L và nồng độ 1,00 M. Cho $E^\\circ(\\ce{Zn^{2+}/Zn}) = -0,763\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,340\\text{ V}$.",
@@ -2752,7 +2752,7 @@
     },
     {
       "id": "p2-016",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Tiến hành các thí nghiệm theo các bước sau:<br>Bước 1: Cho vào hai ống nghiệm mỗi ống 2 mL ethyl acetate.<br>Bước 2: Thêm 2 mL dung dịch $\\ce{H2SO4}$ 20% vào ống thứ nhất; 4 mL dung dịch $\\ce{NaOH}$ 30% vào ống thứ hai.<br>Bước 3: Lắc đều cả hai ống nghiệm, lắp ống sinh hàn, đun sôi nhẹ trong khoảng 5 phút, để nguội.",
@@ -2782,7 +2782,7 @@
     },
     {
       "id": "p2-017",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "van-dung",
       "q": "Cao su thiên nhiên là một loại polymer có chứa các mắt xích isoprene. Cao su thiên nhiên có phản ứng với lưu huỳnh tạo ra cao su lưu hóa có tính đàn hồi, lâu mòn, chịu nhiệt tốt hơn.",
@@ -2816,7 +2816,7 @@
     },
     {
       "id": "p2-018",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Cho một triglyceride X có công thức cấu tạo như hình sau. Tiến hành thủy phân hoàn toàn $a$ mol X trong dung dịch $\\ce{NaOH}$, thu được $a$ mol chất Y và hỗn hợp muối Z.",
@@ -2847,7 +2847,7 @@
     },
     {
       "id": "p2-019",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "thong-hieu",
       "q": "Một học sinh tiến hành thí nghiệm đối với tinh bột theo các bước sau:<br>Bước 1: Cho khoảng 5 mL dung dịch hồ tinh bột vào ống nghiệm. Sau đó thêm khoảng 1 mL dung dịch $\\ce{HCl}$ 1 M vào, lắc đều.<br>Bước 2: Đặt ống nghiệm trong một cốc thuỷ tinh chứa nước nóng, đun cách thuỷ trong 10 phút. Sau đó để nguội.<br>Bước 3: Thêm từ từ sodium hydrogencarbonate vào ống nghiệm đến khi ngừng sủi bọt khí.<br>Bước 4: Cho khoảng 2 mL dung dịch thu được vào ống nghiệm chứa $\\ce{Cu(OH)2}$ trong môi trường kiềm. Sau đó đặt ống nghiệm trong cốc thuỷ tinh chứa nước nóng khoảng 5 phút.",
@@ -2877,7 +2877,7 @@
     },
     {
       "id": "p2-020",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "van-dung",
       "q": "Trong phòng thí nghiệm, aniline ($\\ce{C6H5NH2}$) được điều chế từ nitrobenzene ($\\ce{C6H5NO2}$) theo sơ đồ: $\\ce{C6H5NO2 ->[(1) Fe + HCl] C6H5NH3Cl ->[(2) NaOH] C6H5NH2}$. Trong một thí nghiệm, sử dụng 6,15 gam nitrobenzene thu được 3,72 gam aniline tinh khiết.",
@@ -2907,7 +2907,7 @@
     },
     {
       "id": "p2-021",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Nylon–6,6 là loại tơ có tính dai, bền, ít thấm nước và được sử dụng để dệt vải, may mặc. Nylon–6,6 được tổng hợp từ adipic acid ($\\ce{HOOC-[CH2]4-COOH}$) và hexamethylenediamine ($\\ce{H2N-[CH2]6-NH2}$).",
@@ -2937,7 +2937,7 @@
     },
     {
       "id": "p2-022",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Ethyl propionate có mùi dứa chín, không độc nên được dùng làm chất phụ gia thực phẩm.",
@@ -2967,7 +2967,7 @@
     },
     {
       "id": "p2-023",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "X, Y lần lượt là các amine có công thức cấu tạo như hình sau:",
@@ -3001,7 +3001,7 @@
     },
     {
       "id": "p2-024",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Một pin điện hoá $\\ce{Zn - H2}$ được thiết lập ở các điều kiện chuẩn như hình vẽ sau:",
@@ -3032,7 +3032,7 @@
     },
     {
       "id": "p2-025",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "thong-hieu",
       "q": "Cho hợp chất X có công thức cấu tạo như hình (alanine):",
@@ -3063,7 +3063,7 @@
     },
     {
       "id": "p2-026",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Glucose có công thức phân tử $\\ce{C6H12O6}$, tồn tại đồng thời ở dạng mạch hở và dạng mạch vòng ($\\alpha$-glucose và $\\beta$-glucose):",
@@ -3094,7 +3094,7 @@
     },
     {
       "id": "p2-027",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho bảng thế điện cực chuẩn: $\\ce{Al^{3+}/Al}$ ($-1,676\\text{ V}$); $\\ce{Ni^{2+}/Ni}$ ($-0,257\\text{ V}$); $\\ce{Sn^{2+}/Sn}$ ($-0,138\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,799\\text{ V}$).",
@@ -3124,7 +3124,7 @@
     },
     {
       "id": "p2-028",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Tơ capron là loại tơ có tính dai, độ đàn hồi và độ bóng cao, ít thấm nước. Tơ capron được tổng hợp từ caprolactam theo phương trình trùng hợp mở vòng.",
@@ -3155,7 +3155,7 @@
     },
     {
       "id": "p2-029",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Methyl butanoate là ester có mùi táo, thu được khi cho butanoic acid tác dụng với methyl alcohol có mặt $\\ce{H2SO4}$ đặc làm xúc tác.",
@@ -3186,7 +3186,7 @@
     },
     {
       "id": "p2-030",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amine",
       "level": "thong-hieu",
       "q": "Thuốc lá điện tử chứa nicotine là chất gây nghiện có công thức cấu tạo như hình bên:",
@@ -3217,7 +3217,7 @@
     },
     {
       "id": "p2-031",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Poly(methyl methacrylate) (viết tắt là PMMA) là một polymer được điều chế từ methyl methacrylate, sử dụng để chế tạo thủy tinh hữu cơ plexiglas.",
@@ -3247,7 +3247,7 @@
     },
     {
       "id": "p2-032",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Saccharose có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt.",
@@ -3278,7 +3278,7 @@
     },
     {
       "id": "p2-033",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "thong-hieu",
       "q": "Glutamic acid có vai trò quan trọng trong quá trình xây dựng cấu trúc tế bào của con người và có điểm đẳng điện $\\text{pI} = 3,2$.",
@@ -3309,7 +3309,7 @@
     },
     {
       "id": "p2-034",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "nhan-biet",
       "q": "Lòng trắng trứng có chứa albumin là một loại protein có dạng hình cầu.",
@@ -3339,7 +3339,7 @@
     },
     {
       "id": "p2-035",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Tính chất vật lí của polymer thường phụ thuộc vào cấu tạo. Polymer có thể tham gia các phản ứng giữ nguyên mạch, phân cắt mạch hoặc tăng mạch.",
@@ -3371,7 +3371,7 @@
   "part3": [
     {
       "id": "p3-001",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "van-dung",
       "q": "Cho bảng thế điện cực chuẩn: $\\ce{Al^{3+}/Al}$ ($-1,676\\text{ V}$); $\\ce{Zn^{2+}/Zn}$ ($-0,763\\text{ V}$); $\\ce{Fe^{2+}/Fe}$ ($-0,440\\text{ V}$); $\\ce{Cu^{2+}/Cu}$ ($+0,340\\text{ V}$); $\\ce{Fe^{3+}/Fe^{2+}}$ ($+0,770\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,799\\text{ V}$).<br>Xét các phản ứng sau ở điều kiện chuẩn:<br>(1) $\\ce{Cu + Fe^{2+} ->}$<br>(2) $\\ce{Al + Cu^{2+} ->}$<br>(3) $\\ce{Zn + Cu^{2+} ->}$<br>(4) $\\ce{Al^{3+} + Zn ->}$<br>(5) $\\ce{Fe + Cu^{2+} ->}$<br>(6) $\\ce{Fe^{2+} + Ag^+ ->}$<br>Liệt kê các phản ứng có thể xảy ra theo thứ tự tăng dần (ví dụ: 125, 2356,...)?",
@@ -3380,7 +3380,7 @@
     },
     {
       "id": "p3-002",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Thủy phân hoàn toàn một triglyceride X bằng dung dịch $\\ce{NaOH}$, đun nóng, thu được hỗn hợp muối gồm sodium stearate, sodium palmitate (có tỉ lệ mol tương ứng $1:2$) và glycerol. Khối lượng mol phân tử của X là bao nhiêu?",
@@ -3389,7 +3389,7 @@
     },
     {
       "id": "p3-003",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "van-dung-cao",
       "q": "Từ $10,125\\text{ kg}$ gạo có chứa $80\\%$ tinh bột, có thể sản xuất được bao nhiêu lít dung dịch ethanol (có độ cồn là $40^\\circ$ và khối lượng riêng của ethanol nguyên chất là $0,8\\text{ g/mL}$) nếu hiệu suất toàn bộ quá trình là $75\\%$. Biết độ cồn là thể tích (mL) của ethanol nguyên chất trong $100\\text{ mL}$ dung dịch ethanol. (Làm tròn kết quả đến hàng phần mười)",
@@ -3398,7 +3398,7 @@
     },
     {
       "id": "p3-004",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Amino acid",
       "level": "van-dung-cao",
       "q": "Thuốc Stalevo Novartis được bào chế dưới dạng viên nén, một hộp có 100 viên, mỗi viên chứa 150 mg levodopa; 37,5 mg carbidopa và 200 mg entacapone. Levodopa (L-dopa) được tạo ra thông qua sinh tổng hợp từ L-tyrosin. Với 50 kg L-tyrosin sẽ sản xuất được bao nhiêu hộp thuốc Stalevo nếu hiệu suất của quá trình tổng hợp là 80%?",
@@ -3413,7 +3413,7 @@
     },
     {
       "id": "p3-005",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Ở dạng mạch vòng, nhóm $-\\ce{OH}$ hemiacetal của glucose ở vị trí C số mấy?",
@@ -3423,7 +3423,7 @@
     },
     {
       "id": "p3-006",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "van-dung",
       "q": "Cao su lưu hóa (loại cao su được tạo thành khi cho cao su thiên nhiên tác dụng với lưu huỳnh) có khoảng 2,0% lưu huỳnh về khối lượng. Giả thiết rằng S đã thay thế cho H ở cầu methylene trong mạch cao su. Vậy khoảng bao nhiêu mắt xích isoprene có một cầu disulfur $-\\ce{S-S}-$? (Làm tròn kết quả đến hàng đơn vị)",
@@ -3432,7 +3432,7 @@
     },
     {
       "id": "p3-007",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "van-dung",
       "q": "Trong công nghiệp sản xuất gương soi, người ta cho dung dịch chứa 36 gam glucose tác dụng hết với lượng dư dung dịch $\\ce{[Ag(NH3)2]OH}$ đun nóng. Biết hiệu suất phản ứng tráng bạc đạt 85% và toàn bộ lượng bạc sinh ra đều bám đều lên bề mặt tấm kính có diện tích $0,8\\text{ m}^2$ với độ dày lớp bạc là $0,42\\ \\mu\\text{m}$. Cho khối lượng riêng của bạc là $10,49\\text{ g/cm}^3$. Từ lượng glucose trên có thể tráng được tối đa bao nhiêu tấm gương? (Làm tròn kết quả đến hàng đơn vị)",
@@ -3441,7 +3441,7 @@
     },
     {
       "id": "p3-008",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Tổng hợp Hữu cơ",
       "level": "thong-hieu",
       "q": "Cho các phát biểu sau:<br>a) Khi đun nóng chất béo với dung dịch $\\ce{NaOH}$ đặc, sau đó thêm dung dịch $\\ce{NaCl}$ bão hòa sẽ thấy lớp xà phòng nổi lên trên.<br>b) Có thể dùng nước nóng để giặt sạch quần áo dính vết dầu mỡ hiệu quả hơn nước lạnh vì dầu mỡ tan tốt trong nước nóng.<br>c) Nhỏ vài giọt dung dịch iodine vào mặt cắt củ khoai lang thấy xuất hiện màu xanh tím do khoai lang chứa nhiều tinh bột.<br>d) Khi nấu canh cua, hiện tượng gạch cua nổi lên từng mảng là do sự đông tụ protein dưới tác dụng của nhiệt độ.<br>e) Dùng giấm ăn có thể khử được mùi tanh của cá do acid trong giấm tác dụng với các amine có trong cá tạo muối không bay hơi.<br>f) Các đồ dùng làm từ nhựa bakelite (poly(phenol-formaldehyde)) có thể dễ dàng nấu chảy để tái chế nhiều lần.<br>Có bao nhiêu phát biểu đúng trong các phát biểu trên?",
@@ -3450,7 +3450,7 @@
     },
     {
       "id": "p3-009",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "thong-hieu",
       "q": "Poly(vinyl chloride) (PVC) được điều chế từ khí ethylene theo sơ đồ chuyển hóa: $\\ce{CH2=CH2 ->[+Cl2] ClCH2-CH2Cl ->[500^\\circ C] CH2=CHCl ->[trùng hợp] PVC}$. Giả sử hiệu suất của toàn bộ quá trình đạt 80%. Để sản xuất được 1 tấn PVC thì cần dùng bao nhiêu tấn ethylene? (Làm tròn kết quả đến hàng phần trăm)",
@@ -3459,7 +3459,7 @@
     },
     {
       "id": "p3-010",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Từ 0,4 tấn chất béo chứa 89% khối lượng tristearin (còn 11% tạp chất trơ bị loại bỏ trong quá trình nấu xà phòng) để sản xuất được $m$ tấn xà phòng chứa 75% khối lượng sodium stearate. Từ $m$ tấn xà phòng đó có thể sản xuất ra được bao nhiêu bánh xà phòng? Biết rằng mỗi bánh xà phòng cân nặng 75 gam và giả sử hiệu suất toàn bộ quá trình là 100%. (Kết quả làm tròn đến hàng đơn vị)",
@@ -3468,7 +3468,7 @@
     },
     {
       "id": "p3-011",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Cho các polymer sau: polyethylene; poly(vinyl chloride); nylon-6,6; tơ nitron; cao su buna-S; poly(phenol formaldehyde); tơ visco; poly(methyl methacrylate). Số polymer được điều chế từ phản ứng trùng hợp là bao nhiêu?",
@@ -3477,7 +3477,7 @@
     },
     {
       "id": "p3-012",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "van-dung",
       "q": "Trong công nghiệp, tơ capron được điều chế từ cyclohexanone qua caprolactam (hiệu suất trung bình cả quá trình là 60%). Để sản xuất 10 triệu tấn tơ capron, cần sử dụng bao nhiêu triệu tấn cyclohexanone? (kết quả làm tròn đến hàng phần mười)",
@@ -3487,7 +3487,7 @@
     },
     {
       "id": "p3-013",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Để sản xuất được $m$ gam xà phòng (chứa 70% muối carboxylate), người ta thủy phân hoàn toàn 300 g chất béo A (gồm triglyceride có lẫn acid béo tự do) trong 500 mL dung dịch $\\ce{KOH}$ 2M (vừa đủ), sau phản ứng thu được 29,44 g glycerol. Xác định giá trị của $m$ (kết quả làm tròn đến hàng đơn vị).",
@@ -3496,7 +3496,7 @@
     },
     {
       "id": "p3-014",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "van-dung",
       "q": "Salonpas Gel giảm đau, kháng viêm cơ và khớp tuýp 30 g có Methyl Salicylate 15%. Methyl salicylate điều chế theo phản ứng: $\\ce{HOC6H4COOH + CH3OH <=> HOC6H4COOCH3 + H2O}$. Để sản xuất 3 triệu tuýp thuốc trên với hiệu suất phản ứng tính theo salicylic acid là 80% thì cần $m$ tấn salicylic acid. Giá trị của $m$ là bao nhiêu (kết quả làm tròn đến hàng phần mười)?",
@@ -3506,7 +3506,7 @@
     },
     {
       "id": "p3-015",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Biết giá trị thế điện cực chuẩn: $E^\\circ(\\ce{Mg^{2+}/Mg}) = -2,37\\text{ V}$; $E^\\circ(\\ce{Cu^{2+}/Cu}) = +0,34\\text{ V}$. Cho các phát biểu sau:<br>(1) Tính khử của kim loại Mg yếu hơn tính khử của kim loại Cu.<br>(2) Trong dung dịch, kim loại Mg khử được ion $\\ce{Cu^{2+}}$ thành kim loại Cu.<br>(3) Tính oxi hoá của ion $\\ce{Cu^{2+}}$ mạnh hơn tính oxi hoá của ion $\\ce{Mg^{2+}}$.<br>(4) Trong dung dịch, kim loại Cu khử được ion $\\ce{Mg^{2+}}$ thành kim loại Mg.<br>(5) Mg và Cu đều khử được $\\ce{H^+}$ trong dung dịch $\\ce{HCl}$ và giải phóng khí $\\ce{H2}$.<br>Liệt kê theo số thứ tự tăng dần (VD: 123, 245,…) những phát biểu đúng.",
@@ -3515,7 +3515,7 @@
     },
     {
       "id": "p3-016",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "van-dung",
       "q": "Củ sắn khô chứa 38% khối lượng là tinh bột, còn lại là các chất không có khả năng lên men thành ethyl alcohol. Lên men 1 tấn sắn khô với hiệu suất cả quá trình là 81%. Toàn bộ lượng ethyl alcohol sinh ra để điều chế xăng E5 (có chứa 5% thể tích ethyl alcohol). Biết khối lượng riêng của ethyl alcohol là 0,8 g/mL, thể tích xăng E5 thu được sau pha trộn là bao nhiêu lít (làm tròn hàng đơn vị)?",
@@ -3524,7 +3524,7 @@
     },
     {
       "id": "p3-017",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "nhan-biet",
       "q": "Trong phân tử peptide Val-Gly-Ala-Gly có bao nhiêu loại $\\alpha$-amino acid?",
@@ -3534,7 +3534,7 @@
     },
     {
       "id": "p3-018",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "van-dung",
       "q": "Cho sơ đồ chuyển hoá: $\\ce{CH4 -> C2H2 -> C2H3CN -> Tơ olon}$. Từ $120\\text{ m}^3$ khí thiên nhiên (ở $25^\\circ\\text{C}$, 1 bar) chứa 95% methane có thể tổng hợp $m$ kg tơ olon theo sơ đồ. Biết rằng hiệu suất cả quá trình là 75%. Giá trị của $m$ là bao nhiêu? (Làm tròn kết quả đến hàng phần mười)",
@@ -3543,7 +3543,7 @@
     },
     {
       "id": "p3-019",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho thế điện cực chuẩn: $\\ce{Mg^{2+}/Mg}$ ($-2,37\\text{ V}$); $\\ce{Al^{3+}/Al}$ ($-1,66\\text{ V}$); $\\ce{Zn^{2+}/Zn}$ ($-0,76\\text{ V}$); $\\ce{Sn^{2+}/Sn}$ ($-0,14\\text{ V}$); $\\ce{Pb^{2+}/Pb}$ ($-0,13\\text{ V}$); $\\ce{Cu^{2+}/Cu}$ ($+0,34\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,80\\text{ V}$). Cho các pin: (1) pin Al–Ag; (2) pin Zn–Pb; (3) pin Mg–Pb; (4) pin Cu–Ag. Pin số mấy có sức điện động chuẩn bằng 0,63 V?",
@@ -3552,7 +3552,7 @@
     },
     {
       "id": "p3-020",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "van-dung-cao",
       "q": "Enzyme trypsin chủ yếu xúc tác cho phản ứng thủy phân liên kết peptide tạo bởi nhóm carboxyl của amino acid có nhóm $-\\ce{NH2}$ nhiều hơn nhóm $-\\ce{COOH}$ (như Lys). Thủy phân peptide: Val-Lys-Ala-Gly-Lys-Gly-Val-Lys-Gly-Lys-Val với xúc tác enzyme trypsin có thể thu được tối đa bao nhiêu tripeptide?",
@@ -3561,7 +3561,7 @@
     },
     {
       "id": "p3-021",
-      "lessonId": "chuong2-carbohydrate",
+      "lessonId": "cd2-carbohydrate",
       "lessonName": "Carbohydrate",
       "level": "nhan-biet",
       "q": "Cho các chất sau: glucose, fructose, maltose, saccharose và tinh bột. Trong số các chất trên, có bao nhiêu chất thuộc loại monosaccharide?",
@@ -3570,7 +3570,7 @@
     },
     {
       "id": "p3-022",
-      "lessonId": "chuong3-nitrogen",
+      "lessonId": "cd3-amine-amino-acid-protein",
       "lessonName": "Peptide & Protein",
       "level": "thong-hieu",
       "q": "Cho các thao tác thí nghiệm phản ứng màu biuret của peptide/protein:<br>(1) Cho khoảng 4 mL dung dịch lòng trắng trứng vào ống nghiệm.<br>(2) Cho vào ống nghiệm khoảng 1 mL dung dịch $\\ce{NaOH}$ 30%. Thêm tiếp vài giọt dung dịch $\\ce{CuSO4}$ 2%, lắc đều.<br>(3) Lắc nhẹ, quan sát sự đổi màu của dung dịch.<br>Hãy sắp xếp trình tự các bước thực hiện thí nghiệm theo thứ tự đúng (ví dụ: 123, 321,…).",
@@ -3579,7 +3579,7 @@
     },
     {
       "id": "p3-023",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd5-pin-dien-hoa",
       "lessonName": "Pin điện hóa",
       "level": "thong-hieu",
       "q": "Cho bảng thế điện cực chuẩn: $\\ce{Al^{3+}/Al}$ ($-1,676\\text{ V}$); $\\ce{Zn^{2+}/Zn}$ ($-0,763\\text{ V}$); $\\ce{Fe^{2+}/Fe}$ ($-0,440\\text{ V}$); $\\ce{Cu^{2+}/Cu}$ ($+0,340\\text{ V}$); $\\ce{Ag^+/Ag}$ ($+0,799\\text{ V}$); $\\ce{Au^+/Au}$ ($+1,520\\text{ V}$). Dựa vào giá trị thế điện cực chuẩn, có bao nhiêu kim loại trong bảng có tính khử mạnh hơn kim loại Cu?",
@@ -3588,7 +3588,7 @@
     },
     {
       "id": "p3-024",
-      "lessonId": "chuong1-ester-lipid",
+      "lessonId": "cd1-ester-lipid",
       "lessonName": "Ester – Lipid",
       "level": "thong-hieu",
       "q": "Trong phân tử ester (X) no, đơn chức, mạch hở, oxygen chiếm 43,24% về khối lượng. Có bao nhiêu đồng phân cấu tạo ester của X?",
@@ -3597,7 +3597,7 @@
     },
     {
       "id": "p3-025",
-      "lessonId": "chuong4-5-polymer-pindien",
+      "lessonId": "cd4-polymer",
       "lessonName": "Polymer",
       "level": "nhan-biet",
       "q": "Tổng số nguyên tử hydrogen có trong phân tử caprolactam là bao nhiêu?",
