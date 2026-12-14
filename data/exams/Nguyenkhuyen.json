@@ -1,22 +1,10 @@
 {
-  "metadata": {
-    "subject": "Hóa học 12",
-    "source": "Đề kiểm tra học kỳ I năm học 2025–2026 – Trường THPT Nguyễn Khuyến, mã đề 121",
-    "school": "Trường THPT Nguyễn Khuyến",
-    "province": "Bà Rịa – Vũng Tàu",
-    "school_year": "2025–2026",
-    "exam_type": "Kiểm tra học kỳ I",
-    "exam_code": "121",
-    "duration_minutes": 45,
-    "total_exams": 1,
-    "total_questions": 28,
-    "notes": "Tài liệu gốc không kèm đáp án; trường answer được để null."
-  },
+  "type": "exams",
   "exams": [
     {
       "id": "de-hk1-hoa12-nguyen-khuyen-121",
       "title": "Nguyễn Khuyến - Cuối HK1 - 121",
-      "school": "Trường THPT Nguyễn Khuyến",
+      "school": "THPT Nguyễn Khuyến",
       "subject": "Hóa học 12",
       "exam_code": "121",
       "duration_minutes": 45,
@@ -24,608 +12,461 @@
       "part1": [
         {
           "id": "nk121-p1-c01",
-          "question": "Tính chất vật lí nào của polymer dưới đây là không đúng?",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "nhan-biet",
+          "q": "Tính chất vật lí nào của polymer dưới đây là không đúng?",
           "options": [
-            {
-              "id": "A",
-              "text": "Hầu hết polymer là những chất rắn, không bay hơi, không nóng chảy hoặc nóng chảy ở một khoảng nhiệt độ khá rộng."
-            },
-            {
-              "id": "B",
-              "text": "Cao su tan được trong các dung môi hữu cơ như xăng, toluene, xylene,... thu được dung dịch dạng keo (nhựa vá săm)."
-            },
-            {
-              "id": "C",
-              "text": "Các polymer khi nóng chảy tạo thành chất lỏng nhớt, khi để nguội sẽ rắn lại được gọi là chất nhiệt dẻo (PE, PVC, PP,…)."
-            },
-            {
-              "id": "D",
-              "text": "Polymer tan được trong nước, alcohol,… và các dung môi thích hợp."
-            }
+            "Hầu hết polymer là những chất rắn, không bay hơi, không nóng chảy hoặc nóng chảy ở một khoảng nhiệt độ khá rộng.",
+            "Cao su tan được trong các dung môi hữu cơ như xăng, toluene, xylene,... thu được dung dịch dạng keo (nhựa vá săm).",
+            "Các polymer khi nóng chảy tạo thành chất lỏng nhớt, khi để nguội sẽ rắn lại được gọi là chất nhiệt dẻo (PE, PVC, PP,…).",
+            "Polymer tan được trong nước, alcohol,… và các dung môi thích hợp."
           ],
-          "answer": null
+          "ans": 3,
+          "exp": "Phần lớn polymer không tan trong nước và nhiều dung môi thông thường; chỉ một số polymer tan trong dung môi thích hợp. Vì vậy phát biểu D khái quát sai."
         },
         {
           "id": "nk121-p1-c02",
-          "question": "Chất thuộc loại tripeptide là",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Peptide & Protein",
+          "level": "nhan-biet",
+          "q": "Chất thuộc loại tripeptide là",
           "options": [
-            {
-              "id": "A",
-              "text": "Val-Gly."
-            },
-            {
-              "id": "B",
-              "text": "Ala-Phe-Ala-Lys-Gly."
-            },
-            {
-              "id": "C",
-              "text": "Val-Gly-Ala-Gly."
-            },
-            {
-              "id": "D",
-              "text": "Gly-Ala-Glu."
-            }
+            "Val-Gly.",
+            "Ala-Phe-Ala-Lys-Gly.",
+            "Val-Gly-Ala-Gly.",
+            "Gly-Ala-Glu."
           ],
-          "answer": null
+          "ans": 3,
+          "exp": "Tripeptide được tạo từ 3 gốc α-amino acid. Gly-Ala-Glu có đúng 3 gốc amino acid."
         },
         {
           "id": "nk121-p1-c03",
-          "question": "Cao su buna-S được sử dụng phổ biến làm lốp xe, băng tải,... Cao su buna-S được tổng hợp từ các chất nào sau đây?",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "nhan-biet",
+          "q": "Cao su buna-S được sử dụng phổ biến làm lốp xe, băng tải,... Cao su buna-S được tổng hợp từ các chất nào sau đây?",
           "options": [
-            {
-              "id": "A",
-              "text": "CH2=CH–CH=CH2 và C6H5–CH=CH2."
-            },
-            {
-              "id": "B",
-              "text": "CH2=CH2 và C6H5–CH=CH2."
-            },
-            {
-              "id": "C",
-              "text": "CH2=CH–CH=CH2 và lưu huỳnh."
-            },
-            {
-              "id": "D",
-              "text": "CH2=CH–CH2–CH3 và C6H5–CH=CH2."
-            }
+            "CH₂=CH–CH=CH₂ và C₆H₅–CH=CH₂.",
+            "CH₂=CH₂ và C₆H₅–CH=CH₂.",
+            "CH₂=CH–CH=CH₂ và lưu huỳnh.",
+            "CH₂=CH–CH₂–CH₃ và C₆H₅–CH=CH₂."
           ],
-          "answer": null
+          "ans": 0,
+          "exp": "Buna-S là cao su đồng trùng hợp từ buta-1,3-diene (CH₂=CH–CH=CH₂) và styrene (C₆H₅–CH=CH₂)."
         },
         {
           "id": "nk121-p1-c04",
-          "question": "Glucose thuộc loại monosaccharide, có nhiều trong các loại trái cây, đặc biệt là quả nho nên còn gọi là đường nho... Công thức của glucose là",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "nhan-biet",
+          "q": "Glucose thuộc loại monosaccharide, có nhiều trong các loại trái cây, đặc biệt là quả nho nên còn gọi là đường nho. Công thức của glucose là",
           "options": [
-            {
-              "id": "A",
-              "text": "C2H4O2."
-            },
-            {
-              "id": "B",
-              "text": "C6H12O6."
-            },
-            {
-              "id": "C",
-              "text": "C12H22O11."
-            },
-            {
-              "id": "D",
-              "text": "(C6H10O5)n."
-            }
+            "C₂H₄O₂.",
+            "C₆H₁₂O₆.",
+            "C₁₂H₂₂O₁₁.",
+            "(C₆H₁₀O₅)ₙ."
           ],
-          "answer": null
+          "ans": 1,
+          "exp": "Glucose là monosaccharide có công thức phân tử C₆H₁₂O₆."
         },
         {
           "id": "nk121-p1-c05",
-          "question": "Chất béo (CH3[CH2]16COO)3C3H5 có tên là",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Ester – Lipid",
+          "level": "nhan-biet",
+          "q": "Chất béo (CH₃[CH₂]₁₆COO)₃C₃H₅ có tên là",
           "options": [
-            {
-              "id": "A",
-              "text": "trilinolein."
-            },
-            {
-              "id": "B",
-              "text": "triolein."
-            },
-            {
-              "id": "C",
-              "text": "tripalmitin."
-            },
-            {
-              "id": "D",
-              "text": "tristearin."
-            }
+            "trilinolein.",
+            "triolein.",
+            "tripalmitin.",
+            "tristearin."
           ],
-          "answer": null
+          "ans": 3,
+          "exp": "Gốc acid CH₃(CH₂)₁₆COO– là gốc stearate (C₁₇H₃₅COO–). Triglyceride chứa ba gốc stearate là tristearin."
         },
         {
           "id": "nk121-p1-c06",
-          "question": "Cho các chất sau: CH3OH (1); CH3COOH (2); HCOOC2H5 (3). Thứ tự nhiệt độ sôi giảm dần là",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Ester – Lipid",
+          "level": "thong-hieu",
+          "q": "Cho các chất sau: CH₃OH (1); CH₃COOH (2); HCOOC₂H₅ (3). Thứ tự nhiệt độ sôi giảm dần là",
           "options": [
-            {
-              "id": "A",
-              "text": "(2); (3); (1)."
-            },
-            {
-              "id": "B",
-              "text": "(3); (1); (2)."
-            },
-            {
-              "id": "C",
-              "text": "(2); (1); (3)."
-            },
-            {
-              "id": "D",
-              "text": "(1); (2); (3)."
-            }
+            "(2); (3); (1).",
+            "(3); (1); (2).",
+            "(2); (1); (3).",
+            "(1); (2); (3)."
           ],
-          "answer": null
+          "ans": 2,
+          "exp": "CH₃COOH tạo liên kết hydrogen mạnh và có nhiệt độ sôi cao nhất; CH₃OH đứng tiếp theo; ethyl formate không tạo liên kết hydrogen giữa các phân tử nên có nhiệt độ sôi thấp nhất. Thứ tự: (2) > (1) > (3)."
         },
         {
           "id": "nk121-p1-c07",
-          "question": "Cho các phát biểu sau:\na) Xà phòng bị giảm hoặc mất tác dụng tẩy rửa khi dùng nước cứng vì tạo các muối kết tủa với cation Ca2+, Mg2+.\nb) Bột giặt tổng hợp vẫn có thể sử dụng với nước cứng được vì muối sulfonate có độ tan lớn nên không bị kết tủa với ion Ca2+, Mg2+.\nc) Bồ kết có khả năng giặt rửa là do nó chứa một lượng lớn saponin, hoạt chất có cấu trúc phân tử đặc biệt (vừa có đầu phân cực, vừa có đuôi không phân cực) giúp tạo bọt, làm sạch bụi bẩn và dầu mỡ tương tự như xà phòng.\nd) Những chất giặt rửa tổng hợp có chứa gốc hydrocarbon phân nhánh không gây ô nhiễm môi trường vì chúng dễ bị các vi sinh vật phân hủy.\ne) Chất ưa nước là những chất tan tốt trong dầu mỏ, alkane,…\nSố phát biểu sai là",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Ester – Lipid",
+          "level": "thong-hieu",
+          "q": "Cho các phát biểu sau:<br>a) Xà phòng bị giảm hoặc mất tác dụng tẩy rửa khi dùng nước cứng vì tạo các muối kết tủa với cation Ca²⁺, Mg²⁺.<br>b) Bột giặt tổng hợp vẫn có thể sử dụng với nước cứng được vì muối sulfonate có độ tan lớn nên không bị kết tủa với ion Ca²⁺, Mg²⁺.<br>c) Bồ kết có khả năng giặt rửa là do chứa saponin có cấu trúc vừa có đầu phân cực, vừa có đuôi không phân cực.<br>d) Chất giặt rửa tổng hợp chứa gốc hydrocarbon phân nhánh dễ bị vi sinh vật phân hủy nên không gây ô nhiễm môi trường.<br>e) Chất ưa nước là những chất tan tốt trong dầu mỏ, alkane,…<br>Số phát biểu sai là",
           "options": [
-            {
-              "id": "A",
-              "text": "4."
-            },
-            {
-              "id": "B",
-              "text": "3."
-            },
-            {
-              "id": "C",
-              "text": "2."
-            },
-            {
-              "id": "D",
-              "text": "1."
-            }
+            "4.",
+            "3.",
+            "2.",
+            "1."
           ],
-          "answer": null
+          "ans": 2,
+          "exp": "a, b, c đúng. d sai vì chất giặt rửa có mạch hydrocarbon phân nhánh thường khó bị phân hủy sinh học. e sai vì chất ưa nước tương tác/tan tốt trong nước, không phải trong dầu và alkane. Có 2 phát biểu sai."
         },
         {
           "id": "nk121-p1-c08",
-          "question": "Phát biểu nào sau đây là đúng khi nói về pin Galvani?",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "nhan-biet",
+          "q": "Phát biểu nào sau đây là đúng khi nói về pin Galvani?",
           "options": [
-            {
-              "id": "A",
-              "text": "Ở điện cực âm xảy ra quá trình oxi hoá."
-            },
-            {
-              "id": "B",
-              "text": "Cathode là điện cực âm."
-            },
-            {
-              "id": "C",
-              "text": "Dòng electron di chuyển từ cathode sang anode."
-            },
-            {
-              "id": "D",
-              "text": "Anode là điện cực dương."
-            }
+            "Ở điện cực âm xảy ra quá trình oxi hóa.",
+            "Cathode là điện cực âm.",
+            "Dòng electron di chuyển từ cathode sang anode.",
+            "Anode là điện cực dương."
           ],
-          "answer": null
+          "ans": 0,
+          "exp": "Trong pin Galvani, anode là cực âm và xảy ra quá trình oxi hóa; electron đi qua dây dẫn từ anode sang cathode."
         },
         {
           "id": "nk121-p1-c09",
-          "question": "Hợp chất nào sau đây được sử dụng làm chất giặt rửa tổng hợp?",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Ester – Lipid",
+          "level": "nhan-biet",
+          "q": "Hợp chất nào sau đây được sử dụng làm chất giặt rửa tổng hợp?",
           "options": [
-            {
-              "id": "A",
-              "text": "CH3[CH2]11OSO3Na."
-            },
-            {
-              "id": "B",
-              "text": "CH3COONa."
-            },
-            {
-              "id": "C",
-              "text": "CH3[CH2]12COOCH3."
-            },
-            {
-              "id": "D",
-              "text": "CH3[CH2]12COONa."
-            }
+            "CH₃[CH₂]₁₁OSO₃Na.",
+            "CH₃COONa.",
+            "CH₃[CH₂]₁₂COOCH₃.",
+            "CH₃[CH₂]₁₂COONa."
           ],
-          "answer": null
+          "ans": 0,
+          "exp": "CH₃(CH₂)₁₁OSO₃Na là sodium alkyl sulfate, một chất hoạt động bề mặt dùng trong chất giặt rửa tổng hợp."
         },
         {
           "id": "nk121-p1-c10",
-          "question": "Phát biểu nào sau đây sai khi nói về enzyme?",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Peptide & Protein",
+          "level": "thong-hieu",
+          "q": "Phát biểu nào sau đây sai khi nói về enzyme?",
           "options": [
-            {
-              "id": "A",
-              "text": "Phần lớn enzyme là những protein xúc tác cho các phản ứng hóa học và sinh hóa."
-            },
-            {
-              "id": "B",
-              "text": "Tốc độ phản ứng có xúc tác enzyme thường chậm hơn nhiều lần so với với xúc tác hóa học."
-            },
-            {
-              "id": "C",
-              "text": "Enzyme có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định."
-            },
-            {
-              "id": "D",
-              "text": "Tốc độ phản ứng có xúc tác enzyme thường nhanh hơn nhiều lần so với với xúc tác hóa học."
-            }
+            "Phần lớn enzyme là những protein xúc tác cho các phản ứng hóa học và sinh hóa.",
+            "Tốc độ phản ứng có xúc tác enzyme thường chậm hơn nhiều lần so với xúc tác hóa học.",
+            "Enzyme có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định.",
+            "Tốc độ phản ứng có xúc tác enzyme thường nhanh hơn nhiều lần so với xúc tác hóa học."
           ],
-          "answer": null
+          "ans": 1,
+          "exp": "Enzyme có hiệu quả xúc tác rất cao, thường làm tăng tốc độ phản ứng mạnh. Do đó phát biểu B là sai."
         },
         {
           "id": "nk121-p1-c11",
-          "question": "X là nguồn carbohydrate dự trữ, có trong hầu hết các thực vật bậc cao, ở điều kiện thường X là chất rắn, dạng bột, hầu như không tan trong nước lạnh, X là",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "nhan-biet",
+          "q": "X là nguồn carbohydrate dự trữ, có trong hầu hết các thực vật bậc cao, ở điều kiện thường X là chất rắn, dạng bột, hầu như không tan trong nước lạnh. X là",
           "options": [
-            {
-              "id": "A",
-              "text": "cellulose."
-            },
-            {
-              "id": "B",
-              "text": "saccharose."
-            },
-            {
-              "id": "C",
-              "text": "fructose."
-            },
-            {
-              "id": "D",
-              "text": "tinh bột."
-            }
+            "cellulose.",
+            "saccharose.",
+            "fructose.",
+            "tinh bột."
           ],
-          "answer": null
+          "ans": 3,
+          "exp": "Tinh bột là carbohydrate dự trữ chủ yếu ở thực vật, tồn tại dạng bột và hầu như không tan trong nước lạnh."
         },
         {
           "id": "nk121-p1-c12",
-          "question": "Cho biết dãy sắp xếp các kim loại theo chiều tăng dần tính khử là",
-          "table": {
-            "headers": [
-              "Cặp oxi hoá – khử",
-              "Zn2+/Zn",
-              "K+/K",
-              "Hg2+/Hg",
-              "Mg2+/Mg"
-            ],
-            "rows": [
-              [
-                "Thế điện cực chuẩn, V",
-                "–0,762",
-                "–2,924",
-                "+0,853",
-                "–2,356"
-              ]
-            ]
-          },
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "thong-hieu",
+          "q": "Cho các thế điện cực chuẩn: Zn²⁺/Zn = −0,762 V; K⁺/K = −2,924 V; Hg²⁺/Hg = +0,853 V; Mg²⁺/Mg = −2,356 V. Dãy sắp xếp các kim loại theo chiều tăng dần tính khử là",
           "options": [
-            {
-              "id": "A",
-              "text": "K < Mg < Zn < Hg."
-            },
-            {
-              "id": "B",
-              "text": "Hg < Zn < Mg < K."
-            },
-            {
-              "id": "C",
-              "text": "Hg < Mg < Zn < K."
-            },
-            {
-              "id": "D",
-              "text": "Mg < K < Hg < Zn."
-            }
+            "K < Mg < Zn < Hg.",
+            "Hg < Zn < Mg < K.",
+            "Hg < Mg < Zn < K.",
+            "Mg < K < Hg < Zn."
           ],
-          "answer": null
+          "ans": 1,
+          "exp": "Thế điện cực chuẩn càng âm thì kim loại ở dạng đơn chất càng có tính khử mạnh. Vì vậy: Hg < Zn < Mg < K."
         },
         {
           "id": "nk121-p1-c13",
-          "question": "Phát biểu nào sau đây đúng?",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "nhan-biet",
+          "q": "Phát biểu nào sau đây đúng?",
           "options": [
-            {
-              "id": "A",
-              "text": "Cao su là vật liệu polymer có tính đàn hồi."
-            },
-            {
-              "id": "B",
-              "text": "Tơ polyamide rất bền trong môi trường acid."
-            },
-            {
-              "id": "C",
-              "text": "Polyethylene được điều chế bằng phản ứng trùng ngưng ethylene."
-            },
-            {
-              "id": "D",
-              "text": "Tơ nylon-6,6 thuộc loại tơ bán tổng hợp."
-            }
+            "Cao su là vật liệu polymer có tính đàn hồi.",
+            "Tơ polyamide rất bền trong môi trường acid.",
+            "Polyethylene được điều chế bằng phản ứng trùng ngưng ethylene.",
+            "Tơ nylon-6,6 thuộc loại tơ bán tổng hợp."
           ],
-          "answer": null
+          "ans": 0,
+          "exp": "Cao su có tính đàn hồi đặc trưng. Nylon-6,6 là tơ tổng hợp và polyamide có thể bị thủy phân trong môi trường acid; polyethylene tạo thành bằng phản ứng trùng hợp."
         },
         {
           "id": "nk121-p1-c14",
-          "question": "Từ m kg mùn cưa chứa 55% cellulose (còn lại là tạp chất trơ) sản xuất được 80 kg glucose với hiệu suất toàn bộ quá trình là 85%. Giá trị của m là",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "van-dung",
+          "q": "Từ m kg mùn cưa chứa 55% cellulose (còn lại là tạp chất trơ) sản xuất được 80 kg glucose với hiệu suất toàn bộ quá trình là 85%. Giá trị của m là",
           "options": [
-            {
-              "id": "A",
-              "text": "154."
-            },
-            {
-              "id": "B",
-              "text": "111."
-            },
-            {
-              "id": "C",
-              "text": "46,6."
-            },
-            {
-              "id": "D",
-              "text": "33,7."
-            }
+            "154.",
+            "111.",
+            "46,6.",
+            "33,7."
           ],
-          "answer": null
+          "ans": 0,
+          "exp": "Phản ứng: (C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆. Theo tỉ lệ khối lượng 162 kg cellulose tạo 180 kg glucose.<br>m × 0,55 × (180/162) × 0,85 = 80 ⇒ m ≈ 154,01 kg. Chọn 154 kg."
         },
         {
           "id": "nk121-p1-c15",
-          "question": "Polymer được điều chế từ phản ứng trùng ngưng là",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "nhan-biet",
+          "q": "Polymer được điều chế từ phản ứng trùng ngưng là",
           "options": [
-            {
-              "id": "A",
-              "text": "nylon - 6,6."
-            },
-            {
-              "id": "B",
-              "text": "cao su buna."
-            },
-            {
-              "id": "C",
-              "text": "tơ nitron."
-            },
-            {
-              "id": "D",
-              "text": "poly vinyl chloride."
-            }
+            "nylon-6,6.",
+            "cao su buna.",
+            "tơ nitron.",
+            "poly(vinyl chloride)."
           ],
-          "answer": null
+          "ans": 0,
+          "exp": "Nylon-6,6 được điều chế bằng phản ứng trùng ngưng hexamethylenediamine với adipic acid. Các chất còn lại tạo thành bằng phản ứng trùng hợp."
         },
         {
           "id": "nk121-p1-c16",
-          "question": "Trong các chất dưới đây, chất nào là amine bậc ba?",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amine",
+          "level": "nhan-biet",
+          "q": "Trong các chất dưới đây, chất nào là amine bậc ba?",
           "options": [
-            {
-              "id": "A",
-              "text": "CH3CH(NH2)CH3."
-            },
-            {
-              "id": "B",
-              "text": "CH3NHCH2CH3."
-            },
-            {
-              "id": "C",
-              "text": "(CH3)3N."
-            },
-            {
-              "id": "D",
-              "text": "CH3CH2CH2NH2."
-            }
+            "CH₃CH(NH₂)CH₃.",
+            "CH₃NHCH₂CH₃.",
+            "(CH₃)₃N.",
+            "CH₃CH₂CH₂NH₂."
           ],
-          "answer": null
+          "ans": 2,
+          "exp": "Amine bậc ba có nguyên tử nitrogen liên kết trực tiếp với ba gốc hydrocarbon. (CH₃)₃N thỏa mãn điều kiện này."
         },
         {
           "id": "nk121-p1-c17",
-          "question": "Để chứng minh saccharose có tính chất của polyalcohol, người ta cho dung dịch saccharose phản ứng với",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "nhan-biet",
+          "q": "Để chứng minh saccharose có tính chất của polyalcohol, người ta cho dung dịch saccharose phản ứng với",
           "options": [
-            {
-              "id": "A",
-              "text": "Cu(OH)2 trong NaOH, đun nóng."
-            },
-            {
-              "id": "B",
-              "text": "Cu(OH)2 ở nhiệt độ thường."
-            },
-            {
-              "id": "C",
-              "text": "kim loại Na."
-            },
-            {
-              "id": "D",
-              "text": "AgNO3 trong dung dịch NH3, đun nóng."
-            }
+            "Cu(OH)₂ trong NaOH, đun nóng.",
+            "Cu(OH)₂ ở nhiệt độ thường.",
+            "kim loại Na.",
+            "AgNO₃ trong dung dịch NH₃, đun nóng."
           ],
-          "answer": null
+          "ans": 1,
+          "exp": "Saccharose có nhiều nhóm –OH liền kề nên hòa tan Cu(OH)₂ ở nhiệt độ thường, tạo phức màu xanh lam."
         },
         {
           "id": "nk121-p1-c18",
-          "question": "Phát biểu nào dưới đây về vật liệu composite là không đúng?",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "thong-hieu",
+          "q": "Phát biểu nào dưới đây về vật liệu composite là không đúng?",
           "options": [
-            {
-              "id": "A",
-              "text": "Vật liệu composite là vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo nên vật liệu mới có tính chất vượt trội so với các vật liệu thành phần."
-            },
-            {
-              "id": "B",
-              "text": "Vật liệu cốt có vai trò đảm bảo cho composite có được các đặc tính cơ lí cần thiết."
-            },
-            {
-              "id": "C",
-              "text": "Thành phần vật liệu composite gồm vật liệu nền (chủ yếu là polymer) và vật liệu cốt."
-            },
-            {
-              "id": "D",
-              "text": "Vật liệu nền có thể ở dạng sợi (sợi carbon…) hoặc dạng bột (bột nhôm, bột silica…)"
-            }
+            "Vật liệu composite được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo nên vật liệu mới có tính chất vượt trội.",
+            "Vật liệu cốt có vai trò đảm bảo cho composite có được các đặc tính cơ lí cần thiết.",
+            "Thành phần composite gồm vật liệu nền (chủ yếu là polymer) và vật liệu cốt.",
+            "Vật liệu nền có thể ở dạng sợi (sợi carbon…) hoặc dạng bột (bột nhôm, bột silica…)."
           ],
-          "answer": null
+          "ans": 3,
+          "exp": "Vật liệu nền thường liên tục, bao bọc và liên kết vật liệu cốt. Sợi carbon hoặc bột nhôm, silica là ví dụ về vật liệu cốt, không phải vật liệu nền."
         }
       ],
       "part2": [
         {
           "id": "nk121-p2-c01",
-          "question": "Valine là một amino acid, valine tham gia vào nhiều chức năng của cơ thể, thúc đẩy quá trình phát triển cơ và phục hồi mô. Thiếu valine sẽ ảnh hưởng đến sự phát triển của cơ thể, gây trở ngại về thần kinh, thiếu máu. Công thức cấu tạo của valine như hình dưới:",
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amino acid",
+          "level": "thong-hieu",
+          "q": "Valine là một amino acid, valine tham gia vào nhiều chức năng của cơ thể. Công thức cấu tạo của valine như hình dưới:",
           "image": "images/q2_valine_structure.png",
           "statements": [
             {
-              "id": "a",
-              "text": "Tên thay thế của Valine là 2 - amino - 3 - methylbutanoic acid.",
-              "answer": null
+              "text": "a) Tên thay thế của Valine là 2-amino-3-methylbutanoic acid.",
+              "ans": true,
+              "level": "nhan-biet"
             },
             {
-              "id": "b",
-              "text": "Ở pH = 6, ion tồn tại chủ yếu đối với Val là anion. Vì vậy, khi đặt trong điện trường sẽ di chuyển về cực dương.",
-              "answer": null
+              "text": "b) Ở pH = 6, ion tồn tại chủ yếu đối với Val là anion. Vì vậy, khi đặt trong điện trường sẽ di chuyển về cực dương.",
+              "ans": false,
+              "level": "thong-hieu"
             },
             {
-              "id": "c",
-              "text": "Công thức phân tử của valine là C5H11NO2.",
-              "answer": null
+              "text": "c) Công thức phân tử của valine là C₅H₁₁NO₂.",
+              "ans": true,
+              "level": "nhan-biet"
             },
             {
-              "id": "d",
-              "text": "Valine thuộc loại ε-amino acid.",
-              "answer": null
+              "text": "d) Valine thuộc loại ε-amino acid.",
+              "ans": false,
+              "level": "thong-hieu"
             }
-          ]
+          ],
+          "exp": "a) Đúng: cấu tạo valine là HOOC–CH(NH₂)–CH(CH₃)₂, tên thay thế là 2-amino-3-methylbutanoic acid.<br>b) Sai: ở pH gần điểm đẳng điện của valine (xấp xỉ 6), dạng ion lưỡng cực chiếm ưu thế, không phải anion.<br>c) Đúng: công thức phân tử C₅H₁₁NO₂.<br>d) Sai: valine là α-amino acid vì nhóm –NH₂ gắn ở carbon α."
         },
         {
           "id": "nk121-p2-c02",
-          "question": "Biết thế điện cực chuẩn Eo của cặp oxi hoá khử Zn2+/Zn và Cu2+/Cu lần lượt là –0,76 V và 0,34 V. Quan sát hình vẽ mô tả cấu tạo pin Galvani Zn–Cu như hình dưới",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "van-dung",
+          "q": "Biết thế điện cực chuẩn E° của cặp oxi hóa – khử Zn²⁺/Zn và Cu²⁺/Cu lần lượt là −0,76 V và 0,34 V. Quan sát hình vẽ mô tả cấu tạo pin Galvani Zn–Cu như hình dưới.",
           "image": "images/q3_galvani_zn_cu.png",
           "statements": [
             {
-              "id": "a",
-              "text": "Trong pin Galvani trên, ở cathode xảy ra quá trình: Zn2+ + 2e → Zn",
-              "answer": null
+              "text": "a) Trong pin Galvani trên, ở cathode xảy ra quá trình: Zn²⁺ + 2e → Zn.",
+              "ans": false,
+              "level": "thong-hieu"
             },
             {
-              "id": "b",
-              "text": "Khi pin Galvani hoạt động thì electron sẽ chuyển từ cực âm sang cực dương thông qua dây dẫn điện.",
-              "answer": null
+              "text": "b) Khi pin Galvani hoạt động thì electron sẽ chuyển từ cực âm sang cực dương thông qua dây dẫn điện.",
+              "ans": true,
+              "level": "nhan-biet"
             },
             {
-              "id": "c",
-              "text": "Pin Galvani tạo ra dòng điện từ quá trình vật lí.",
-              "answer": null
+              "text": "c) Pin Galvani tạo ra dòng điện từ quá trình vật lí.",
+              "ans": false,
+              "level": "thong-hieu"
             },
             {
-              "id": "d",
-              "text": "Giá trị sức điện động chuẩn của pin Zn - Cu là 1,1 V.",
-              "answer": null
+              "text": "d) Giá trị sức điện động chuẩn của pin Zn–Cu là 1,1 V.",
+              "ans": true,
+              "level": "van-dung"
             }
-          ]
+          ],
+          "exp": "a) Sai: cathode là điện cực Cu, xảy ra quá trình khử Cu²⁺ + 2e → Cu.<br>b) Đúng: electron đi từ anode Zn (cực âm) qua dây dẫn đến cathode Cu (cực dương).<br>c) Sai: pin Galvani biến đổi năng lượng hóa học của phản ứng oxi hóa – khử tự diễn biến thành điện năng.<br>d) Đúng: E°pin = E°cathode − E°anode = 0,34 − (−0,76) = 1,10 V."
         },
         {
           "id": "nk121-p2-c03",
-          "question": "Xà phòng, chất giặt rửa được dùng để loại bỏ các vết bẩn bám trên quần áo, bề mặt các vật dụng. Cho công thức của của muối sau:",
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Xà phòng và chất giặt rửa",
+          "level": "van-dung",
+          "q": "Xà phòng, chất giặt rửa được dùng để loại bỏ các vết bẩn. Cho công thức cấu tạo của muối sau:",
           "image": "images/q4_sodium_palmitate_structure.png",
           "statements": [
             {
-              "id": "a",
-              "text": "Thành phần chủ yếu của xà phòng thường là muối sodium của palmitic acid hoặc stearic acid. Ngoài ra, trong xà phòng còn có chất độn (làm tăng độ cứng để đúc thành bánh), chất tẩy màu, chất diệt khuẩn và chất tạo hương,… Từ 2 tấn chất béo chứa 89% khối lượng tristearin (còn 11% tạp chất trơ bị loại bỏ trong quá trình nấu xà phòng) để sản xuất được 2,55 tấn xà phòng chứa 72% khối lượng sodium stearate. Giả sử hiệu suất toàn bộ quá trình là 89%.",
-              "answer": null
+              "text": "a) Từ 2 tấn chất béo chứa 89% khối lượng tristearin (còn 11% tạp chất trơ) có thể sản xuất 2,55 tấn xà phòng chứa 72% sodium stearate, với hiệu suất toàn bộ quá trình 89%.",
+              "ans": false,
+              "level": "van-dung"
             },
             {
-              "id": "b",
-              "text": "Phần 1 là phần không phân cực (đuôi dài kị nước) và phần 2 là phần phân cực (đầu ưa nước).",
-              "answer": null
+              "text": "b) Phần 1 là phần không phân cực (đuôi dài kị nước) và phần 2 là phần phân cực (đầu ưa nước).",
+              "ans": true,
+              "level": "thong-hieu"
             },
             {
-              "id": "c",
-              "text": "Có thể điều chế muối trên trên từ phản ứng giữa (C17H33COO)3C3H5 với dung dịch NaOH vừa đủ.",
-              "answer": null
+              "text": "c) Có thể điều chế muối trên từ phản ứng giữa (C₁₇H₃₃COO)₃C₃H₅ với dung dịch NaOH vừa đủ.",
+              "ans": false,
+              "level": "thong-hieu"
             },
             {
-              "id": "d",
-              "text": "Muối trên có trong thành phần chính của xà phòng và có tên là sodium palmitate.",
-              "answer": null
+              "text": "d) Muối trên có trong thành phần chính của xà phòng và có tên là sodium palmitate.",
+              "ans": true,
+              "level": "nhan-biet"
             }
-          ]
+          ],
+          "exp": "a) Sai. Khối lượng tristearin = 2 × 0,89 = 1,78 tấn. Phản ứng: tristearin + 3NaOH → glycerol + 3 sodium stearate. M(tristearin) = 890; 3M(sodium stearate) = 918. Khối lượng sodium stearate lý thuyết = 1,78 × 918/890 ≈ 1,836 tấn; với hiệu suất 89% thu khoảng 1,635 tấn. Trong khi lượng sodium stearate nêu trong đề là 2,55 × 0,72 = 1,836 tấn, nên không phù hợp.<br>b) Đúng: mạch hydrocarbon dài kị nước; đầu –COO⁻Na⁺ phân cực, ưa nước.<br>c) Sai: triglyceride đã cho chứa gốc oleate không no, khi xà phòng hóa tạo sodium oleate, không tạo muối palmitate trong hình.<br>d) Đúng: cấu trúc hình vẽ là muối sodium palmitate."
         },
         {
           "id": "nk121-p2-c04",
-          "question": "Ở Việt Nam, rượu truyền thống thường được làm từ gạo nếp. Gạo nếp sau khi được nấu chín và để cho nguội bớt thì được trộn đều với men nấu rượu rồi ủ trong khoảng 1 – 2 tuần (tuỳ thời tiết). Sau đó, hỗn hợp sau lên men được đem đi chưng cất để thu được rượu. Trong giai đoạn ủ rượu, các phản ứng hoá học và sinh hoá xảy ra có thể được chia làm 2 giai đoạn: giai đoạn 1 là quá trình thuỷ phân hoàn toàn tinh bột thành monosaccharide X do các loại enzyme trong men nấu rượu; giai đoạn 2 là quá trình lên men do các loại nấm men để chuyển hoá X thành ethanol và khí carbon dioxide. Các giai đoạn trên được tóm tắt thành sơ đồ bên dưới:",
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate và lên men",
+          "level": "thong-hieu",
+          "q": "Ở Việt Nam, rượu truyền thống thường được làm từ gạo nếp. Trong giai đoạn ủ rượu, tinh bột bị thủy phân thành monosaccharide X, sau đó X lên men tạo ethanol và carbon dioxide. Sơ đồ phản ứng được minh họa dưới đây:",
           "images": [
             "images/q8_hydrolysis_arrow.png",
             "images/q8_fermentation_arrow.png"
           ],
-          "reaction_scheme": "(C6H10O5)n —(+H2O, enzyme)→ X —(enzyme)→ Ethanol",
           "statements": [
             {
-              "id": "a",
-              "text": "Nếu thực hiện quá trình lên men trên ở 100oC thì tốc độ xảy ra nhanh hơn nhiều so với thực hiện ở 40oC.",
-              "answer": null
+              "text": "a) Nếu thực hiện quá trình lên men trên ở 100°C thì tốc độ xảy ra nhanh hơn nhiều so với thực hiện ở 40°C.",
+              "ans": false,
+              "level": "thong-hieu"
             },
             {
-              "id": "b",
-              "text": "Chất X trong sơ đồ phản ứng trên là glucose.",
-              "answer": null
+              "text": "b) Chất X trong sơ đồ phản ứng trên là glucose.",
+              "ans": true,
+              "level": "nhan-biet"
             },
             {
-              "id": "c",
-              "text": "Phương trình hoá học của phản ứng lên men chất X sinh ethanol là: C6H12O6 —enzyme→ 2C2H5OH + 2CO2.",
-              "answer": null
+              "text": "c) Phương trình hóa học của phản ứng lên men chất X sinh ethanol là: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.",
+              "ans": true,
+              "level": "thong-hieu"
             },
             {
-              "id": "d",
-              "text": "Ethanol được tách ra khỏi hỗn hợp cuối cùng bằng phương pháp chiết.",
-              "answer": null
+              "text": "d) Ethanol được tách ra khỏi hỗn hợp cuối cùng bằng phương pháp chiết.",
+              "ans": false,
+              "level": "thong-hieu"
             }
-          ]
+          ],
+          "exp": "a) Sai: nhiệt độ quá cao làm biến tính enzyme và ức chế/tiêu diệt nấm men; lên men không diễn ra nhanh hơn ở 100°C.<br>b) Đúng: thủy phân hoàn toàn tinh bột thu được glucose.<br>c) Đúng: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (xúc tác enzyme của nấm men).<br>d) Sai: ethanol được thu hồi khỏi hỗn hợp lên men chủ yếu bằng phương pháp chưng cất."
         }
       ],
       "part3": [
         {
           "id": "nk121-p3-c01",
-          "question": "Tơ capron là polymer có tính dai, bền, mềm óng mượt, ít thấm nước, mau khô. Bên cạnh ứng dụng trong ngành may mặc, tơ capron còn được sử dụng làm dây cáp, dù, đan lưới, chế tạo các chi tiết máy. Một quy trình sản xuất tơ capron từ cyclohexanol được thực hiện theo sơ đồ sau: Nếu hiệu suất chuyển hoá từ cyclohexanol đến tơ capron là 80% thì cần bao nhiêu tấn cyclohexanol để thu được 2 tấn tơ capron? (Lấy kết quả làm tròn đến hàng phần trăm).",
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "van-dung",
+          "q": "Tơ capron là polymer có tính dai, bền, mềm óng mượt, ít thấm nước, mau khô. Quy trình sản xuất tơ capron từ cyclohexanol được thực hiện theo sơ đồ sau. Nếu hiệu suất chuyển hóa từ cyclohexanol đến tơ capron là 80% thì cần bao nhiêu tấn cyclohexanol để thu được 2 tấn tơ capron? (Làm tròn đến hàng phần trăm).",
           "image": "images/q10_capron_synthesis_scheme.png",
-          "answer": null
+          "ans": "2.21",
+          "exp": "Theo sơ đồ, 1 mol cyclohexanol (M = 100) tạo 1 mol đơn vị caprolactam/capron (M = 113). Gọi m là khối lượng cyclohexanol cần dùng.<br>m × (113/100) × 80% = 2 tấn.<br>m = 2 × 100/(113 × 0,80) ≈ 2,21 tấn."
         },
         {
           "id": "nk121-p3-c02",
-          "question": "Số đồng phân amine bậc 1 ứng với công thức phân tử C4H11N là bao nhiêu?",
-          "answer": null
+          "lessonId": "chuong3-nitrogen",
+          "lessonName": "Amine",
+          "level": "thong-hieu",
+          "q": "Số đồng phân amine bậc 1 ứng với công thức phân tử C₄H₁₁N là bao nhiêu?",
+          "ans": "4",
+          "exp": "Các amine bậc I có dạng R–NH₂ với R là gốc C₄H₉. Có 4 khung cấu tạo: butan-1-amine, butan-2-amine, 2-methylpropan-1-amine và 2-methylpropan-2-amine. Vậy có 4 đồng phân."
         },
         {
           "id": "nk121-p3-c03",
-          "question": "Cho các cặp oxi hoá - khử của kim loại và thế điện cực chuẩn tương ứng: Trong các kim loại trên, có bao nhiêu kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn, giải phóng khí H2?",
-          "table": {
-            "headers": [
-              "Cặp oxi hóa – khử",
-              "Cu2+/Cu",
-              "Ca2+/Ca",
-              "Ni2+/Ni",
-              "Au3+/Au",
-              "Zn2+/Zn",
-              "A13+/A1",
-              "2H+/H2"
-            ],
-            "rows": [
-              [
-                "Thế điện cực chuẩn, V",
-                "+0,340",
-                "-2,84",
-                "-0,257",
-                "+1,52",
-                "-0,763",
-                "-1,676",
-                "0"
-              ]
-            ]
-          },
-          "answer": null
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Pin điện hóa",
+          "level": "van-dung",
+          "q": "Cho các cặp oxi hóa – khử và thế điện cực chuẩn: Cu²⁺/Cu (+0,340 V); Ca²⁺/Ca (−2,84 V); Ni²⁺/Ni (−0,257 V); Au³⁺/Au (+1,52 V); Zn²⁺/Zn (−0,763 V); Al³⁺/Al (−1,676 V); 2H⁺/H₂ (0 V). Trong các kim loại trên, có bao nhiêu kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn, giải phóng khí H₂?",
+          "ans": "4",
+          "exp": "Kim loại có thế điện cực chuẩn E°(Mⁿ⁺/M) nhỏ hơn E°(2H⁺/H₂) = 0 V có thể khử H⁺ thành H₂ trong điều kiện chuẩn. Các kim loại thỏa mãn là Ca, Ni, Zn và Al. Có 4 kim loại."
         },
         {
           "id": "nk121-p3-c04",
-          "question": "Có bao nhiêu tơ tổng hợp trong các tơ: capron, cellulose acetate, visco, nylon-6,6, tơ nitron, tơ tằm?",
-          "answer": null
+          "lessonId": "chuong4-5-polymer-pindien",
+          "lessonName": "Polymer",
+          "level": "thong-hieu",
+          "q": "Có bao nhiêu tơ tổng hợp trong các tơ: capron, cellulose acetate, visco, nylon-6,6, tơ nitron, tơ tằm?",
+          "ans": "3",
+          "exp": "Tơ tổng hợp: capron, nylon-6,6 và tơ nitron. Cellulose acetate và visco là tơ nhân tạo/bán tổng hợp từ cellulose; tơ tằm là tơ thiên nhiên. Vậy có 3 tơ tổng hợp."
         },
         {
           "id": "nk121-p3-c05",
-          "question": "Cho các phát biểu về carbohydrate:\n(a) Ở điều kiện thường, glucose và saccharose đều là chất rắn có vị ngọt, dễ tan trong nước.\n(b) Amylopectin trong tinh bột chỉ có các liên kết α-1,4-glycoside.\n(c) Trong dung dịch, glucose và saccharose đều hoà tan Cu(OH)2, tạo phức màu xanh lam.\n(d) Khi thuỷ phân hoàn toàn hỗn hợp gồm tinh bột và saccharose trong môi trường acid, chỉ thu được một loại monosaccharide duy nhất.\n(e) Saccharose bị hóa đen trong H2SO4 đặc.\nTổng số phát biểu đúng là bao nhiêu?",
-          "answer": null
+          "lessonId": "chuong2-carbohydrate",
+          "lessonName": "Carbohydrate",
+          "level": "thong-hieu",
+          "q": "Cho các phát biểu về carbohydrate:<br>(a) Ở điều kiện thường, glucose và saccharose đều là chất rắn có vị ngọt, dễ tan trong nước.<br>(b) Amylopectin trong tinh bột chỉ có các liên kết α-1,4-glycoside.<br>(c) Trong dung dịch, glucose và saccharose đều hòa tan Cu(OH)₂, tạo phức màu xanh lam.<br>(d) Khi thủy phân hoàn toàn hỗn hợp gồm tinh bột và saccharose trong môi trường acid, chỉ thu được một loại monosaccharide duy nhất.<br>(e) Saccharose bị hóa đen trong H₂SO₄ đặc.<br>Tổng số phát biểu đúng là bao nhiêu?",
+          "ans": "3",
+          "exp": "(a) Đúng: glucose và saccharose đều là chất rắn, vị ngọt, tan tốt trong nước.<br>(b) Sai: amylopectin có cả liên kết α-1,4-glycoside và liên kết nhánh α-1,6-glycoside.<br>(c) Đúng: cả hai có nhiều nhóm –OH liền kề nên hòa tan Cu(OH)₂ tạo phức xanh lam ở điều kiện thường.<br>(d) Sai: thủy phân tinh bột tạo glucose; thủy phân saccharose tạo glucose và fructose, nên có hai loại monosaccharide.<br>(e) Đúng: H₂SO₄ đặc có tính háo nước mạnh, làm saccharose bị than hóa.<br>Vậy có 3 phát biểu đúng."
         },
         {
           "id": "nk121-p3-c06",
-          "question": "Một loại chất béo có chứa 65% triolein về khối lượng. Để sản xuất 2,3 triệu hộp kem dưỡng da (có chứa chất dưỡng ẩm glycerol) cần dùng tối thiểu x tấn loại chất béo trên cho phản ứng với dung dịch NaOH, đun nóng. Biết rằng trong mỗi hộp kem dưỡng da có chứa 4 gam glycerol. Tính giá trị của x?",
-          "answer": null
+          "lessonId": "chuong1-ester-lipid",
+          "lessonName": "Chất béo",
+          "level": "van-dung",
+          "q": "Một loại chất béo có chứa 65% triolein về khối lượng. Để sản xuất 2,3 triệu hộp kem dưỡng da (có chứa chất dưỡng ẩm glycerol) cần dùng tối thiểu x tấn loại chất béo trên cho phản ứng với dung dịch NaOH, đun nóng. Biết rằng trong mỗi hộp kem dưỡng da có chứa 4 gam glycerol. Tính giá trị của x.",
+          "ans": "136",
+          "exp": "Khối lượng glycerol cần có: 2,3 × 10⁶ × 4 = 9,2 × 10⁶ g = 9,2 tấn.<br>Phản ứng xà phòng hóa: 1 mol triolein tạo 1 mol glycerol. M(glycerol) = 92 g/mol; M(triolein) = 884 g/mol.<br>Khối lượng triolein cần: 9,2 × 884/92 = 88,4 tấn.<br>Chất béo chứa 65% triolein nên khối lượng tối thiểu: x = 88,4/0,65 = 136 tấn."
         }
       ]
     }
   ]
-              }
+}
