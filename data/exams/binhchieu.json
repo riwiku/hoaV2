@@ -1,0 +1,245 @@
+{
+  "id": "thpt-binh-chieu-hk1-2025-2026-1221",
+  "school": "THPT Bình Chiểu",
+  "title": "Đề kiểm tra Cuối HK1 Hóa học 12 (2025-2026) - THPT Bình Chiểu (Mã 1221)",
+  "time": 50,
+  "part1": [
+    {
+      "id": "bc1221_p1_1",
+      "question": "Aminoacetic acid ($H_2N-CH_2-COOH$) tác dụng được với dung dịch nào sau đây?",
+      "options": ["$NaNO_3$.", "$NaOH$.", "$Na_2SO_4$.", "$NaCl$."],
+      "answer": 1
+    },
+    {
+      "id": "bc1221_p1_2",
+      "question": "Kí hiệu cặp oxi hoá - khử ứng với quá trình khử: $Fe^{3+} + 1e \\rightleftharpoons Fe^{2+}$ là",
+      "options": ["$Fe^{2+}/Fe^{3+}$.", "$Fe^{3+}/Fe^{2+}$.", "$Fe^{2+}/Fe$.", "$Fe^{3+}/Fe$."],
+      "answer": 1
+    },
+    {
+      "id": "bc1221_p1_3",
+      "question": "Hoá chất chủ đạo trong ngành công nghiệp sản xuất xà phòng là",
+      "options": ["$NaOH$.", "$K_2SO_4$.", "$Mg(NO_3)_2$.", "$NaCl$."],
+      "answer": 0
+    },
+    {
+      "id": "bc1221_p1_4",
+      "question": "Dung dịch chất nào sau đây không làm quỳ tím chuyển màu?",
+      "options": ["Methylamine.", "Trimethylamine.", "Aniline.", "Ethylamine."],
+      "answer": 2
+    },
+    {
+      "id": "bc1221_p1_5",
+      "question": "Tơ nào sau đây thuộc loại tơ thiên nhiên?",
+      "options": ["Tơ nitron.", "Tơ tằm.", "Tơ nylon-6.", "Tơ nylon-6,6."],
+      "answer": 1
+    },
+    {
+      "id": "bc1221_p1_6",
+      "question": "Phản ứng: $nCH_2=CH-CH=CH_2 \\xrightarrow{xt, p, t^o} (-CH_2-CH=CH-CH_2-)_n$ dùng để điều chế polymer nào sau đây?",
+      "options": ["Polyethylene.", "Polystyrene.", "Polypropylene.", "Polybutadiene."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_7",
+      "question": "Polymer nào sau đây có chứa nguyên tố nitrogen?",
+      "options": ["Polybuta-1,3-diene.", "Polyethylene.", "Poly(vinyl chloride).", "Polyacrylonitrile."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_8",
+      "question": "Để chuyển hóa chất béo lỏng thành chất béo rắn (điều kiện thường) thì người ta cho chất béo lỏng phản ứng với",
+      "options": ["dung dịch $NaOH$, đun nóng.", "khí oxygen.", "nước bromine.", "$H_2$, đun nóng, xúc tác $Ni$."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_9",
+      "question": "Tên gọi theo danh pháp thay thế của chất có công thức cấu tạo $CH_3NH_2$ là",
+      "options": ["ethanamine.", "methylamine.", "ethylamine.", "methanamine."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_10",
+      "question": "Tên gọi của ester $C_2H_5COOCH_3$ là",
+      "options": ["methyl propionate.", "methyl acetate.", "ethyl propionate.", "ethyl acetate."],
+      "answer": 0
+    },
+    {
+      "id": "bc1221_p1_11",
+      "question": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa - khử như sau:\n- $Fe^{2+}/Fe$: $-0,44\\text{ V}$\n- $Cu^{2+}/Cu$: $+0,34\\text{ V}$\n- $Zn^{2+}/Zn$: $-0,76\\text{ V}$\n- $Ag^{+}/Ag$: $+0,80\\text{ V}$\n- $Pb^{2+}/Pb$: $-0,13\\text{ V}$\nTrong số các ion kim loại gồm $Fe^{2+}$, $Cu^{2+}$ và $Zn^{2+}$, ở điều kiện chuẩn ion nào có tính oxi hóa yếu hơn $Ag^{+}$, nhưng mạnh hơn $Pb^{2+}$?",
+      "options": ["$Cu^{2+}$.", "$Fe^{2+}$, $Cu^{2+}$, $Zn^{2+}$.", "$Zn^{2+}$.", "$Cu^{2+}$, $Zn^{2+}$."],
+      "answer": 0
+    },
+    {
+      "id": "bc1221_p1_12",
+      "question": "Thuốc thử phân biệt glucose với fructose là",
+      "options": ["$H_2$ ($Ni, t^o$).", "dung dịch $Br_2$.", "$Cu(OH)_2$.", "dung dịch $AgNO_3/NH_3$, $t^o$."],
+      "answer": 1
+    },
+    {
+      "id": "bc1221_p1_13",
+      "question": "Đặc điểm nào không phải của cellulose?",
+      "options": ["dùng để điều chế ethyl alcohol.", "tác dụng được với dung dịch $HNO_3$.", "tan trong nước Schweizer.", "tham gia phản ứng tráng bạc."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_14",
+      "question": "Trùng hợp propylene thu được polymer có tên gọi là",
+      "options": ["polyethylene.", "polystyrene.", "poly(vinyl chloride).", "polypropylene."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_15",
+      "question": "Số liên kết peptide trong phân tử peptide Gly-Ala-Gly là",
+      "options": ["2.", "3.", "1.", "4."],
+      "answer": 0
+    },
+    {
+      "id": "bc1221_p1_16",
+      "question": "Cho công thức cấu tạo dạng mạch vòng $\\alpha$-glucose như hình dưới. Nhóm $-OH$ hemiacetal là $-OH$ gắn ở carbon số mấy?",
+      "image": "images/bc_alpha_glucose.png",
+      "options": ["2.", "4.", "3.", "1."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_17",
+      "question": "Protein nào sau đây có trong lòng trắng trứng?",
+      "options": ["Hemoglobin.", "Fibroin.", "Collagen.", "Albumin."],
+      "answer": 3
+    },
+    {
+      "id": "bc1221_p1_18",
+      "question": "Trong dung dịch, saccharose phản ứng với $Cu(OH)_2$ cho dung dịch màu",
+      "options": ["tím.", "xanh lam.", "vàng.", "nâu đỏ."],
+      "answer": 1
+    }
+  ],
+  "part2": [
+    {
+      "id": "bc1221_p2_1",
+      "question": "Năm 1965, trong quá trình tổng hợp thuốc chống loét dạ dày, nhà hóa học James M. Schlatter (Mỹ) đã vô tình phát hiện một chất ngọt nhân tạo với tên thường gọi là “Aspartame” có cấu tạo như hình dưới. Aspartame ngọt hơn khoảng 200 lần so với đường ăn thông thường và thường được sử dụng trong đồ uống, thực phẩm dành cho người ăn kiêng vì có ít calo hơn đường thông thường. Tổ chức Y tế thế giới (WHO) thông báo xếp chất làm ngọt nhân tạo aspartame vào danh sách các chất “có thể gây ung thư cho con người” nhưng lưu ý chất này vẫn an toàn nếu được tiêu thụ trong giới hạn khuyến nghị hằng ngày. Vào năm 1981, WHO đưa ra mức $40\\text{ mg}$ aspartame/mỗi kg trọng lượng cơ thể/ngày. Hiệp hội Đồ uống Mỹ cho biết soda dành cho người ăn kiêng thường chứa trung bình $100\\text{ mg}$ aspartame mỗi lon.",
+      "image": "images/bc_aspartame.png",
+      "subQuestions": [
+        {
+          "text": "Aspartame là ester của methanol với dipeptide tạo bởi các $\\alpha$-amino acid có công thức cấu tạo như hình dưới.",
+          "image": "images/bc_aspartame_aa.png",
+          "answer": false
+        },
+        {
+          "text": "Không nên sử dụng đồ uống có chất tạo ngọt aspartame liên tục trong thời gian dài.",
+          "answer": true
+        },
+        {
+          "text": "Nước ngọt có gas như pepsi vị chanh 0 calo “sảng khoái tột đỉnh, bung chất hết mình” có thể sử dụng aspartame làm chất tạo ngọt.",
+          "answer": true
+        },
+        {
+          "text": "Số lon soda tối đa mà một người nặng trung bình ở Mỹ là $83\\text{ kg}$ nên uống theo khuyến nghị về lượng aspartame giới hạn hằng ngày của WHO là 20 lon.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "bc1221_p2_2",
+      "question": "Một pin điện hoá $Zn - H_2$ được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
+      "image": "images/bc_pin_zn_h2.png",
+      "subQuestions": [
+        {
+          "text": "Quá trình khử xảy ra ở cathode là: $2H^+ + 2e \\longrightarrow H_2$.",
+          "answer": true
+        },
+        {
+          "text": "Chất điện li trong cầu muối là $KCl$.",
+          "answer": true
+        },
+        {
+          "text": "Giá trị thế điện cực chuẩn của cặp oxi hoá - khử $Zn^{2+}/Zn$ là $0,762\\text{ V}$.",
+          "answer": false
+        },
+        {
+          "text": "Phản ứng hoá học xảy ra trong pin là: $Zn + 2H^+ \\longrightarrow Zn^{2+} + H_2$.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "bc1221_p2_3",
+      "question": "Khi con người sử dụng thức ăn chứa tinh bột, các enzyme có trong hệ tiêu hóa thúc đẩy quá trình thủy phân tinh bột thành dextrin, maltose, cuối cùng thành glucose tại ruột non. Glucose được hấp thụ vào máu và di chuyển đến các tế bào trong khắp cơ thể. Glucose có thể được sử dụng cho nhu cầu năng lượng hoặc có thể được chuyển hóa thành glycogen lưu trữ trong gan và cơ. Đường huyết khi đói của một người trưởng thành, khỏe mạnh duy trì trong một khoảng hẹp từ $4,4 - 7,2\\text{ mmol/L}$. Khi quá trình chuyển hóa giữa glucose và glycogen bị rối loạn, hàm lượng glucose trong máu quá cao so với mức bình thường và có thể dẫn đến bệnh đái tháo đường. Quá trình điều hòa lượng glucose trong máu có thể tóm tắt qua sơ đồ sau (Cho $1\\text{ L} = 10\\text{ dL}$):",
+      "image": "images/bc_insulin_glucagon.png",
+      "subQuestions": [
+        {
+          "text": "Nguyên nhân dẫn đến bệnh đái tháo đường là do lượng insulin trong máu quá cao, dẫn đến rối loạn trong chuyển hóa giữa glucose và glycogen.",
+          "answer": false
+        },
+        {
+          "text": "Khi cơ thể đói, hormone insulin sẽ được tiết ra để chuyển hóa glycogen thành glucose, cung cấp năng lượng cho cơ thể tiếp tục hoạt động.",
+          "answer": false
+        },
+        {
+          "text": "Kết quả xét nghiệm đường huyết của một người trưởng thành vào buổi sáng (chưa ăn) là $155\\text{ mg/dL}$. Người trên có lượng đường huyết cao hơn mức giới hạn bình thường.",
+          "answer": true
+        },
+        {
+          "text": "Hàm lượng glucose trong máu được duy trì ổn định chủ yếu nhờ hai loại hormone là glucagon và insulin do gan sản sinh ra.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "bc1221_p2_4",
+      "question": "Tiến hành thí nghiệm phản ứng xà phòng hoá theo các bước sau đây:\n- **Bước 1:** Cho vào bát sứ nhỏ khoảng 1 gam mỡ động vật và $2 - 2,5\\text{ mL}$ dung dịch $NaOH$ 40%.\n- **Bước 2:** Đun hỗn hợp sôi nhẹ khoảng $8 - 10$ phút và liên tục khuấy đều bằng đũa thuỷ tinh. Thỉnh thoảng thêm vài giọt nước cất để giữ cho thể tích của hỗn hợp không đổi.\n- **Bước 3:** Rót thêm vào hỗn hợp $4 - 5\\text{ mL}$ dung dịch $NaCl$ bão hoà nóng, khuấy nhẹ. Để nguội.\nCho các phát biểu sau:",
+      "subQuestions": [
+        {
+          "text": "Có thể thay thế mỡ động vật bằng dầu thực vật.",
+          "answer": true
+        },
+        {
+          "text": "Sản phẩm thu được sau bước 3 đem tách hết chất rắn không tan, chất lỏng còn lại hòa tan được $Cu(OH)_2$ tạo thành dung dịch màu xanh lam.",
+          "answer": true
+        },
+        {
+          "text": "Sau bước 1, thu được chất lỏng đồng nhất.",
+          "answer": false
+        },
+        {
+          "text": "Sau bước 3, thấy có lớp chất rắn màu trắng nổi lên.",
+          "answer": true
+        }
+      ]
+    }
+  ],
+  "part3": [
+    {
+      "id": "bc1221_p3_1",
+      "question": "Lắp ráp pin điện hóa $Sn - Cu$ ở điều kiện chuẩn. Cho biết sức điện động chuẩn của pin điện hóa $Sn - Cu$ là $0,477\\text{ V}$; $E^o_{Sn^{2+}/Sn} = -0,137\\text{ V}$. Tính thế điện cực chuẩn của cặp oxi hóa - khử $Cu^{2+}/Cu$ (đơn vị V).",
+      "answer": "0,34"
+    },
+    {
+      "id": "bc1221_p3_2",
+      "question": "Thủy tinh hữu cơ plexiglas là loại chất dẻo rất bền, trong suốt, có khả năng cho gần 90% ánh sáng truyền qua nên được sử dụng làm kính ô tô, máy bay, kính xây dựng, kính bảo hiểm,... Thủy tinh hữu cơ plexiglas được tổng hợp từ methyl methacrylate theo phương trình hóa học như hình dưới. Tính độ polymer hóa của thủy tinh hữu cơ plexiglas trên biết khối lượng phân tử của thủy tinh hữu cơ plexiglas trên là $250\\,000\\text{ amu}$.",
+      "image": "images/bc_plexiglas.png",
+      "answer": "2500"
+    },
+    {
+      "id": "bc1221_p3_3",
+      "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây:\n(1) $(C_6H_{10}O_5)_n \\text{ (Amylopectin)} + nH_2O \\xrightarrow{\\text{enzyme}} nC_6H_{12}O_6$\n(2) $(-CH_2-C(CH_3)=CH-CH_2-)_n + nBr_2 \\longrightarrow (-CH_2-CBr(CH_3)-CHBr-CH_2-)_n$\n(3) $(CH_3)_2CHCH_2CH_2OH + CH_3COOH \\xrightleftharpoons{H_2SO_4 \\text{ đặc}, t^o} CH_3COOCH_2CH_2CH(CH_3)_2 + H_2O$\n(4) $C_6H_{12}O_6 \\text{ (glucose)} \\xrightarrow{\\text{enzyme}} 2CH_3CH_2OH + 2CO_2$\nGán số thứ tự phương trình hóa học của các phản ứng theo tên gọi: phản ứng lên men rượu, phản ứng giữ nguyên mạch polymer, phản ứng cắt mạch polymer, phản ứng ester hóa và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234; 4321).",
+      "answer": "4213"
+    },
+    {
+      "id": "bc1221_p3_4",
+      "question": "Cây xanh có vai trò rất lớn với sự sống trên Trái Đất. Cellulose được tạo ra trong cây xanh bắt đầu từ quá trình quang hợp theo sơ đồ:\n$6CO_2 + 6H_2O \\longrightarrow C_6H_{12}O_6 \\text{ (glucose)} + 6O_2$\n$nC_6H_{12}O_6 \\longrightarrow (C_6H_{10}O_5)_n + nH_2O$\nMột mảnh đất có diện tích $100\\text{ m}^2$ trồng cây keo với mật độ $10\\text{ m}^2/\\text{cây}$, trung bình mỗi cây khai thác được $229,5\\text{ kg}$ gỗ (chứa 50% cellulose về khối lượng). Toàn bộ lượng gỗ thu được đem chế biến và sản xuất thành vở học sinh (loại 200 trang, không tính bìa, kích thước mỗi trang là $210\\text{ mm} \\times 297\\text{ mm}$) theo sơ đồ: $\\text{Gỗ} \\longrightarrow \\text{Bột gỗ} \\longrightarrow \\text{Giấy} \\longrightarrow \\text{Vở học sinh}$. Biết rằng giấy chứa 80% bột gỗ, khối lượng bột gỗ trong giấy bằng 75% so với lượng gỗ ban đầu, định lượng giấy là $70\\text{ g/m}^2$. Tính số quyển vở tối đa thu được (Các kết quả trung gian không làm tròn, kết quả cuối cùng làm tròn đến chữ số hàng đơn vị).",
+      "answer": "4928"
+    },
+    {
+      "id": "bc1221_p3_5",
+      "question": "Cho các chất có công thức cấu tạo như hình dưới. Có bao nhiêu chất có khả năng tham gia phản ứng trùng hợp?",
+      "image": "images/bc_monomers_10.png",
+      "answer": "5"
+    },
+    {
+      "id": "bc1221_p3_6",
+      "question": "Cho các chất sau: acetic acid, ethyl alcohol, phenol, ethyl bromide, ethyl acetate, saccharose, glucose, triolein, alanine, dimethylamine, albumin. Có bao nhiêu chất tác dụng được với dung dịch $NaOH$?",
+      "answer": "7"
+    }
+  ]
+}
