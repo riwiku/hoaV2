@@ -763,7 +763,11 @@
     <div class="max-w-7xl mx-auto px-3 sm:px-5 py-2.5">
       <div class="flex items-center justify-between gap-2.5">
         <!-- Logo & Thương hiệu -->
-        <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+          <a href="https://riwiku.github.io/Trang-chu/" id="home-btn" class="home-btn" title="Về trang chủ" aria-label="Về trang chủ">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V10"/></svg>
+            <span class="home-btn-label">Trang chủ</span>
+          </a>
           <div class="header-brand-badge w-10 h-10 rounded-2xl text-white font-extrabold flex items-center justify-center text-lg shrink-0 select-none">⚗️</div>
           <div class="min-w-0">
             <div class="flex items-center gap-1.5">
@@ -5379,6 +5383,224 @@ function renderExperimentResults(data, isCached) {
         </div>
     </div>
 </div>
+
+
+<!-- ================= NHÁP MÀN HÌNH (chỉ máy tính) ================= -->
+<style>
+  /* Nút home */
+  .home-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;
+    min-width:40px;height:40px;padding:0 10px;border-radius:14px;
+    background:var(--sub-bg-color);border:1px solid var(--border-color);color:#0f766e;
+    font-size:12px;font-weight:800;text-decoration:none;line-height:1;
+    -webkit-tap-highlight-color:transparent;touch-action:manipulation;
+    transition:background-color .15s,transform .15s,box-shadow .15s,border-color .15s;
+  }
+  html.theme-dark .home-btn{color:#5eead4}
+  .home-btn:hover{background:rgba(13,148,136,.16);border-color:rgba(13,148,136,.55);box-shadow:0 4px 12px -4px rgba(13,148,136,.4)}
+  .home-btn:active{transform:scale(.94)}
+  .home-btn:focus-visible{outline:2px solid #0d9488;outline-offset:2px}
+  .home-btn-label{display:none;white-space:nowrap}
+  @media (min-width:640px){.home-btn{padding:0 14px}.home-btn-label{display:inline}}
+
+  /* Nháp màn hình */
+  #scribble-fab{
+    display:none;position:fixed;right:16px;bottom:112px;z-index:56;
+    align-items:center;gap:8px;padding:10px 16px;border-radius:9999px;border:0;cursor:pointer;
+    background:linear-gradient(135deg,#0d9488,#0284c7);color:#fff;font:800 13px/1 var(--font-family);
+    box-shadow:0 8px 22px -6px rgba(2,132,199,.55);transition:transform .15s,box-shadow .15s;
+  }
+  #scribble-fab:hover{transform:translateY(-2px);box-shadow:0 12px 26px -6px rgba(2,132,199,.65)}
+  @media (min-width:1024px) and (hover:hover) and (pointer:fine){#scribble-fab{display:inline-flex}}
+
+  #scribble-layer{
+    display:none;position:fixed;inset:0;z-index:86;
+    background:rgba(255,255,255,.30);
+    box-shadow:inset 0 0 0 4px rgba(245,158,11,.85),inset 0 0 60px rgba(245,158,11,.25);
+  }
+  #scribble-layer.on{display:block}
+  #scribble-canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:none}
+
+  #scribble-bar{
+    display:none;position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:87;
+    align-items:center;gap:6px;padding:6px 8px;border-radius:16px;
+    background:rgba(255,255,255,.97);color:#0f172a;border:1px solid #cbd5e1;
+    box-shadow:0 10px 30px -8px rgba(15,23,42,.45);font-family:var(--font-family);
+    max-width:calc(100vw - 24px);
+  }
+  #scribble-bar.on{display:flex}
+  #scribble-bar .sb-tag{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:#b45309;padding:0 6px;white-space:nowrap}
+  #scribble-bar .sb-dot{width:8px;height:8px;border-radius:9999px;background:#f59e0b;animation:sbPulse 1.2s ease-in-out infinite}
+  @keyframes sbPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+  #scribble-bar .sb-sep{width:1px;height:24px;background:#e2e8f0;margin:0 2px}
+  #scribble-bar .sb-btn{
+    height:32px;min-width:32px;padding:0 9px;border-radius:10px;border:1px solid #e2e8f0;background:#f8fafc;
+    color:#0f172a;font:700 12px/1 var(--font-family);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  }
+  #scribble-bar .sb-btn:hover{background:#e2e8f0}
+  #scribble-bar .sb-btn.sel{border-color:#0d9488;background:rgba(13,148,136,.14);box-shadow:0 0 0 2px rgba(13,148,136,.25)}
+  #scribble-bar .sb-color{width:24px;height:24px;min-width:24px;padding:0;border-radius:9999px;border:2px solid #fff;box-shadow:0 0 0 1px #94a3b8;cursor:pointer}
+  #scribble-bar .sb-color.sel{box-shadow:0 0 0 2px #0f172a}
+  #scribble-bar .sb-exit{
+    height:34px;padding:0 14px;border-radius:10px;border:0;cursor:pointer;
+    background:linear-gradient(135deg,#ef4444,#dc2626);color:#fff;font:800 13px/1 var(--font-family);
+    box-shadow:0 4px 12px -2px rgba(220,38,38,.55);white-space:nowrap;
+  }
+  #scribble-bar .sb-exit:hover{filter:brightness(1.08)}
+</style>
+
+<button id="scribble-fab" type="button" title="Bật chế độ nháp trên màn hình (phím tắt: Alt + N)">✏️ <span>Nháp màn hình</span></button>
+
+<div id="scribble-layer" aria-hidden="true"><canvas id="scribble-canvas"></canvas></div>
+<div id="scribble-bar" role="toolbar" aria-label="Công cụ nháp màn hình">
+  <div class="sb-tag"><span class="sb-dot"></span>Đang nháp</div>
+  <span class="sb-sep"></span>
+  <button class="sb-btn sb-color sel" data-color="#e11d48" style="background:#e11d48" title="Bút đỏ"></button>
+  <button class="sb-btn sb-color" data-color="#2563eb" style="background:#2563eb" title="Bút xanh dương"></button>
+  <button class="sb-btn sb-color" data-color="#16a34a" style="background:#16a34a" title="Bút xanh lá"></button>
+  <button class="sb-btn sb-color" data-color="#111827" style="background:#111827" title="Bút đen"></button>
+  <span class="sb-sep"></span>
+  <button class="sb-btn" data-size="2" title="Nét mảnh">╱</button>
+  <button class="sb-btn sel" data-size="4" title="Nét vừa">━</button>
+  <button class="sb-btn" data-size="8" title="Nét dày">▬</button>
+  <span class="sb-sep"></span>
+  <button class="sb-btn" id="sb-eraser" title="Tẩy">🧽 Tẩy</button>
+  <button class="sb-btn" id="sb-undo" title="Hoàn tác (Ctrl+Z)">↩</button>
+  <button class="sb-btn" id="sb-clear" title="Xóa hết nét vẽ">🗑</button>
+  <span class="sb-sep"></span>
+  <button class="sb-exit" id="sb-exit" title="Thoát nháp (Esc)">✕ Thoát nháp</button>
+</div>
+
+<script>
+(function(){
+  var fab=document.getElementById('scribble-fab'),
+      layer=document.getElementById('scribble-layer'),
+      bar=document.getElementById('scribble-bar'),
+      cv=document.getElementById('scribble-canvas'),
+      ctx=cv.getContext('2d');
+  var desktopMQ=window.matchMedia('(min-width:1024px) and (hover:hover) and (pointer:fine)');
+  var active=false,eraser=false,color='#e11d48',size=4,strokes=[],cur=null,offX=0,offY=0,dpr=1;
+
+  function resize(){
+    dpr=window.devicePixelRatio||1;
+    cv.width=Math.round(innerWidth*dpr);cv.height=Math.round(innerHeight*dpr);
+    redraw();
+  }
+  function setup(s){
+    ctx.lineCap='round';ctx.lineJoin='round';
+    ctx.globalCompositeOperation=s.eraser?'destination-out':'source-over';
+    ctx.strokeStyle=s.color;ctx.fillStyle=s.color;
+    ctx.lineWidth=s.eraser?s.size*4:s.size;
+  }
+  function drawSeg(s,a,b){
+    setup(s);ctx.beginPath();
+    ctx.moveTo(a.x-offX,a.y-offY);ctx.lineTo(b.x-offX,b.y-offY);ctx.stroke();
+  }
+  function redraw(){
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,innerWidth,innerHeight);
+    strokes.forEach(function(s){
+      var p=s.pts;
+      if(p.length===1){
+        setup(s);ctx.beginPath();ctx.arc(p[0].x-offX,p[0].y-offY,ctx.lineWidth/2,0,Math.PI*2);ctx.fill();return;
+      }
+      for(var i=1;i<p.length;i++)drawSeg(s,p[i-1],p[i]);
+    });
+  }
+
+  function pt(e){return{x:e.clientX+offX,y:e.clientY+offY}}
+  cv.addEventListener('pointerdown',function(e){
+    if(e.button!==0)return;
+    e.preventDefault();cv.setPointerCapture(e.pointerId);
+    cur={color:color,size:size,eraser:eraser,pts:[pt(e)]};
+    strokes.push(cur);
+    var p=cur.pts[0];setup(cur);ctx.beginPath();ctx.arc(p.x-offX,p.y-offY,ctx.lineWidth/2,0,Math.PI*2);ctx.fill();
+  });
+  cv.addEventListener('pointermove',function(e){
+    if(!cur)return;
+    var evs=e.getCoalescedEvents?e.getCoalescedEvents():[e];
+    evs.forEach(function(ev){
+      var n=pt(ev),l=cur.pts[cur.pts.length-1];
+      cur.pts.push(n);drawSeg(cur,l,n);
+    });
+  });
+  function end(){cur=null}
+  cv.addEventListener('pointerup',end);
+  cv.addEventListener('pointercancel',end);
+
+  /* Lăn chuột: cuộn trang bên dưới, nét vẽ cuộn theo */
+  function scrollable(el,dy,dx){
+    for(;el&&el!==document.body&&el!==document.documentElement;el=el.parentElement){
+      var cs=getComputedStyle(el);
+      if(dy&&/(auto|scroll)/.test(cs.overflowY)&&el.scrollHeight>el.clientHeight+1&&
+        (dy>0?el.scrollTop+el.clientHeight<el.scrollHeight-1:el.scrollTop>0))return el;
+      if(dx&&/(auto|scroll)/.test(cs.overflowX)&&el.scrollWidth>el.clientWidth+1&&
+        (dx>0?el.scrollLeft+el.clientWidth<el.scrollWidth-1:el.scrollLeft>0))return el;
+    }
+    return document.scrollingElement||document.documentElement;
+  }
+  cv.addEventListener('wheel',function(e){
+    e.preventDefault();
+    var k=e.deltaMode===1?16:(e.deltaMode===2?innerHeight:1),
+        dy=e.deltaY*k,dx=e.deltaX*k;
+    if(e.shiftKey&&!dx){dx=dy;dy=0}
+    layer.style.pointerEvents='none';
+    var under=document.elementFromPoint(e.clientX,e.clientY);
+    layer.style.pointerEvents='';
+    var el=scrollable(under,dy,dx),bx=el.scrollLeft,by=el.scrollTop;
+    el.scrollTo({left:bx+dx,top:by+dy,behavior:'instant'});
+    offX+=el.scrollLeft-bx;offY+=el.scrollTop-by;
+    redraw();
+  },{passive:false});
+
+  function setSel(sel,btn){
+    bar.querySelectorAll(sel).forEach(function(b){b.classList.toggle('sel',b===btn)});
+  }
+  bar.querySelectorAll('[data-color]').forEach(function(b){
+    b.addEventListener('click',function(){color=b.dataset.color;eraser=false;
+      document.getElementById('sb-eraser').classList.remove('sel');setSel('[data-color]',b)});
+  });
+  bar.querySelectorAll('[data-size]').forEach(function(b){
+    b.addEventListener('click',function(){size=+b.dataset.size;setSel('[data-size]',b)});
+  });
+  var eb=document.getElementById('sb-eraser');
+  eb.addEventListener('click',function(){
+    eraser=!eraser;eb.classList.toggle('sel',eraser);
+    if(!eraser){/* quay lại bút hiện tại */}
+  });
+  function undo(){strokes.pop();redraw()}
+  document.getElementById('sb-undo').addEventListener('click',undo);
+  document.getElementById('sb-clear').addEventListener('click',function(){strokes=[];redraw()});
+  document.getElementById('sb-exit').addEventListener('click',function(){toggle(false)});
+
+  function onKey(e){
+    if(e.key==='Escape'){e.preventDefault();toggle(false)}
+    else if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();undo()}
+  }
+  function toggle(on){
+    if(on===active)return;
+    if(on&&!desktopMQ.matches)return;
+    active=on;
+    layer.classList.toggle('on',on);bar.classList.toggle('on',on);
+    layer.setAttribute('aria-hidden',on?'false':'true');
+    fab.style.visibility=on?'hidden':'';
+    if(on){
+      offX=offY=0;strokes=[];resize();
+      document.addEventListener('keydown',onKey,true);
+    }else{
+      document.removeEventListener('keydown',onKey,true);
+      strokes=[];cur=null;ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
+    }
+  }
+  fab.addEventListener('click',function(){toggle(true)});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey&&e.key.toLowerCase()==='n'){e.preventDefault();toggle(!active)}
+  });
+  window.addEventListener('resize',function(){
+    if(active){if(!desktopMQ.matches)toggle(false);else resize()}
+  });
+})();
+</script>
 
 </body>
 </html>
