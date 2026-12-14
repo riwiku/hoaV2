@@ -499,6 +499,48 @@
       border-color: #0d9488;
     }
 
+    /* Animation ngăn công cụ trên điện thoại/tablet (PC không bị ảnh hưởng) */
+    @keyframes mtDrawerIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes mtDrawerOut {
+      from { opacity: 1; transform: translateY(0); }
+      to   { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes mtCardPop {
+      from { opacity: 0; transform: translateY(10px) scale(0.86); }
+      60%  { opacity: 1; transform: translateY(-2px) scale(1.03); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (max-width: 1023px) {
+      #mobile-tools-drawer:not(.hidden) {
+        animation: mtDrawerIn 0.26s ease-out;
+        transform-origin: top center;
+      }
+      #mobile-tools-drawer.is-closing {
+        animation: mtDrawerOut 0.18s ease-in forwards;
+        pointer-events: none;
+      }
+      #mobile-tools-drawer:not(.hidden):not(.is-closing) .mobile-drawer-card {
+        animation: mtCardPop 0.38s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+      }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(1) { animation-delay: 0.04s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(2) { animation-delay: 0.09s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(3) { animation-delay: 0.13s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(4) { animation-delay: 0.17s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(5) { animation-delay: 0.21s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(6) { animation-delay: 0.25s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(7) { animation-delay: 0.29s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(8) { animation-delay: 0.33s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(9) { animation-delay: 0.37s; }
+      #mobile-tools-drawer .mobile-drawer-card:nth-child(10) { animation-delay: 0.41s; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #mobile-tools-drawer,
+      #mobile-tools-drawer .mobile-drawer-card { animation: none !important; }
+    }
+
     /* Mobile UX */
     @media (max-width: 767px) {
       body { padding-bottom: 76px; }
@@ -809,6 +851,11 @@
           <button onclick="toggleMobileTools()" class="text-[11px] font-bold opacity-75 hover:opacity-100">Thu gọn ▴</button>
         </div>
         <div class="grid grid-cols-4 gap-1.5">
+          <button onclick="toggleMobileTools(); openExperimentModal()" class="mobile-drawer-card col-span-4 border-emerald-500/40 bg-emerald-500/10 flex-row py-2.5" title="Phòng Thí Nghiệm Ảo AI & Video thí nghiệm">
+            <span class="w-8 h-8 rounded-xl bg-emerald-600/20 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-base">🧪</span>
+            <span class="text-xs font-extrabold text-emerald-700 dark:text-emerald-300">Thí nghiệm ảo AI & Video</span>
+            <span id="api-status-dot-mob" class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          </button>
           <button onclick="toggleMobileTools(); openModal('modal-data')" class="mobile-drawer-card">
             <span class="w-8 h-8 rounded-xl bg-emerald-600/15 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-base">🔄</span>
             <span class="text-[11px] font-extrabold">Dữ liệu</span>
@@ -2319,8 +2366,18 @@ const DEFAULT_GITHUB_PATH = 'data';
       const btn = document.getElementById('mobile-tools-btn');
       const arrow = document.getElementById('mobile-tools-arrow');
       if (!drawer) return;
-      const willOpen = drawer.classList.contains('hidden');
-      drawer.classList.toggle('hidden', !willOpen);
+      const willOpen = drawer.classList.contains('hidden') || drawer.classList.contains('is-closing');
+      clearTimeout(window.__mtCloseTimer);
+      if (willOpen) {
+        drawer.classList.remove('is-closing');
+        drawer.classList.remove('hidden');
+      } else {
+        drawer.classList.add('is-closing');
+        window.__mtCloseTimer = setTimeout(() => {
+          drawer.classList.add('hidden');
+          drawer.classList.remove('is-closing');
+        }, 180);
+      }
       if (btn) {
         btn.classList.toggle('is-open', willOpen);
         btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
@@ -4673,6 +4730,12 @@ function updateApiStatusIndicators() {
     const dot = document.getElementById('api-status-dot');
     if (dot) {
         dot.className = keys.gemini
+            ? 'w-1.5 h-1.5 rounded-full bg-emerald-500'
+            : 'w-1.5 h-1.5 rounded-full bg-amber-400';
+    }
+    const dotMob = document.getElementById('api-status-dot-mob');
+    if (dotMob) {
+        dotMob.className = keys.gemini
             ? 'w-1.5 h-1.5 rounded-full bg-emerald-500'
             : 'w-1.5 h-1.5 rounded-full bg-amber-400';
     }
