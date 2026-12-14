@@ -1,0 +1,41 @@
+{
+  "exam_id": "de-hk1-hoa12-nguyen-khuyen-121",
+  "images": [
+    {
+      "file": "q2_valine_structure.png",
+      "path": "images/q2_valine_structure.png",
+      "used_in": "Phần II - Câu 1",
+      "description": "Công thức cấu tạo của valine."
+    },
+    {
+      "file": "q3_galvani_zn_cu.png",
+      "path": "images/q3_galvani_zn_cu.png",
+      "used_in": "Phần II - Câu 2",
+      "description": "Sơ đồ pin Galvani Zn–Cu."
+    },
+    {
+      "file": "q4_sodium_palmitate_structure.png",
+      "path": "images/q4_sodium_palmitate_structure.png",
+      "used_in": "Phần II - Câu 3",
+      "description": "Công thức cấu tạo muối sodium palmitate."
+    },
+    {
+      "file": "q8_hydrolysis_arrow.png",
+      "path": "images/q8_hydrolysis_arrow.png",
+      "used_in": "Phần II - Câu 4",
+      "description": "Ký hiệu mũi tên thủy phân có H2O và enzyme."
+    },
+    {
+      "file": "q8_fermentation_arrow.png",
+      "path": "images/q8_fermentation_arrow.png",
+      "used_in": "Phần II - Câu 4",
+      "description": "Ký hiệu mũi tên phản ứng có enzyme."
+    },
+    {
+      "file": "q10_capron_synthesis_scheme.png",
+      "path": "images/q10_capron_synthesis_scheme.png",
+      "used_in": "Phần III - Câu 1",
+      "description": "Sơ đồ tổng hợp tơ capron từ cyclohexanol."
+    }
+  ]
+}
