@@ -757,7 +757,17 @@
   .reveal-seg button.reveal-on{background:linear-gradient(135deg,#0d9488,#0284c7);color:#fff}
   .reveal-seg-lg{display:grid;grid-template-columns:1fr 1fr;width:100%}
   .reveal-seg-lg button{padding:9px 8px;white-space:normal;line-height:1.25}
-</style>
+
+    /* ===== Header: chống đè giao diện (PC/tablet) ===== */
+    @media (min-width:640px){ #main-header .hdr-sub{display:none} }
+    @media (min-width:1024px) and (max-width:1799px){
+      #main-header .hdr-tools-desk .hdr-tool-btn:not(.hdr-donate-btn) > span:nth-child(2){display:none}
+      #main-header .hdr-tools-desk .hdr-tool-btn{padding:6px 8px}
+    }
+    #main-header .hdr-brand{flex-shrink:0}
+    #main-header .hdr-brand h1{overflow:visible}
+    @media (max-width:639px){ #main-header .hdr-brand{flex-shrink:1;min-width:0} #main-header .hdr-brand h1{overflow:hidden} }
+  </style>
 </head>
 <body>
   <div id="global-bg-layer"></div>
@@ -767,10 +777,10 @@
   <header id="main-header" data-box-id="main-header-box" class="sticky top-0 z-30 backdrop-blur-md border-b transition-colors" style="background-color: var(--card-bg); border-color: var(--border-color);">
     <div class="header-top-ribbon"></div>
 
-    <div class="max-w-7xl mx-auto px-3 sm:px-5 py-2.5">
-      <div class="flex items-center justify-between gap-2.5">
+    <div class="max-w-[1800px] mx-auto px-3 sm:px-5 py-2.5">
+      <div class="flex items-center justify-between gap-x-2.5 gap-y-2 sm:flex-wrap">
         <!-- Logo & Thương hiệu -->
-        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <div class="hdr-brand flex items-center gap-2 sm:gap-3 min-w-0">
           <a href="https://riwiku.github.io/Trang-chu/" id="home-btn" class="home-btn" title="Về trang chủ" aria-label="Về trang chủ">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V10"/></svg>
             <span class="home-btn-label">Trang chủ</span>
@@ -779,9 +789,8 @@
           <div class="min-w-0">
             <div class="flex items-center gap-1.5">
               <h1 class="font-black text-sm sm:text-base tracking-tight truncate">Hóa Học 12</h1>
-              <span class="px-1.5 py-0.5 rounded-md bg-gradient-to-r from-teal-700 to-sky-600 text-white text-[9.5px] font-black uppercase tracking-wider shadow-sm shrink-0">THPTQG</span>
             </div>
-            <p class="text-[11px] truncate hidden sm:block opacity-80 font-medium">Hệ thống Lý thuyết & Luyện đề phân hóa mức độ</p>
+            <p class="hdr-sub text-[11px] truncate hidden opacity-80 font-medium">Hệ thống Lý thuyết & Luyện đề phân hóa mức độ</p>
           </div>
         </div>
 
@@ -796,7 +805,7 @@
         </div>
 
         <!-- Thanh công cụ Desktop -->
-        <div class="hidden lg:flex items-center gap-1.5 justify-end">
+        <div class="hdr-tools-desk hidden lg:flex items-center gap-1.5 justify-end ml-auto">
           <button onclick="openModal('modal-data')" class="hdr-tool-btn hover:border-emerald-500/60" title="Đồng bộ dữ liệu GitHub / JSON">
             <span class="hdr-tool-icon bg-emerald-600/15 text-emerald-700 dark:text-emerald-300">🔄</span>
             <span>Dữ liệu</span>
@@ -844,7 +853,7 @@
         </div>
 
         <!-- Mobile & Tablet Controls (< 1024px) -->
-        <div class="flex lg:hidden items-center gap-1.5 shrink-0">
+        <div class="flex lg:hidden items-center gap-1.5 shrink-0 ml-auto">
           <button onclick="openBoxCustomizer('main-header-box')" class="p-2 rounded-xl inner-content-box text-xs font-bold" title="Tùy chỉnh thanh trên">🖌️</button>
           <button onclick="toggleMobileTools()" id="mobile-tools-btn" aria-expanded="false" class="mobile-hub-btn px-3 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5">
             <span>☰</span>
@@ -1011,6 +1020,11 @@
               <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-teal-700/10 text-teal-700 dark:text-teal-300">Kho đề chuẩn GitHub</span>
             </div>
 
+            <div id="school-filter-wrap" class="hidden flex flex-col sm:flex-row gap-1.5 sm:gap-2.5 items-stretch sm:items-center">
+              <label for="exam-school-filter" class="text-xs font-extrabold shrink-0">🏫 Trường / nguồn đề:</label>
+              <select id="exam-school-filter" onchange="setSchoolFilter(this.value)" class="flex-1 specific-select-input"></select>
+            </div>
+
             <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
               <select id="exam-selector" onchange="onSelectSpecificExam(this.value)" class="flex-1 specific-select-input"></select>
               <button id="btn-top-enter-room" onclick="openExamRoom(state.specificExam)" class="hidden px-5 py-3 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white shadow-md shrink-0 flex items-center justify-center gap-1.5 transition">
@@ -1097,6 +1111,11 @@
                     <span class="scope-idle-pill items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-600/10 text-emerald-800 dark:text-emerald-300 text-[10.5px] font-bold">Chọn mục này →</span>
                   </div>
                 </button>
+              </div>
+
+              <div id="gen-school-wrap" class="hidden flex items-center gap-1.5 min-w-0 text-xs p-2.5 rounded-xl inner-content-box mt-2.5">
+                <label for="gen-school-filter" class="font-extrabold shrink-0">🏫 Trường / nguồn đề:</label>
+                <select id="gen-school-filter" onchange="setSchoolFilter(this.value)" class="px-2.5 py-1.5 rounded-xl inner-content-box font-bold min-w-0 flex-1 max-w-[20rem]"></select>
               </div>
 
               <!-- PANEL 1A: KIỂM TRA RIÊNG 1 BÀI -->
@@ -2169,6 +2188,7 @@ const DEFAULT_GITHUB_PATH = 'data';
       userAnswers: {},
       submittedExams: {},
       aiExplanations: {},
+      aiChats: {},
       reportTargetExam: null,
       answeredCounterSinceLastEnc: 0
     };
@@ -2738,7 +2758,7 @@ const DEFAULT_GITHUB_PATH = 'data';
     function onChangeSingleLesson(autoConfigureCounts = true) {
       const sel = document.getElementById('gen-single-lesson-select');
       const lessonId = sel ? sel.value : '';
-      const pool = appData.bank.filter(q => q.lessonId === lessonId);
+      const pool = getBankForGen().filter(q => q.lessonId === lessonId);
 
       const summaryEl = document.getElementById('single-lesson-level-summary');
       if (summaryEl) {
@@ -2801,7 +2821,91 @@ const DEFAULT_GITHUB_PATH = 'data';
       updateAvailableBankCount();
     }
 
+
+    /* ================= BỘ LỌC TRƯỜNG / NGUỒN ĐỀ (PC + điện thoại) ================= */
+    function schoolFromTitle(title) {
+      const m = String(title || '').match(/(?:Sở\s*GD(?:\s*&?\s*ĐT)?|SGD(?:\s*&?\s*ĐT)?|THPT|Trường(?:\s+THPT)?)\s+[^\-–—•|()\[\],:;]+/i);
+      return m ? m[0].replace(/\s+\d{2,4}\s*$/, '').replace(/\s+/g, ' ').trim() : '';
+    }
+
+    function extractExamSchool(exam) {
+      if (!exam) return 'Đề tổng hợp / Nguồn khác';
+      const explicit = String(exam.school || exam.source || exam.unit || exam.truong || exam.nguon || '').trim();
+      if (explicit) return explicit;
+
+      const title = String(exam.title || '').trim();
+      const patterns = [
+        /(?:Trường\s+)?THPT\s+Chuyên\s+[^–\-|()\[\],]+/i,
+        /(?:Trường\s+)?THPT\s+[^–\-|()\[\],]+/i,
+        /Liên\s+trường\s+[^–\-|()\[\],]+/i,
+        /Sở\s+(?:GD(?:\s*&?\s*ĐT)?|Giáo\s+dục)\s+[^–\-|()\[\],]+/i,
+        /Chuyên\s+[^–\-|()\[\],]+/i,
+        // Bắt cụm tên trường đứng trước dấu gạch ngang hoặc chữ Cuối/Giữa/Đề/HK (VD: "Trần Văn Ơn - Cuối HK1")
+        /^([A-ZÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸĐ][a-zàáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]+(?:\s+[A-ZÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸĐ][a-zàáạảãâầấậẩẫăằắặẳẵèéẹẻẽèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]+){1,4})(?=\s*(?:[-–|]|Cuối|Giữa|HK|Đề|Thi|Năm|202))/u
+      ];
+      for (const regex of patterns) {
+        const match = title.match(regex);
+        if (match) {
+          const found = (match[1] || match[0] || '').trim().replace(/\s+/g, ' ');
+          if (found && !/^(Đề\s+thi|Đề\s+cương|Ôn\s+tập|Kiểm\s+tra)/i.test(found)) {
+            return found;
+          }
+        }
+      }
+      return 'Đề tổng hợp / Nguồn khác';
+    }
+    function getExamSchool(ex) {
+      if (!ex) return '';
+      return extractExamSchool(ex);
+    }
+    let _qSchoolMap = null, _qSchoolKey = '', _schoolInit = false;
+    function getQuestionSchool(q) {
+      const key = appData.exams.length + '|' + appData.bank.length;
+      if (!_qSchoolMap || _qSchoolKey !== key) {
+        _qSchoolKey = key; _qSchoolMap = {};
+        appData.exams.forEach(e => {
+          const sc = getExamSchool(e);
+          if (!sc) return;
+          [1, 2, 3].forEach(pn => (e['part' + pn] || []).forEach(x => { if (x && x.id) _qSchoolMap[x.id] = sc; }));
+        });
+      }
+      const v = q.school || q.source || q.truong || q.nguon;
+      return v ? String(v).trim() : (_qSchoolMap[q.id] || 'Đề tổng hợp / Nguồn khác');
+    }
+    function getShownExams() {
+      return state.schoolFilter ? appData.exams.filter(e => getExamSchool(e) === state.schoolFilter) : appData.exams;
+    }
+    function getBankForGen() {
+      return state.schoolFilter ? appData.bank.filter(q => getQuestionSchool(q) === state.schoolFilter) : appData.bank;
+    }
+    function refreshSchoolFilterUI() {
+      if (!_schoolInit) { _schoolInit = true; try { state.schoolFilter = localStorage.getItem('chem12_school_filter') || ''; } catch (e) { state.schoolFilter = ''; } }
+      const exCounts = {}, qCounts = {};
+      appData.exams.forEach(e => { const sc = getExamSchool(e); if (sc) exCounts[sc] = (exCounts[sc] || 0) + 1; });
+      appData.bank.forEach(q => { const sc = getQuestionSchool(q); if (sc) qCounts[sc] = (qCounts[sc] || 0) + 1; });
+      const names = Array.from(new Set([...Object.keys(exCounts), ...Object.keys(qCounts)])).sort((a, b) => (a.startsWith('Đề tổng hợp') - b.startsWith('Đề tổng hợp')) || a.localeCompare(b, 'vi'));
+      if (state.schoolFilter && !names.includes(state.schoolFilter)) state.schoolFilter = '';
+      const fill = (id, counts, unit) => {
+        const sel = document.getElementById(id); if (!sel) return;
+        const total = Object.values(counts).reduce((a, b) => a + b, 0);
+        sel.innerHTML = `<option value="" class="text-slate-900">Tất cả trường / nguồn (${total} ${unit})</option>` +
+          names.map(n => `<option value="${n.replace(/"/g, '&quot;')}" class="text-slate-900">${n} (${counts[n] || 0} ${unit})</option>`).join('');
+        sel.value = state.schoolFilter;
+      };
+      fill('exam-school-filter', exCounts, 'đề');
+      fill('gen-school-filter', qCounts, 'câu');
+      ['school-filter-wrap', 'gen-school-wrap'].forEach(id => { const w = document.getElementById(id); if (w) w.classList.toggle('hidden', !names.length); });
+    }
+    function setSchoolFilter(v) {
+      state.schoolFilter = v || '';
+      try { localStorage.setItem('chem12_school_filter', state.schoolFilter); } catch (e) {}
+      populateExamSelector();
+      renderGeneratorLessons();
+      updateAvailableBankCount();
+    }
+
     function populateExamSelector() {
+      refreshSchoolFilterUI();
       const sel = document.getElementById('exam-selector');
       const prevVal = sel.value;
       const btnTopRoom = document.getElementById('btn-top-enter-room');
@@ -2815,15 +2919,15 @@ const DEFAULT_GITHUB_PATH = 'data';
         return;
       }
 
-      const defaultOption = `<option value="" class="text-slate-900">-- Vui lòng chọn một đề thi (${appData.exams.length} đề có sẵn) --</option>`;
-      const examOptions = appData.exams.map(ex => {
+      const defaultOption = `<option value="" class="text-slate-900">-- Vui lòng chọn một đề thi (${getShownExams().length} đề có sẵn${state.schoolFilter ? ' • ' + state.schoolFilter : ''}) --</option>`;
+      const examOptions = getShownExams().map(ex => {
         const sub = state.submittedExams[ex.id];
         const badge = sub ? ` (Đã nộp: ${sub.score.toFixed(2)}đ)` : '';
         return `<option value="${ex.id}" class="text-slate-900">${ex.title}${badge}</option>`;
       }).join('');
       sel.innerHTML = defaultOption + examOptions;
 
-      const hasValidPrev = prevVal && appData.exams.some(e => e.id === prevVal);
+      const hasValidPrev = prevVal && getShownExams().some(e => e.id === prevVal);
       if (hasValidPrev) {
         sel.value = prevVal;
         onSelectSpecificExam(prevVal, false);
@@ -2841,7 +2945,7 @@ const DEFAULT_GITHUB_PATH = 'data';
         state.specificExam = null;
         if (btnTopRoom) btnTopRoom.classList.add('hidden');
         if (metaEl) {
-          metaEl.innerHTML = `<span>💡 Đang có sẵn <b>${appData.exams.length} đề thi</b> trong kho. Chọn một đề ở danh sách trên để mở bài làm.</span>`;
+          metaEl.innerHTML = `<span>💡 Đang có sẵn <b>${getShownExams().length} đề thi</b> trong kho${state.schoolFilter ? ' (' + state.schoolFilter + ')' : ''}. Chọn một đề ở danh sách trên để mở bài làm.</span>`;
         }
         if (shouldRender && state.practiceMode === 'specific') {
           renderPracticeView();
@@ -2882,7 +2986,7 @@ const DEFAULT_GITHUB_PATH = 'data';
       }
 
       grid.innerHTML = lessons.map(({ id, title }, idx) => {
-        const cnt = appData.bank.filter(q => q.lessonId === id).length;
+        const cnt = getBankForGen().filter(q => q.lessonId === id).length;
         return `
           <label class="flex items-center gap-2 p-2 rounded-xl border cursor-pointer hover:bg-teal-700/5 text-xs" style="border-color: var(--border-color);">
             <input type="checkbox" value="${id}" checked onchange="updateAvailableBankCount()" class="gen-lesson-cb accent-teal-700 w-3.5 h-3.5 shrink-0" />
@@ -2902,7 +3006,7 @@ const DEFAULT_GITHUB_PATH = 'data';
       if (singleSel) {
         const prevSingle = singleSel.value;
         singleSel.innerHTML = lessons.map(({ id, title }, idx) => {
-          const cnt = appData.bank.filter(q => q.lessonId === id).length;
+          const cnt = getBankForGen().filter(q => q.lessonId === id).length;
           return `<option value="${id}" class="text-slate-900">#${idx + 1}. ${title} (${cnt} câu trong kho)</option>`;
         }).join('');
         if (prevSingle && lessons.some(l => l.id === prevSingle)) {
@@ -2982,7 +3086,7 @@ const DEFAULT_GITHUB_PATH = 'data';
 
     function updateAvailableBankCount() {
       const lessonIds = getSelectedGeneratorLessons();
-      const lessonPool = appData.bank.filter(q => lessonIds.includes(q.lessonId));
+      const lessonPool = getBankForGen().filter(q => lessonIds.includes(q.lessonId));
 
       LEVEL_DEFINITIONS.forEach(lv => {
         const cnt = lessonPool.filter(q => normalizeQuestionLevel(q.level) === lv.id).length;
@@ -3142,7 +3246,7 @@ const DEFAULT_GITHUB_PATH = 'data';
       const allQs = [...(exam.part1 || []), ...(exam.part2 || []), ...(exam.part3 || [])];
       allQs.forEach(q => {
         delete state.userAnswers[q.id];
-        delete state.aiExplanations[q.id];
+        delete state.aiExplanations[q.id]; if (state.aiChats) delete state.aiChats[q.id];
         delete state.flaggedQuestions[q.id];
         delete state.checkedShort[q.id];
       });
@@ -3176,7 +3280,7 @@ function shufflePart1Options(q) {
         return;
       }
 
-      const lessonPool = appData.bank.filter(q => lessonIds.includes(q.lessonId));
+      const lessonPool = getBankForGen().filter(q => lessonIds.includes(q.lessonId));
       let p1 = [], p2 = [], p3 = [];
       let shortageNotes = [];
 
@@ -3868,6 +3972,7 @@ function shufflePart1Options(q) {
           ${renderMediaGallery(q.expImage || q.expImages, 'Hình giải thích chi tiết')}
           <button onclick="askAiExplain('${q.id}')" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold">✨ Hỏi Gemini AI giải thích sâu hơn</button>
           ${aiHtml}
+          ${aiFollowHtml(q)}
         </div>`;
     }
 
@@ -4784,7 +4889,86 @@ function formatAIAnswer(raw) {
 }
 
 
+
+    /* ---------- HỎI THÊM AI: nhắn tin tiếp sau khi AI giải thích ---------- */
+    function fuEsc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+    function fuFindQ(qId) {
+      const ex = state.isExamRoom ? state.roomExam : getDisplayedPracticeExam();
+      if (!ex) return null;
+      return [...(ex.part1 || []), ...(ex.part2 || []), ...(ex.part3 || [])].find(x => x.id === qId) || null;
+    }
+    function fuLogHtml(qId) {
+      const turns = (state.aiChats && state.aiChats[qId]) || [];
+      return turns.map(t => {
+        if (t.role === 'user') return `<div class="flex justify-end"><div class="max-w-[90%] px-2.5 py-1.5 rounded-2xl rounded-br-md bg-indigo-600 text-white text-xs leading-relaxed whitespace-pre-wrap break-words">${fuEsc(t.text)}</div></div>`;
+        if (t.pending) return `<div class="flex justify-start"><div class="px-2.5 py-1.5 rounded-2xl rounded-bl-md inner-content-box text-xs opacity-80">⏳ Gemini đang trả lời...</div></div>`;
+        return `<div class="flex justify-start"><div class="max-w-[96%] px-2.5 py-1.5 rounded-2xl rounded-bl-md inner-content-box text-xs leading-relaxed overflow-x-auto">${t.html}</div></div>`;
+      }).join('');
+    }
+    function aiFollowHtml(q) {
+      const base = state.aiExplanations[q.id];
+      const plain = String(base || '').replace(/<[^>]*>/g, '').trim();
+      if (!plain || /^[⏳❌]/.test(plain)) return '';
+      const id = fuEsc(q.id);
+      return `<div class="mt-2 pt-2 border-t border-indigo-500/25 space-y-1.5">
+        <div class="text-[11px] font-extrabold text-indigo-700 dark:text-indigo-300">💬 Hỏi thêm AI về câu này</div>
+        <div id="ai-fu-log-${id}" class="space-y-1.5">${fuLogHtml(q.id)}</div>
+        <div class="flex gap-1.5 items-end">
+          <textarea id="ai-fu-in-${id}" rows="1" onkeydown="aiFollowKey(event,'${id}')" oninput="this.style.height='auto';this.style.height=Math.min(this.scrollHeight,96)+'px'" placeholder="Nhắn để hỏi thêm: vì sao đáp án này đúng, cho ví dụ khác..." class="flex-1 min-w-0 px-2.5 py-2 rounded-xl border text-xs bg-transparent resize-none" style="border-color:var(--border-color);max-height:96px"></textarea>
+          <button type="button" onclick="askAiFollow('${id}')" class="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shrink-0">Gửi ➤</button>
+        </div></div>`;
+    }
+    function aiFollowKey(e, qId) {
+      if (e.key === 'Enter' && !e.shiftKey && window.matchMedia('(pointer:fine)').matches) { e.preventDefault(); askAiFollow(qId); }
+    }
+    function fuRefresh(qId) {
+      const box = document.getElementById('ai-fu-log-' + qId);
+      if (!box) return;
+      box.innerHTML = fuLogHtml(qId);
+      try { renderMathIfAvailable(); } catch (e) {}
+    }
+    async function askAiFollow(qId) {
+      const inp = document.getElementById('ai-fu-in-' + qId);
+      const text = (inp?.value || '').trim();
+      if (!text) return;
+      const key = localStorage.getItem('chem12_ai_key');
+      if (!key) { openModal('modal-ai'); showToast('🔑 Vui lòng nhập Gemini API Key!'); return; }
+      const model = localStorage.getItem('chem12_ai_model') || 'gemini-3.5-flash';
+      const q = fuFindQ(qId);
+      if (!q) return;
+      state.aiChats = state.aiChats || {};
+      const turns = (state.aiChats[qId] = state.aiChats[qId] || []);
+      if (turns.some(t => t.pending)) return;
+      const base = state.aiExplanations[qId];
+      const contents = [
+        { role: 'user', parts: [{ text: `Bạn là giáo viên Hóa học 12 luyện thi THPT Quốc gia. Trả lời bằng tiếng Việt, ngắn gọn, rõ ràng, viết đúng phương trình hóa học (nếu có).\n\n${JSON.stringify(q)}\n\nHãy giải thích câu này.` }] },
+        { role: 'model', parts: [{ text: String(base) }] }
+      ];
+      turns.forEach(t => { if (!t.pending) contents.push({ role: t.role === 'user' ? 'user' : 'model', parts: [{ text: t.text }] }); });
+      contents.push({ role: 'user', parts: [{ text }] });
+      turns.push({ role: 'user', text }); turns.push({ role: 'model', pending: true });
+      inp.value = ''; inp.style.height = 'auto';
+      fuRefresh(qId);
+      try {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents, generationConfig: { temperature: 0.3 } })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data?.error?.message || ('HTTP ' + res.status));
+        const reply = (data?.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('\n').trim();
+        if (!reply) throw new Error(data?.promptFeedback?.blockReason || 'Gemini không trả về nội dung.');
+        turns.pop(); turns.push({ role: 'model', text: reply, html: formatAIAnswer(reply) });
+      } catch (err) {
+        turns.pop(); turns.pop();
+        const cur = document.getElementById('ai-fu-in-' + qId); if (cur) cur.value = text;
+        showToast('❌ Không gửi được: ' + (err.message || 'Lỗi kết nối API'));
+      }
+      fuRefresh(qId);
+    }
+
     async function askAiExplain(qId) {
+      if (state.aiChats) delete state.aiChats[qId];
       const key = localStorage.getItem('chem12_ai_key');
       if (!key) { openModal('modal-ai'); showToast('⚠️ Vui lòng nhập Gemini API Key trước!'); return; }
       const model = localStorage.getItem('chem12_ai_model') || 'gemini-3.5-flash';
