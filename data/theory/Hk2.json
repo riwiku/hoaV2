@@ -1,0 +1,41 @@
+{
+  "type": "theory",
+  "lessons": [
+    {
+      "id": "cd6-dai-cuong-kim-loai",
+      "chapter": "Chuyên đề 6: Đại cương về kim loại",
+      "title": "Đại cương về kim loại",
+      "summary": "Tinh thể, tính chất, tách kim loại, hợp kim và ăn mòn.",
+      "blocks": [
+        {
+          "heading": "Đang cập nhật",
+          "content": "<p>Nội dung lý thuyết sẽ được bổ sung sau.</p>"
+        }
+      ]
+    },
+    {
+      "id": "cd7-nhom-ia-iia",
+      "chapter": "Chuyên đề 7: Nguyên tố nhóm IA và IIA",
+      "title": "Nguyên tố nhóm IA và IIA",
+      "summary": "Đặc điểm, hợp chất và ứng dụng tiêu biểu.",
+      "blocks": [
+        {
+          "heading": "Đang cập nhật",
+          "content": "<p>Nội dung lý thuyết sẽ được bổ sung sau.</p>"
+        }
+      ]
+    },
+    {
+      "id": "cd8-kim-loai-chuyen-tiep-phuc-chat",
+      "chapter": "Chuyên đề 8: Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+      "title": "Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+      "summary": "Tổng quan dãy chuyển tiếp thứ nhất và phức chất.",
+      "blocks": [
+        {
+          "heading": "Đang cập nhật",
+          "content": "<p>Nội dung lý thuyết sẽ được bổ sung sau.</p>"
+        }
+      ]
+    }
+  ]
+}
