@@ -1,0 +1,119 @@
+{
+  "type": "formulas",
+  "version": "1.0",
+  "subject": "Hóa học 12 - Chương trình GDPT 2018 (Bài 16 – Hết)",
+  "groups": [
+    {
+      "title": "Chương 5: Điện phân & Faraday",
+      "name": "Chương 5: Điện phân & Faraday",
+      "chapter": "Chương 5: Điện phân & Faraday",
+      "items": [
+        {
+          "id": "ct-hh12-01",
+          "title": "Công thức Faraday tính khối lượng chất thoát ra",
+          "formula": "$$m = \\dfrac{A \\cdot I \\cdot t}{n \\cdot F} \\qquad \\Longleftrightarrow \\qquad n_e = \\dfrac{I \\cdot t}{F}$$",
+          "description": "Tính khối lượng $m$ (gam) chất thoát ra ở điện cực và số mol electron trao đổi $n_e$.",
+          "note": "$A$: khối lượng mol nguyên tử; $n$: số electron trao đổi; $I$: cường độ dòng điện (A); $t$: thời gian (s); hằng số Faraday $F = 96500\\text{ C/mol}$."
+        },
+        {
+          "id": "ct-hh12-02",
+          "title": "Thứ tự điện phân dung dịch (điện cực trơ)",
+          "formula": "$$\\text{Cathode (–): } Cu^{2+} > H^+ > \\dots > H_2O \\qquad ; \\qquad \\text{Anode (+): } I^- > Br^- > Cl^- > H_2O$$",
+          "description": "Xác định sản phẩm tại hai điện cực khi điện phân dung dịch.",
+          "note": "Cathode khi $H_2O$ điện phân: $2H_2O + 2e \\rightarrow H_2\\uparrow + 2OH^-$. Anode khi $H_2O$ điện phân: $2H_2O \\rightarrow O_2\\uparrow + 4H^+ + 4e$."
+        },
+        {
+          "id": "ct-hh12-03",
+          "title": "Phương trình điện phân nóng chảy sản xuất Al",
+          "formula": "$$2Al_2O_3 \\xrightarrow{\\text{đpnc, criolit}} 4Al + 3O_2\\uparrow$$",
+          "description": "Điều chế nhôm từ quặng bauxite tinh chế có mặt criolit ($Na_3AlF_6$).",
+          "note": "Thường $O_2$ đốt cháy cực dương than chì (C) thành $CO$ và $CO_2$."
+        }
+      ]
+    },
+    {
+      "title": "Chương 6: Đại cương kim loại & Tách kim loại",
+      "name": "Chương 6: Đại cương kim loại & Tách kim loại",
+      "chapter": "Chương 6: Đại cương kim loại & Tách kim loại",
+      "items": [
+        {
+          "id": "ct-hh12-04",
+          "title": "Bảo toàn electron trong phản ứng oxi hoá – khử",
+          "formula": "$$\\sum n_{e\\text{ nhường}} = \\sum n_{e\\text{ nhận}} \\qquad \\Longrightarrow \\qquad n \\cdot n_M = 2 n_{H_2}$$",
+          "description": "Áp dụng nhanh cho kim loại tác dụng với axit ($HCl, H_2SO_4$ loãng, $HNO_3$) hoặc muối.",
+          "note": "Với $HNO_3$: $NO_2 (1e), NO (3e), N_2O (8e), N_2 (10e), NH_4NO_3 (8e)$. Với $H_2SO_4$ đặc: $SO_2 (2e), S (6e), H_2S (8e)$."
+        },
+        {
+          "id": "ct-hh12-05",
+          "title": "Khử oxit kim loại bằng CO / H2 (Nhiệt luyện)",
+          "formula": "$$m_{\\text{chất rắn sau}} = m_{\\text{oxit ban đầu}} - m_{O\\text{ bị lấy}} \\qquad ; \\qquad n_{CO} = n_{CO_2} = n_{O\\text{ trong oxit}}$$",
+          "description": "Tính nhanh khối lượng kim loại/rắn và thể tích khí khi khử hỗn hợp oxit (sau Al).",
+          "note": "Lưu ý $CO, H_2$ chỉ khử được oxit kim loại đứng sau Al ($ZnO, FeO, Fe_3O_4, Fe_2O_3, CuO$)."
+        },
+        {
+          "id": "ct-hh12-06",
+          "title": "Tăng giảm khối lượng khi kim loại + dung dịch muối",
+          "formula": "$$\\Delta m_{\\text{kim loại}} = |m_{\\text{bám vào}} - m_{\\text{tan ra}}|$$",
+          "description": "Tính nhanh độ tăng/giảm khối lượng thanh kim loại nhúng vào dung dịch muối.",
+          "note": "Ví dụ: $Fe + CuSO_4 \\rightarrow FeSO_4 + Cu$: cứ $1\\text{ mol } Fe$ phản ứng thì khối lượng thanh kim loại tăng $64 - 56 = 8\\text{ g}$."
+        }
+      ]
+    },
+    {
+      "title": "Chương 7: Kim loại nhóm IA, IIA & Nước cứng",
+      "name": "Chương 7: Kim loại nhóm IA, IIA & Nước cứng",
+      "chapter": "Chương 7: Kim loại nhóm IA, IIA & Nước cứng",
+      "items": [
+        {
+          "id": "ct-hh12-07",
+          "title": "Kim loại IA, IIA tác dụng với nước",
+          "formula": "$$n_{OH^-} = 2 n_{H_2}$$",
+          "description": "Mối liên hệ giữa số mol ion $OH^-$ sinh ra và số mol khí $H_2$ bay ra.",
+          "note": "Áp dụng cho $Li, Na, K, Ca, Sr, Ba$ (và hỗn hợp các kim loại này) khi tan trong nước."
+        },
+        {
+          "id": "ct-hh12-08",
+          "title": "Bảo toàn điện tích trong dung dịch nước cứng",
+          "formula": "$$2n_{Ca^{2+}} + 2n_{Mg^{2+}} = n_{HCO_3^-} + n_{Cl^-} + 2n_{SO_4^{2-}}$$",
+          "description": "Liên hệ số mol các ion có trong mẫu nước cứng.",
+          "note": "Làm mềm nước cứng bằng $Na_2CO_3$: $n_{CO_3^{2-}\\text{ cần}} = n_{Ca^{2+}} + n_{Mg^{2+}}$."
+        },
+        {
+          "id": "ct-hh12-09",
+          "title": "Nhận biết màu ngọn lửa các ion IA và IIA",
+          "formula": "$$Li^+ \\text{ (đỏ tía)}, \\ Na^+ \\text{ (vàng)}, \\ K^+ \\text{ (tím)} \\quad ; \\quad Ca^{2+} \\text{ (đỏ cam)}, \\ Sr^{2+} \\text{ (đỏ son)}, \\ Ba^{2+} \\text{ (lục vàng)}$$",
+          "description": "Bảng tra nhanh màu ngọn lửa khi đốt muối/hợp chất kim loại kiềm và kiềm thổ.",
+          "note": "Mẹo nhớ nhanh: Li–tía, Na–vàng, K–tím, Ca–cam, Ba–lục."
+        }
+      ]
+    },
+    {
+      "title": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+      "name": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+      "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+      "items": [
+        {
+          "id": "ct-hh12-10",
+          "title": "Chuẩn độ Fe2+ bằng KMnO4 trong môi trường axit",
+          "formula": "$$n_{Fe^{2+}} = 5 \\cdot n_{KMnO_4} \\qquad \\Longleftrightarrow \\qquad C_{Fe^{2+}} V_{Fe^{2+}} = 5 \\cdot C_{KMnO_4} V_{KMnO_4}$$",
+          "description": "Công thức tính nhanh nồng độ $FeSO_4$ / hàm lượng sắt trong chuẩn độ oxi hoá – khử.",
+          "note": "Chỉ thị tự thân: dung dịch chuyển từ không màu/lục rất nhạt sang <b>màu hồng nhạt bền khoảng 20–30 giây</b>."
+        },
+        {
+          "id": "ct-hh12-11",
+          "title": "Xác định số phối trí & dạng hình học phức chất",
+          "formula": "$$\\text{SPT } 2: \\text{đường thẳng} \\quad ; \\quad \\text{SPT } 4: \\text{tứ diện / vuông phẳng} \\quad ; \\quad \\text{SPT } 6: \\text{bát diện}$$",
+          "description": "Mối liên hệ giữa số phối trí (SPT) của nguyên tử trung tâm và dạng hình học.",
+          "note": "Ví dụ: $[Ag(NH_3)_2]^+$ (đường thẳng), $[PtCl_4]^{2-}$ (vuông phẳng), $[FeCl_4]^-$ (tứ diện), $[Cu(H_2O)_6]^{2+}$ (bát diện)."
+        },
+        {
+          "id": "ct-hh12-12",
+          "title": "Phản ứng tạo phức đặc trưng cần nhớ",
+          "formula": "$$Cu(OH)_2 + 4NH_3 \\rightarrow [Cu(NH_3)_4(H_2O)_2](OH)_2 \\text{ (xanh lam đậm)}$$",
+          "description": "Dấu hiệu hoà tan kết tủa tạo phức chất đặc trưng của $Cu^{2+}$ và $Ag^+$.",
+          "note": "Tương tự: $AgCl + 2NH_3 \\rightarrow [Ag(NH_3)_2]Cl$ (tan, không màu); $Cu^{2+} + 4Cl^- \\rightleftharpoons [CuCl_4]^{2-}$ (màu vàng)."
+        }
+      ]
+    }
+  ]
+}
