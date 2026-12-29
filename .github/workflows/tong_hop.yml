@@ -27,7 +27,7 @@ jobs:
         shell: bash
         run: python3 cong_cu/tim_de.py 2>&1 | tee "$RUNNER_TEMP/log.txt"
         env:
-                    GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           PYTHONUNBUFFERED: "1"
           MAX_FILES: "8"
