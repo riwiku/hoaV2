@@ -1,0 +1,48 @@
+name: Robot tong hop de
+on:
+  schedule:
+    - cron: "0 1 * * 1"   # 08:00 sang thu Hai, gio Viet Nam
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: tong-hop
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Con PR chua duyet thi bo qua
+        id: check
+        run: |
+          n=$(gh pr list --state open --json headRefName --jq '[.[]|select(.headRefName|startswith("robot/"))]|length')
+          echo "open=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" != "0" ]; then echo "::warning::Hay Merge hoac Close PR cu truoc."; fi
+      - if: steps.check.outputs.open == '0'
+        run: sudo apt-get update -q && sudo apt-get install -yq libreoffice-writer
+      - if: steps.check.outputs.open == '0'
+        shell: bash
+        run: python3 cong_cu/tim_de.py 2>&1 | tee "$RUNNER_TEMP/log.txt"
+        env:
+          GEMINI_API_KEY: ${{AQ.Ab8RN6K5L_fw4b1j3ta3T0ztbH-anGxi4_26OwpqMBjuvTGTdQ}}
+          TAVILY_API_KEY: ${{tvly-2BI1X-jZuJCtyQNV4BIZ4xDouOx6jbTKFJ1DjRiK8q5SYicD}}
+          PYTHONUNBUFFERED: "1"
+          MAX_FILES: "8"
+          CHO_AI_GIAI: "1"        # "0" de tat
+          GEMINI_CHECK_MODEL: ""  # model manh hon de giai kiem tra (tuy chon)
+      - name: Tao Pull Request
+        if: steps.check.outputs.open == '0'
+        run: |
+          git add -A data cong_cu
+          git diff --cached --quiet && exit 0
+          b="robot/$GITHUB_RUN_ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$b"
+          git commit -m "Robot: de moi"
+          git push origin "$b"
+          { echo "Kiem tra nguon va noi dung truoc khi Merge."; echo '```'; tail -c 50000 "$RUNNER_TEMP/log.txt"; echo '```'; } > "$RUNNER_TEMP/body.md"
+          gh pr create --base "$GITHUB_REF_NAME" --head "$b" --title "De moi tu robot" --body-file "$RUNNER_TEMP/body.md"
