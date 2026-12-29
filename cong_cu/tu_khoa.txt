@@ -1,8 +1,15 @@
-# Mỗi dòng 1 câu tìm kiếm (mỗi dòng tốn 1 credit Tavily mỗi lần chạy)
-đề kiểm tra cuối kì 1 hóa học 12 có đáp án pdf
-đề kiểm tra cuối kì 2 hóa học 12 có đáp án pdf
-đề kiểm tra giữa kì hóa 12 cấu trúc mới pdf
-đề thi thử tốt nghiệp THPT môn hóa học 2027 sở giáo dục
-"Câu 1" "Câu 18" đề hóa 12 ester lipid có đáp án
-đề ôn tập hóa 12 carbohydrate polymer trắc nghiệm đúng sai có đáp án
-đề kiểm tra hóa 12 pin điện điện phân kim loại có đáp án
+# Mỗi dòng 1 câu tìm (1 credit Tavily mỗi lần chạy)
+đề kiểm tra hóa 12 chương ester lipid có đáp án
+đề kiểm tra hóa 12 chương carbohydrate có đáp án
+đề kiểm tra hóa 12 chương amine amino acid peptide protein có đáp án
+đề kiểm tra hóa 12 chương polymer có đáp án
+đề kiểm tra hóa 12 chương pin điện và điện phân có đáp án
+đề kiểm tra hóa 12 chương đại cương kim loại có đáp án
+đề kiểm tra hóa 12 chương kim loại nhóm IA IIA có đáp án
+đề kiểm tra hóa 12 chương kim loại chuyển tiếp và phức chất có đáp án
+đề giữa kì 1 hóa học 12 có đáp án pdf
+đề cuối kì 1 hóa học 12 có đáp án pdf
+đề giữa kì 2 hóa học 12 có đáp án pdf
+đề cuối kì 2 hóa học 12 có đáp án pdf
+đề thi thử tốt nghiệp THPT 2027 môn hóa học sở giáo dục
+đề tham khảo tốt nghiệp THPT môn hóa học 2027

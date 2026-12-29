@@ -1,2 +1,3 @@
-# Chỉ lấy link thuộc các tên miền này (gồm cả tên miền con).
+# Tên miền được tìm (gồm cả tên miền con)
 edu.vn
+vndethi.com

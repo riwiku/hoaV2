@@ -117,10 +117,19 @@ def article_links(page_url, hrefs, done):
     for h in hrefs:
         u = urllib.parse.urljoin(page_url, h).split("#")[0]
         p = urllib.parse.urlsplit(u)
-        if (p.netloc == here.netloc and re.search(r"hoa-(hoc-)?12", p.path) and "/chuyen-muc/" not in p.path
+        if (p.netloc == here.netloc and re.search(r"hoa-(hoc-)?12|mon-hoa-hoc", p.path) and "/chuyen-muc/" not in p.path
                 and p.path != here.path and u not in done and u not in out):
             out.append(u)
     return out
+
+
+def next_page(page_url, hrefs):
+    """Link trang danh mục kế tiếp (/page/N/), nếu có."""
+    m = re.match(r"(.*?/)(?:page/(\d+)/)?$", page_url)
+    if not m:
+        return None
+    want = f"{m.group(1)}page/{int(m.group(2) or 1) + 1}/"
+    return want if any(urllib.parse.urljoin(page_url, h) == want for h in hrefs) else None
 
 
 def download_sources(extra=()):
@@ -131,7 +140,9 @@ def download_sources(extra=()):
     queue += [(u, False) for u in extra]
     budget = int(os.environ.get("MAX_FILES", "20"))
     NEW_VISITS.clear()
+    quota = max(1, budget // max(1, len(queue) - len(extra)))  # chia đều cho các danh mục
     for page, listing in queue:      # queue dài thêm khi gặp trang danh mục
+        got = []
         try:
             if not allowed(page):
                 print("Bỏ qua (robots.txt không cho phép):", page); continue
@@ -147,11 +158,16 @@ def download_sources(extra=()):
                     text = page_exam(body.decode("utf-8", "ignore"))
                     if text:
                         dest = INBOX / (hashlib.sha1(final.encode()).hexdigest()[:8] + "_trang_web.txt")
+                        got.append(dest)
                         dest.write_text(text, encoding="utf-8"); print("Lấy đề từ trang:", final)
                     else:
-                        found = article_links(final, parser.hrefs, done)[:budget] if listing else []
+                        unseen = article_links(final, parser.hrefs, done) if listing else []
+                        found = unseen[:min(quota, budget)]
                         budget -= len(found)
                         queue.extend((u, False) for u in found)
+                        older = next_page(final, parser.hrefs) if listing and not unseen else None
+                        if older:
+                            queue.append((older, True))  # trang này đọc hết rồi, lật trang cũ hơn
                         print(f"Trang danh mục, mở {len(found)} bài mới:" if found else "Không thấy đề:", final)
             else:
                 links = [page]
@@ -159,14 +175,17 @@ def download_sources(extra=()):
                 name = Path(urllib.parse.unquote(urllib.parse.urlsplit(u).path)).name
                 name = hashlib.sha1(u.encode()).hexdigest()[:8] + "_" + re.sub(r"[^\w.\-]", "_", name)[-80:]
                 dest = INBOX / name
+                if dest.exists():
+                    got.append(dest)
                 if dest.exists() or not allowed(u):
                     continue
                 data, _, _ = fetch(u)
                 if len(data) <= MAX_BYTES:
+                    got.append(dest)
                     dest.write_bytes(data); print("Đã tải:", name)
                 time.sleep(2)
             if not listing:
-                NEW_VISITS.append(page)
+                NEW_VISITS.append((page, got))
             time.sleep(1)
         except Exception as e:
             print("Lỗi nguồn", page, "->", e)
@@ -414,7 +433,7 @@ def main(extra_sources=()):
     publish_reviewed()
     download_sources(extra_sources)
     limit = int(os.environ.get("MAX_FILES", "20"))
-    done = errors = 0
+    done = errors = api_errors = 0
     left = False
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     seen = fingerprints(DATA / "exams", REVIEW)
@@ -457,12 +476,22 @@ def main(extra_sources=()):
         except Exception as e:
             errors += 1
             print("   LỖI (lần chạy sau sẽ thử lại):", e)
-    if errors and not done:
-        sys.exit("Tất cả file đều lỗi, xem log phía trên (thường do API key hoặc hết hạn mức)")
+            if re.search(r"Gemini lỗi (400 .*API key|401|403|404|429|5\d\d)", str(e), re.S):
+                api_errors += 1  # lỗi key/hạn mức/máy chủ: không tính là file hỏng
+                continue
+            tries = state.get("loi:" + digest, 0) + 1
+            state["loi:" + digest] = tries
+            if tries >= 3:
+                state[digest] = f"{path.name}: bỏ qua sau 3 lần lỗi"
+            save(STATE, state)
+    if api_errors and not done:
+        sys.exit("Không gọi được Gemini: kiểm tra API key hoặc hạn mức")
     print(f"TỔNG KẾT: xử lý {done} đề, lỗi {errors}")
-    if not (errors or left) and NEW_VISITS:
+    finished = {page for page, files in NEW_VISITS
+                if all(hashlib.sha256(f.read_bytes()).hexdigest() in state for f in files)}
+    if finished:
         old = set(json.loads(VISITED.read_text(encoding="utf-8"))) if VISITED.exists() else set()
-        save(VISITED, sorted(old | set(NEW_VISITS)))
+        save(VISITED, sorted(old | finished))
     return not (errors or left)
 
 
