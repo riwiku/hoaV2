@@ -27,8 +27,8 @@ jobs:
         shell: bash
         run: python3 cong_cu/tim_de.py 2>&1 | tee "$RUNNER_TEMP/log.txt"
         env:
-          GEMINI_API_KEY: ${{AQ.Ab8RN6K5L_fw4b1j3ta3T0ztbH-anGxi4_26OwpqMBjuvTGTdQ}}
-          TAVILY_API_KEY: ${{tvly-2BI1X-jZuJCtyQNV4BIZ4xDouOx6jbTKFJ1DjRiK8q5SYicD}}
+          GEMINI_API_KEY: ${{ AQ.Ab8RN6K5L_fw4b1j3ta3T0ztbH-anGxi4_26OwpqMBjuvTGTdQ }}
+          TAVILY_API_KEY: ${{ tvly-2BI1X-jZuJCtyQNV4BIZ4xDouOx6jbTKFJ1DjRiK8q5SYicD }}
           PYTHONUNBUFFERED: "1"
           MAX_FILES: "8"
           CHO_AI_GIAI: "1"        # "0" de tat
