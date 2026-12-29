@@ -43,7 +43,8 @@ def find():
             print("Lỗi tìm kiếm:", q, "->", e)
     if queries and failed == len(queries):
         sys.exit("Mọi lượt tìm đều lỗi, kiểm tra TAVILY_API_KEY")
-    picked = found[:int(os.environ.get("MAX_LINKS", "8"))]
+    found.sort(key=lambda u: not urllib.parse.urlsplit(u).path.lower().endswith((".pdf", ".docx", ".doc")))
+    picked = found[:int(os.environ.get("MAX_LINKS", "20"))]
     print(f"Tìm thấy {len(found)} link mới, dùng {len(picked)}")
     for u in picked:
         print("  nguồn:", u)
@@ -52,5 +53,5 @@ def find():
 
 if __name__ == "__main__":
     picked, old = find()
-    t.main(picked)
-    SEEN.write_text(json.dumps(sorted(old | set(picked)), ensure_ascii=False, indent=1), encoding="utf-8")
+    if t.main(picked):  # còn lỗi hoặc còn file dở thì lần sau lấy lại
+        SEEN.write_text(json.dumps(sorted(old | set(picked)), ensure_ascii=False, indent=1), encoding="utf-8")

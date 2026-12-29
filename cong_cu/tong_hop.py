@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "data"
 INBOX, REVIEW, STATE = HERE / "inbox", HERE / "review", HERE / "da_xu_ly.json"
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash")
-EXTS = {".pdf", ".docx", ".doc", ".png", ".jpg", ".jpeg"}
+EXTS = {".pdf", ".docx", ".doc", ".png", ".jpg", ".jpeg", ".txt"}
 MAX_BYTES = 14 * 1024 * 1024
 UA = "Hoa12Collector/1.0"
 
@@ -40,7 +40,7 @@ Trả về:
  "part3":[{"q":str,"ans":str (số, dùng dấu phẩy thập phân)}]}
 Mỗi câu thêm: "exp" (lời giải ngắn), "lessonId" (một trong: %s), "level" (%s),
 "answerFromDocument" (true chỉ khi tài liệu CÓ ghi đáp án câu đó; nếu bạn tự giải thì false),
-"needsImage" (true nếu câu phụ thuộc hình vẽ, sơ đồ, đồ thị).
+"needsImage" (true nếu câu phụ thuộc hình vẽ, sơ đồ, đồ thị, hoặc chỗ ghi [hình] làm câu thiếu dữ kiện).
 Công thức hóa học viết dạng $\\ce{...}$, toán dạng $...$ (nhớ escape dấu \\ trong JSON).""" % (
     "; ".join(f"{k} = {v}" for k, v in LESSONS.items()), ", ".join(sorted(LEVELS)))
 
@@ -77,6 +77,35 @@ class Links(HTMLParser):
             self.hrefs.append(dict(attrs)["href"])
 
 
+class PageText(HTMLParser):
+    """Lấy chữ của trang web, giữ chỉ số trên/dưới của công thức."""
+    SKIP = {"script", "style", "nav", "header", "footer", "aside", "form", "noscript"}
+
+    def __init__(self):
+        super().__init__(); self.out = []; self.depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP: self.depth += 1
+        elif tag in ("p", "br", "div", "li", "tr", "h1", "h2", "h3"): self.out.append("\n")
+        elif tag in ("sub", "sup"): self.out.append(f"<{tag}>")
+        elif tag == "img": self.out.append(" [hình] ")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP: self.depth = max(0, self.depth - 1)
+        elif tag in ("sub", "sup"): self.out.append(f"</{tag}>")
+        elif tag == "td": self.out.append(" | ")
+
+    def handle_data(self, data):
+        if not self.depth: self.out.append(data)
+
+
+def page_exam(html):
+    parser = PageText(); parser.feed(html)
+    text = re.sub(r"\n\s*\n+", "\n", unicodedata.normalize("NFC", "".join(parser.out))).strip()
+    numbers = set(re.findall(r"Câu\s*(\d+)", text))
+    return text[:200000] if len(numbers) >= 10 else None
+
+
 def download_sources(extra=()):
     src = HERE / "sources.txt"
     lines = src.read_text(encoding="utf-8").splitlines() if src.exists() else []
@@ -94,7 +123,14 @@ def download_sources(extra=()):
                 links = [urllib.parse.urljoin(final, h) for h in parser.hrefs]
                 links = [u for u in dict.fromkeys(links)
                          if urllib.parse.urlsplit(u).netloc == host
-                         and Path(urllib.parse.urlsplit(u).path).suffix.lower() in EXTS - {".png", ".jpg", ".jpeg"}]
+                         and Path(urllib.parse.urlsplit(u).path).suffix.lower() in {".pdf", ".doc", ".docx"}]
+                if not links:
+                    text = page_exam(body.decode("utf-8", "ignore"))
+                    if text:
+                        dest = INBOX / (hashlib.sha1(final.encode()).hexdigest()[:8] + "_trang_web.txt")
+                        dest.write_text(text, encoding="utf-8"); print("Lấy đề từ trang:", final)
+                    else:
+                        print("Không thấy đề:", final)
             else:
                 links = [page]
             for u in links[:50]:
@@ -121,7 +157,7 @@ def as_model_input(path):
             subprocess.run([office, "--headless", "--convert-to", "pdf", "--outdir", tmp, str(path)],
                            check=True, capture_output=True, timeout=180)
             return "application/pdf", next(Path(tmp).glob("*.pdf")).read_bytes()
-    mime = {".pdf": "application/pdf", ".png": "image/png"}.get(ext, "image/jpeg")
+    mime = {".pdf": "application/pdf", ".png": "image/png", ".txt": "text/plain"}.get(ext, "image/jpeg")
     return mime, path.read_bytes()
 
 
@@ -179,13 +215,15 @@ def save(path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def publish(exam):
-    """Xuất 2 dạng: đề làm trên web (đủ câu) và bổ sung ngân hàng (chỉ câu mới)."""
+def add_to_bank(exam):
+    """Đưa câu đạt kiểm tra và chưa có vào ngân hàng."""
     seen = fingerprints(DATA / "bank")
     bank = {"type": "bank", "title": exam["title"], "part1": [], "part2": [], "part3": []}
     added = 0
     for part in (1, 2, 3):
         for q in exam.get(f"part{part}", []):
+            if "_canKiemTra" in q:
+                continue
             q["lessonName"] = LESSONS.get(q.get("lessonId"), q.get("lessonName", ""))
             if q.get("lessonId") in LESSONS:
                 q["bai"] = list(LESSONS).index(q["lessonId"]) + 1
@@ -193,9 +231,23 @@ def publish(exam):
             if fp not in seen:
                 seen.add(fp); added += 1
                 bank[f"part{part}"].append(dict(q, id=q["id"] + "-nh", source=exam["title"]))
-    save(DATA / "exams" / f"{exam['id']}.json", {"type": "exams", "exams": [exam]})
     if added:
-        save(DATA / "bank" / f"{exam['id']}.json", bank)
+        path, n = DATA / "bank" / f"{exam['id']}.json", 2
+        while path.exists():
+            path, n = DATA / "bank" / f"{exam['id']}-{n}.json", n + 1
+        save(path, bank)
+    return added
+
+
+def publish(exam):
+    """Xuất 2 dạng: đề làm trên web (đủ câu) và bổ sung ngân hàng (chỉ câu mới)."""
+    added = add_to_bank(exam)
+    for part in (1, 2, 3):
+        for q in exam.get(f"part{part}", []):
+            q["lessonName"] = LESSONS.get(q.get("lessonId"), q.get("lessonName", ""))
+            if q.get("lessonId") in LESSONS:
+                q["bai"] = list(LESSONS).index(q["lessonId"]) + 1
+    save(DATA / "exams" / f"{exam['id']}.json", {"type": "exams", "exams": [exam]})
     return added
 
 
@@ -338,6 +390,7 @@ def main(extra_sources=()):
     download_sources(extra_sources)
     limit = int(os.environ.get("MAX_FILES", "20"))
     done = errors = 0
+    left = False
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     seen = fingerprints(DATA / "exams", REVIEW)
     for path in sorted(INBOX.iterdir()):
@@ -347,6 +400,7 @@ def main(extra_sources=()):
         if digest in state:
             continue
         if done + errors >= limit:
+            left = True
             break
         print("Đang xử lý:", path.name)
         try:
@@ -365,7 +419,8 @@ def main(extra_sources=()):
             else:
                 if flagged:
                     save(REVIEW / f"{exam_id}.json", {"type": "exams", "exams": [exam]})
-                    result = f"{total} câu, {flagged} câu cần kiểm tra -> review/"
+                    added = add_to_bank(exam) if os.environ.get("TU_DANG") == "1" else 0
+                    result = f"{total} câu, {flagged} câu cần kiểm tra -> review/, {added} câu đạt -> data/bank/"
                 else:
                     added = publish(exam)
                     result = f"đề {total} câu -> data/exams/, {added} câu mới -> data/bank/"
@@ -379,6 +434,8 @@ def main(extra_sources=()):
             print("   LỖI (lần chạy sau sẽ thử lại):", e)
     if errors and not done:
         sys.exit("Tất cả file đều lỗi, xem log phía trên (thường do API key hoặc hết hạn mức)")
+    print(f"TỔNG KẾT: xử lý {done} đề, lỗi {errors}")
+    return not (errors or left)
 
 
 if __name__ == "__main__":
