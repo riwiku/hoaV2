@@ -1,39 +1,189 @@
 {
   "type": "theory",
+  "version": "1.0",
+  "subject": "Hóa học 12 - Chương trình GDPT 2018 (Bài 16 – Hết)",
   "lessons": [
     {
-      "id": "cd6-dai-cuong-kim-loai",
-      "chapter": "Chuyên đề 6: Đại cương về kim loại",
-      "title": "Đại cương về kim loại",
-      "summary": "Tinh thể, tính chất, tách kim loại, hợp kim và ăn mòn.",
+      "id": "hh12-bai-16",
+      "chapter": "Chương 5: Pin điện và điện phân",
+      "title": "Bài 16: Điện phân",
+      "summary": "Thứ tự điện phân ở anode và cathode, điện phân dung dịch/nóng chảy và ứng dụng thực tiễn (sản xuất Al, mạ điện, tinh chế đồng).",
       "blocks": [
         {
-          "heading": "Đang cập nhật",
-          "content": "<p>Nội dung lý thuyết sẽ được bổ sung sau.</p>"
+          "heading": "1. Khái niệm và cơ chế quá trình điện phân",
+          "content": "<p><b>Điện phân</b> là quá trình oxi hoá – khử xảy ra trên bề mặt các điện cực khi có dòng điện một chiều đi qua chất điện li nóng chảy hoặc dung dịch chất điện li.</p><ul class='list-disc pl-5 space-y-1'><li><b>Cathode (cực âm, –):</b> Xảy ra quá trình <b>khử</b> (nhận electron). Cation ($M^{n+}, H^+$) hoặc $H_2O$ di chuyển về cathode.</li><li><b>Anode (cực dương, +):</b> Xảy ra quá trình <b>oxi hoá</b> (nhường electron). Anion ($X^-, OH^-$) hoặc $H_2O$ (hoặc chính điện cực kim loại tan) di chuyển về anode.</li></ul>"
+        },
+        {
+          "heading": "2. Thứ tự điện phân dung dịch (điện cực trơ)",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Tại Cathode (–):</b> Ưu tiên khử chất có <b>tính oxi hoá mạnh hơn</b> (thế điện cực chuẩn $E^\\circ$ lớn hơn):<br/>$Au^{3+} > Pt^{2+} > Ag^+ > Hg^{2+} > Cu^{2+} > H^+ (\\text{axit}) > Fe^{2+} > Zn^{2+} > H_2O > (Al^{3+}, Mg^{2+}, Ca^{2+}, Na^+, K^+)$.<br/>Các ion kim loại từ $Al^{3+}$ trở về trước <b>không bị điện phân trong dung dịch</b>, thay vào đó $H_2O$ bị khử:<br/>$$2H_2O + 2e \\rightarrow H_2\\uparrow + 2OH^-$$</li><li><b>Tại Anode (+):</b> Ưu tiên oxi hoá chất có <b>tính khử mạnh hơn</b>:<br/>$I^- > Br^- > Cl^- > H_2O > (SO_4^{2-}, NO_3^-, CO_3^{2-}, PO_4^{3-}, F^-)$.<br/>Các gốc axit có oxi và $F^-$ không bị điện phân, thay vào đó $H_2O$ bị oxi hoá:<br/>$$2H_2O \\rightarrow O_2\\uparrow + 4H^+ + 4e$$</li></ul>"
+        },
+        {
+          "heading": "3. Ứng dụng của điện phân",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Sản xuất kim loại:</b> Điện phân nóng chảy $Al_2O_3$ (có mặt criolit $Na_3AlF_6$ để hạ nhiệt độ nóng chảy, tăng độ dẫn điện và tạo lớp bảo vệ Al) để điều chế nhôm; điện phân nóng chảy $NaCl$ điều chế Na.</li><li><b>Tinh chế kim loại (ví dụ Cu):</b> Anode là đồng thô (tan ra), cathode là đồng tinh khiết, dung dịch là $CuSO_4$.</li><li><b>Mạ điện:</b> Vật cần mạ gắn vào <b>cathode (–)</b>, kim loại dùng để mạ gắn vào <b>anode (+)</b>, dung dịch chứa ion của kim loại mạ.</li></ul>"
         }
       ]
     },
     {
-      "id": "cd7-nhom-ia-iia",
-      "chapter": "Chuyên đề 7: Nguyên tố nhóm IA và IIA",
-      "title": "Nguyên tố nhóm IA và IIA",
-      "summary": "Đặc điểm, hợp chất và ứng dụng tiêu biểu.",
+      "id": "hh12-bai-18",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "title": "Bài 18: Cấu tạo và liên kết trong tinh thể kim loại",
+      "summary": "Vị trí kim loại trong bảng tuần hoàn, cấu tạo nguyên tử và bản chất liên kết kim loại.",
       "blocks": [
         {
-          "heading": "Đang cập nhật",
-          "content": "<p>Nội dung lý thuyết sẽ được bổ sung sau.</p>"
+          "heading": "1. Đặc điểm cấu tạo nguyên tử kim loại",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Thường có ít electron ở lớp ngoài cùng ($1, 2$ hoặc $3e$).</li><li>Bán kính nguyên tử lớn và điện tích hạt nhân nhỏ hơn so với các phi kim cùng chu kì → lực hút với electron hoá trị yếu, <b>dễ nhường electron</b> (thể hiện tính khử).</li></ul>"
+        },
+        {
+          "heading": "2. Tinh thể và liên kết kim loại",
+          "content": "<p>Trong tinh thể kim loại, các ion dương kim loại nằm ở nút mạng tinh thể; các electron hoá trị chuyển động tự do trong toàn bộ mạng tinh thể (biển electron).</p><p class='mt-1'><b>Liên kết kim loại</b> là liên kết hình thành do lực hút tĩnh điện giữa các <b>electron tự do</b> với các <b>ion dương kim loại</b> ở nút mạng tinh thể.</p>"
         }
       ]
     },
     {
-      "id": "cd8-kim-loai-chuyen-tiep-phuc-chat",
-      "chapter": "Chuyên đề 8: Kim loại chuyển tiếp dãy thứ nhất và phức chất",
-      "title": "Kim loại chuyển tiếp dãy thứ nhất và phức chất",
-      "summary": "Tổng quan dãy chuyển tiếp thứ nhất và phức chất.",
+      "id": "hh12-bai-19",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "title": "Bài 19: Tính chất vật lí và tính chất hoá học của kim loại",
+      "summary": "Bốn tính chất vật lí chung do electron tự do gây ra và các phản ứng hoá học đặc trưng thể hiện tính khử của kim loại.",
       "blocks": [
         {
-          "heading": "Đang cập nhật",
-          "content": "<p>Nội dung lý thuyết sẽ được bổ sung sau.</p>"
+          "heading": "1. Tính chất vật lí của kim loại",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Tính chất vật lí chung</b> (do các <b>electron tự do</b> gây ra): tính dẻo (dẻo nhất: $Au$), dẫn điện (tốt nhất: $Ag > Cu > Au > Al > Fe$), dẫn nhiệt, ánh kim.</li><li><b>Tính chất vật lí riêng</b> (phụ thuộc khối lượng riêng, bán kính, độ bền liên kết): nhẹ nhất $Li$, nặng nhất $Os$; cứng nhất $Cr$, mềm nhất $Cs$; nhiệt độ nóng chảy thấp nhất $Hg$ ($-39^\\circ\\text{C}$), cao nhất $W$ ($3410^\\circ\\text{C}$).</li></ul>"
+        },
+        {
+          "heading": "2. Tính chất hoá học chung: Tính khử ($M \\rightarrow M^{n+} + ne$)",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Tác dụng với phi kim:</b> $O_2, Cl_2, S$... (chú ý: $Fe + Cl_2 \\xrightarrow{t^\\circ} FeCl_3$; $Fe + S \\xrightarrow{t^\\circ} FeS$).</li><li><b>Tác dụng với nước:</b> Kim loại kiềm ($Li, Na, K$) và kiềm thổ ($Ca, Sr, Ba$) tác dụng với nước ở điều kiện thường tạo dung dịch base và khí $H_2$.</li><li><b>Tác dụng với dung dịch axit:</b><br/>- Với $HCl, H_2SO_4$ loãng: kim loại đứng trước $H$ khử $H^+$ tạo muối và $H_2$.<br/>- Với $HNO_3, H_2SO_4$ đặc: hầu hết kim loại (trừ $Au, Pt$; lưu ý $Al, Fe, Cr$ bị <b>thụ động hoá</b> trong $HNO_3$ đặc nguội và $H_2SO_4$ đặc nguội).</li><li><b>Tác dụng với dung dịch muối:</b> Kim loại mạnh hơn (không tan trong nước) đẩy kim loại yếu hơn ra khỏi dung dịch muối.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-20",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "title": "Bài 20: Kim loại trong tự nhiên và phương pháp tách kim loại",
+      "summary": "Các loại quặng phổ biến và ba phương pháp tách kim loại (điện phân, nhiệt luyện, thuỷ luyện).",
+      "blocks": [
+        {
+          "heading": "1. Quặng kim loại phổ biến",
+          "content": "<p>Hầu hết kim loại tồn tại ở dạng hợp chất trong quặng: bauxite ($Al_2O_3 \\cdot 2H_2O$), hematite đỏ ($Fe_2O_3$), magnetite ($Fe_3O_4$), pyrite ($FeS_2$), chalcopyrite ($CuFeS_2$), sphalerite ($ZnS$).</p>"
+        },
+        {
+          "heading": "2. Nguyên tắc và 3 phương pháp tách kim loại",
+          "content": "<p><b>Nguyên tắc chung:</b> Khử ion kim loại thành nguyên tử: $M^{n+} + ne \\rightarrow M$.</p><ul class='list-disc pl-5 space-y-1'><li><b>Điện phân nóng chảy:</b> Tách các kim loại hoạt động mạnh (nhóm IA, IIA, $Al$: từ $K$ đến $Al$).</li><li><b>Nhiệt luyện:</b> Dùng chất khử như $C, CO, H_2, Al$ khử oxit kim loại ở nhiệt độ cao. Tách kim loại hoạt động trung bình và yếu (sau $Al$: $Zn, Fe, Sn, Pb, Cu$).</li><li><b>Thuỷ luyện:</b> Hoà tan hợp chất kim loại bằng dung dịch thích hợp rồi dùng kim loại mạnh hơn đẩy kim loại yếu hơn (thường tách kim loại yếu: $Cu, Ag, Au$).</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-21",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "title": "Bài 21: Hợp kim",
+      "summary": "Khái niệm hợp kim, đặc điểm tính chất và một số hợp kim thông dụng (gang, thép, inox, duralumin).",
+      "blocks": [
+        {
+          "heading": "1. Khái niệm và tính chất",
+          "content": "<p><b>Hợp kim</b> là vật liệu kim loại chứa một kim loại cơ bản và một số kim loại khác hoặc phi kim.</p><p class='mt-1'>So với kim loại thành phần, hợp kim thường có <b>độ cứng cao hơn</b>, <b>nhiệt độ nóng chảy thấp hơn</b> và độ dẫn điện, dẫn nhiệt kém hơn.</p>"
+        },
+        {
+          "heading": "2. Một số hợp kim thông dụng",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Gang:</b> Hợp kim của Fe với C ($2\\% - 5\\%$ C).</li><li><b>Thép:</b> Hợp kim của Fe với C ($< 2\\%$ C). <b>Thép không gỉ (inox)</b> chứa thêm Cr, Ni.</li><li><b>Duralumin:</b> Hợp kim của Al với Cu, Mg, Mn (nhẹ, bền, dùng chế tạo vỏ máy bay).</li><li><b>Đồng thau (Cu–Zn)</b> và <b>Đồng thiếc (Cu–Sn)</b>.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-22",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "title": "Bài 22: Sự ăn mòn kim loại",
+      "summary": "Phân biệt ăn mòn hoá học và ăn mòn điện hoá, điều kiện xảy ra và các biện pháp bảo vệ kim loại.",
+      "blocks": [
+        {
+          "heading": "1. Phân biệt ăn mòn hoá học và ăn mòn điện hoá",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Ăn mòn hoá học:</b> Không phát sinh dòng điện; electron chuyển trực tiếp từ kim loại sang chất oxi hoá.</li><li><b>Ăn mòn điện hoá:</b> Phát sinh <b>dòng điện</b>. Xảy ra khi thoả mãn đồng thời <b>3 điều kiện</b>:<br/>1. Có 2 điện cực khác nhau về bản chất (2 kim loại khác nhau hoặc kim loại và phi kim như C).<br/>2. Các điện cực tiếp xúc trực tiếp hoặc gián tiếp (qua dây dẫn).<br/>3. Cùng tiếp xúc với một dung dịch chất điện li.</li></ul><p class='mt-1'><i>Cơ chế ăn mòn điện hoá:</i> Kim loại mạnh hơn đóng vai trò <b>anode (–)</b> và bị oxi hoá (bị ăn mòn); kim loại yếu hơn là <b>cathode (+)</b>.</p>"
+        },
+        {
+          "heading": "2. Phương pháp chống ăn mòn",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Bảo vệ bề mặt:</b> Sơn, mạ điện (mạ kẽm, mạ crom), bôi dầu mỡ, tráng men.</li><li><b>Bảo vệ điện hoá (vật hi sinh):</b> Gắn kim loại hoạt động mạnh hơn vào kim loại cần bảo vệ (ví dụ: gắn khối <b>Zn</b> vào vỏ tàu biển bằng thép).</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-24",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và nhóm IIA",
+      "title": "Bài 24: Nguyên tố nhóm IA",
+      "summary": "Tính chất kim loại kiềm và các hợp chất quan trọng (NaCl, NaOH, NaHCO3, Na2CO3).",
+      "blocks": [
+        {
+          "heading": "1. Đơn chất kim loại kiềm (Li, Na, K, Rb, Cs)",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Cấu hình electron lớp ngoài cùng: $ns^1$. Có tính khử mạnh nhất và <b>tăng dần</b> từ Li đến Cs.</li><li>Nhiệt độ nóng chảy, nhiệt độ sôi và độ cứng đều thấp (giảm dần từ Li đến Cs). Mạng tinh thể lập phương tâm khối.</li><li><b>Bảo quản:</b> Ngâm trong dầu hoả (Li dùng parafin) để tránh tiếp xúc $O_2, H_2O$.</li><li><b>Phản ứng với nước:</b> $2M + 2H_2O \\rightarrow 2MOH + H_2\\uparrow$ (mã mạnh dần từ Li đến Cs).</li><li><b>Nhận biết màu ngọn lửa:</b> Li (đỏ tía), Na (vàng), K (tím).</li></ul>"
+        },
+        {
+          "heading": "2. Hợp chất quan trọng của Natri",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>$NaHCO_3$ (baking soda):</b> Ít tan, có tính lưỡng tính, dễ bị nhiệt phân ($2NaHCO_3 \\xrightarrow{t^\\circ} Na_2CO_3 + CO_2\\uparrow + H_2O$). Dùng làm bột nở, thuốc giảm đau dạ dày.</li><li><b>$Na_2CO_3$ (soda):</b> Bền nhiệt, tạo môi trường kiềm yếu. Dùng sản xuất thuỷ tinh, xà phòng, làm mềm nước cứng.</li><li><b>Phương pháp Solvay:</b> Dùng $NaCl, NH_3, CO_2, H_2O$ sản xuất $NaHCO_3$ rồi nung thành $Na_2CO_3$.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-25",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và nhóm IIA",
+      "title": "Bài 25: Nguyên tố nhóm IIA",
+      "summary": "Tính chất kim loại kiềm thổ, màu ngọn lửa, hợp chất canxi/bari và phân loại, làm mềm nước cứng.",
+      "blocks": [
+        {
+          "heading": "1. Đơn chất kim loại kiềm thổ (Be, Mg, Ca, Sr, Ba)",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Cấu hình electron lớp ngoài cùng: $ns^2$. Tính khử tăng dần từ Be đến Ba.</li><li><b>Phản ứng với nước:</b> Be không tác dụng; Mg tác dụng chậm với nước nóng; Ca, Sr, Ba tác dụng mạnh ở nhiệt độ thường tạo $M(OH)_2$ và $H_2$.</li><li><b>Màu ngọn lửa:</b> Ca (đỏ cam), Sr (đỏ son), Ba (lục vàng).</li></ul>"
+        },
+        {
+          "heading": "2. Nước cứng và cách làm mềm",
+          "content": "<p><b>Nước cứng</b> là nước chứa nhiều ion $Ca^{2+}$ và $Mg^{2+}$.</p><ul class='list-disc pl-5 space-y-1'><li><b>Nước cứng tạm thời:</b> Chứa anion $HCO_3^-$. Làm mềm bằng: <b>đun sôi</b>, dùng $Ca(OH)_2$ vừa đủ, hoặc dùng $Na_2CO_3 / Na_3PO_4$ / nhựa trao đổi ion.</li><li><b>Nước cứng vĩnh cửu:</b> Chứa anion $Cl^-, SO_4^{2-}$. <b>Không</b> làm mềm được bằng đun sôi; chỉ dùng $Na_2CO_3, Na_3PO_4$ hoặc nhựa trao đổi ion.</li><li><b>Nước cứng toàn phần:</b> Gồm cả hai loại trên.</li></ul>"
+        },
+        {
+          "heading": "3. Độ tan của muối sunfat và hợp chất Canxi",
+          "content": "<p><b>Thạch cao:</b> Sống ($CaSO_4 \\cdot 2H_2O$), Nung ($CaSO_4 \\cdot H_2O$ hoặc $CaSO_4 \\cdot 0,5H_2O$ – bó bột, tạc tượng), Khan ($CaSO_4$).</p><p class='mt-1'><b>Nhận biết ion $SO_4^{2-}$:</b> Dùng $Ba^{2+}$ tạo kết tủa trắng $BaSO_4$ không tan trong axit mạnh.</p>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-27",
+      "chapter": "Chương 8: Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+      "title": "Bài 27: Đại cương về kim loại chuyển tiếp dãy thứ nhất",
+      "summary": "Cấu hình electron từ Sc đến Cu, các đặc điểm tính chất vật lí, số oxi hoá và màu sắc ion.",
+      "blocks": [
+        {
+          "heading": "1. Cấu hình electron đặc biệt",
+          "content": "<p>Dãy chuyển tiếp thứ nhất gồm 9 nguyên tố từ Sc ($Z=21$) đến Cu ($Z=29$), có cấu hình chung $[Ar]3d^{1\\rightarrow 10}4s^{1\\rightarrow 2}$.</p><p class='mt-1'><b>Hai cấu hình ngoại lệ cần nhớ:</b></p><ul class='list-disc pl-5 space-y-1'><li>$Cr$ ($Z=24$): $[Ar]3d^5 4s^1$ (bán bão hoà phân lớp d).</li><li>$Cu$ ($Z=29$): $[Ar]3d^{10} 4s^1$ (bão hoà phân lớp d).</li></ul>"
+        },
+        {
+          "heading": "2. Tính chất đặc trưng & Chuẩn độ $Fe^{2+}$ bằng $KMnO_4$",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Có nhiệt độ nóng chảy cao, độ cứng lớn và khối lượng riêng lớn hơn kim loại nhóm IA, IIA.</li><li>Có <b>nhiều số oxi hoá</b> khác nhau và hợp chất thường <b>có màu sắc đa dạng</b> (ví dụ: $Cu^{2+}$ xanh lam, $Fe^{2+}$ lục nhạt, $Fe^{3+}$ vàng nâu, $MnO_4^-$ tím).</li><li><b>Chuẩn độ xác định hàm lượng $Fe^{2+}$:</b> Dùng dung dịch $KMnO_4$ trong môi trường $H_2SO_4$ loãng (không cần chất chỉ thị vì màu tím của $MnO_4^-$ mất màu cho đến khi xuất hiện màu hồng nhạt bền):<br/>$$10FeSO_4 + 2KMnO_4 + 8H_2SO_4 \\rightarrow 5Fe_2(SO_4)_3 + 2MnSO_4 + K_2SO_4 + 8H_2O$$</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-28",
+      "chapter": "Chương 8: Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+      "title": "Bài 28: Sơ lược về phức chất",
+      "summary": "Cấu tạo phức chất (nguyên tử trung tâm, phối tử, cầu nội, cầu ngoại) và hình học của phức chất.",
+      "blocks": [
+        {
+          "heading": "1. Thành phần của phức chất",
+          "content": "<p>Phức chất gồm <b>cầu nội</b> (đặt trong ngoặc vuông $[\\dots]$) và <b>cầu ngoại</b> (nếu có):</p><ul class='list-disc pl-5 space-y-1'><li><b>Nguyên tử trung tâm:</b> Thường là cation kim loại chuyển tiếp (như $Cu^{2+}, Ag^+, Fe^{2+}, Fe^{3+}, Pt^{2+}$) có orbital trống để nhận cặp electron.</li><li><b>Phối tử (ligand):</b> Anion ($Cl^-, CN^-, OH^-$) hoặc phân tử trung hoà ($H_2O, NH_3$) có cặp electron chưa liên kết cho nguyên tử trung tâm (tạo <b>liên kết cho – nhận</b>).</li><li><b>Số phối trí:</b> Số liên kết $\\sigma$ tạo bởi các phối tử với nguyên tử trung tâm (phổ biến là 2, 4, 6).</li></ul>"
+        },
+        {
+          "heading": "2. Dạng hình học phổ biến",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Số phối trí 2: <b>đường thẳng</b> (ví dụ $[Ag(NH_3)_2]^+$).</li><li>Số phối trí 4: <b>tứ diện</b> (như $[FeCl_4]^-$) hoặc <b>vuông phẳng</b> (như $[PtCl_4]^{2-}$, cis-platin).</li><li>Số phối trí 6: <b>bát diện</b> (như $[Cu(H_2O)_6]^{2+}, [Fe(CN)_6]^{3-}$).</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "hh12-bai-29",
+      "chapter": "Chương 8: Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+      "title": "Bài 29: Một số tính chất và ứng dụng của phức chất",
+      "summary": "Phản ứng thay thế phối tử, dấu hiệu tạo phức chất và ứng dụng sinh học, y học (hemoglobin, chlorophyll, cisplatin).",
+      "blocks": [
+        {
+          "heading": "1. Phản ứng thay thế phối tử và dấu hiệu nhận biết",
+          "content": "<p>Dấu hiệu tạo phức chất trong dung dịch: <b>đổi màu dung dịch</b> hoặc <b>hoà tan kết tủa</b>.</p><ul class='list-disc pl-5 space-y-1'><li><b>Tạo phức của $Cu^{2+}$ với $NH_3$:</b> Kết tủa xanh nhạt $Cu(OH)_2$ tan trong $NH_3$ dư tạo phức $[Cu(NH_3)_4(H_2O)_2]^{2+}$ có <b>màu xanh lam đậm</b>.</li><li><b>Tạo phức của $Ag^+$ với $NH_3$:</b> Kết tủa $AgCl$ tan trong $NH_3$ tạo $[Ag(NH_3)_2]^+$ không màu.</li><li><b>Phản ứng $Cu^{2+}$ với $HCl$ đặc:</b> Chuyển từ màu xanh lam sang <b>màu vàng</b> của $[CuCl_4]^{2-}$.</li></ul>"
+        },
+        {
+          "heading": "2. Ứng dụng của phức chất",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Sinh học:</b> Hemoglobin (nhân $Fe^{2+}$ vận chuyển $O_2$ trong máu), Chlorophyll/diệp lục (nhân $Mg^{2+}$ giúp quang hợp), Vitamin $B_{12}$ (nhân $Co$).</li><li><b>Y học:</b> Cisplatin $[Pt(NH_3)_2Cl_2]$ dùng làm thuốc điều trị ung thư.</li><li><b>Hoá học phân tích:</b> Dùng EDTA chuẩn độ xác định độ cứng của nước ($Ca^{2+}, Mg^{2+}$).</li></ul>"
         }
       ]
     }
