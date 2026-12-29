@@ -106,13 +106,32 @@ def page_exam(html):
     return text[:200000] if len(numbers) >= 10 else None
 
 
+VISITED = HERE / "da_doc.json"   # bài viết đã đọc xong
+NEW_VISITS = []
+
+
+def article_links(page_url, hrefs, done):
+    """Từ trang danh mục: các bài đề Hóa 12 cùng trang web, chưa đọc."""
+    here = urllib.parse.urlsplit(page_url)
+    out = []
+    for h in hrefs:
+        u = urllib.parse.urljoin(page_url, h).split("#")[0]
+        p = urllib.parse.urlsplit(u)
+        if (p.netloc == here.netloc and re.search(r"hoa-(hoc-)?12", p.path) and "/chuyen-muc/" not in p.path
+                and p.path != here.path and u not in done and u not in out):
+            out.append(u)
+    return out
+
+
 def download_sources(extra=()):
     src = HERE / "sources.txt"
     lines = src.read_text(encoding="utf-8").splitlines() if src.exists() else []
-    for line in lines + list(extra):
-        page = line.strip()
-        if not page or page.startswith("#"):
-            continue
+    done = set(json.loads(VISITED.read_text(encoding="utf-8"))) if VISITED.exists() else set()
+    queue = [(x.strip(), True) for x in lines if x.strip() and not x.startswith("#")]
+    queue += [(u, False) for u in extra]
+    budget = int(os.environ.get("MAX_FILES", "20"))
+    NEW_VISITS.clear()
+    for page, listing in queue:      # queue dài thêm khi gặp trang danh mục
         try:
             if not allowed(page):
                 print("Bỏ qua (robots.txt không cho phép):", page); continue
@@ -130,7 +149,10 @@ def download_sources(extra=()):
                         dest = INBOX / (hashlib.sha1(final.encode()).hexdigest()[:8] + "_trang_web.txt")
                         dest.write_text(text, encoding="utf-8"); print("Lấy đề từ trang:", final)
                     else:
-                        print("Không thấy đề:", final)
+                        found = article_links(final, parser.hrefs, done)[:budget] if listing else []
+                        budget -= len(found)
+                        queue.extend((u, False) for u in found)
+                        print(f"Trang danh mục, mở {len(found)} bài mới:" if found else "Không thấy đề:", final)
             else:
                 links = [page]
             for u in links[:50]:
@@ -143,6 +165,9 @@ def download_sources(extra=()):
                 if len(data) <= MAX_BYTES:
                     dest.write_bytes(data); print("Đã tải:", name)
                 time.sleep(2)
+            if not listing:
+                NEW_VISITS.append(page)
+            time.sleep(1)
         except Exception as e:
             print("Lỗi nguồn", page, "->", e)
 
@@ -435,6 +460,9 @@ def main(extra_sources=()):
     if errors and not done:
         sys.exit("Tất cả file đều lỗi, xem log phía trên (thường do API key hoặc hết hạn mức)")
     print(f"TỔNG KẾT: xử lý {done} đề, lỗi {errors}")
+    if not (errors or left) and NEW_VISITS:
+        old = set(json.loads(VISITED.read_text(encoding="utf-8"))) if VISITED.exists() else set()
+        save(VISITED, sorted(old | set(NEW_VISITS)))
     return not (errors or left)
 
 
