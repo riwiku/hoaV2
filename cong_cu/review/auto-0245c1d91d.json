@@ -1,0 +1,347 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+      "id": "auto-0245c1d91d",
+      "title": "ĐỀ THAM KHẢO KIỂM TRA CUỐI HỌC KỲ II NĂM HỌC 2026 - 2027 MÔN: HÓA HỌC – LỚP 12",
+      "school": "SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ TĨNH",
+      "subject": "Hóa học 12",
+      "duration_minutes": 45,
+      "part1": [
+        {
+          "q": "Trong bình điện phân, điện cực nối với cực dương của nguồn điện được gọi là",
+          "options": [
+            "Anode.",
+            "Cathode.",
+            "Cation.",
+            "Anion."
+          ],
+          "ans": 0,
+          "exp": "Trong bình điện phân, cực dương nối với anode, tại đây xảy ra quá trình oxi hóa.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-01",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Trong các kim loại sau đây, kim loại có tính dẻo cao nhất là",
+          "options": [
+            "Đồng.",
+            "Nhôm.",
+            "Bạc.",
+            "Vàng."
+          ],
+          "ans": 3,
+          "exp": "Vàng (Au) là kim loại có tính dẻo cao nhất.",
+          "lessonId": "cd6-dai-cuong-kim-loai",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-02",
+          "lessonName": "Đại cương về kim loại",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Thép là hợp kim của sắt (iron) với nguyên tố phi kim chủ yếu nào sau đây (hàm lượng từ 0,01% - 2%)?",
+          "options": [
+            "Silicon (Si).",
+            "Carbon (C).",
+            "Sulfur (S).",
+            "Phosphorus (P)."
+          ],
+          "ans": 1,
+          "exp": "Thép là hợp kim của Fe với C (từ 0,01% - 2%) cùng một số nguyên tố khác.",
+          "lessonId": "cd6-dai-cuong-kim-loai",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-03",
+          "lessonName": "Đại cương về kim loại",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Để bảo vệ vỏ tàu biển làm bằng thép (hợp kim của sắt) khỏi bị ăn mòn điện hóa trong nước biển, người ta thường gắn vào mặt ngoài của vỏ tàu (phần chìm dưới nước) các tấm kim loại nào sau đây?",
+          "options": [
+            "Đồng.",
+            "Chì.",
+            "Kẽm.",
+            "Bạc."
+          ],
+          "ans": 2,
+          "exp": "Dùng kẽm (Zn) có tính khử mạnh hơn sắt để áp dụng phương pháp bảo vệ bằng điện hóa (Zn đóng vai trò anode bị ăn mòn thay cho sắt).",
+          "lessonId": "cd6-dai-cuong-kim-loai",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-04",
+          "lessonName": "Đại cương về kim loại",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Hợp chất A tan nhiều trong nước; khi được đốt cháy trên ngọn lửa đèn khí thì tạo ra ngọn lửa màu vàng; khi tan trong dung dịch hydrochloric acid tạo ra khí có khả năng làm đục nước vôi trong. Hợp chất A có thể là",
+          "options": [
+            "$\\ce{K2CO3}$.",
+            "$\\ce{CaCO3}$.",
+            "$\\ce{Ca(HCO3)2}$.",
+            "$\\ce{Na2CO3}$."
+          ],
+          "ans": 3,
+          "exp": "Màu ngọn lửa màu vàng chứng tỏ chứa cation $\\ce{Na+}$. Tác dụng với HCl sinh ra khí $\\ce{CO2}$ làm đục nước vôi trong. Tan nhiều trong nước nên A là $\\ce{Na2CO3}$.",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "thong-hieu",
+          "id": "auto-0245c1d91d-p1-05",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Kim loại nhóm IA có tính khử mạnh. Trong phòng thí nghiệm, để bảo quản các kim loại kiềm như Na, K, người ta thường ngâm chìm chúng trong",
+          "options": [
+            "nước.",
+            "dung dịch HCl.",
+            "dầu hỏa.",
+            "cồn (Ethanol)."
+          ],
+          "ans": 2,
+          "exp": "Các kim loại kiềm tác dụng mạnh với $\\ce{H2O}$ và không phản ứng với dầu hỏa, do đó người ta bảo quản bằng cách ngâm chìm trong dầu hỏa.",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-06",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Trong bảng tuần hoàn, kim loại thuộc nhóm IIA là",
+          "options": [
+            "sodium (Na).",
+            "calcium (Ca).",
+            "potassium (K).",
+            "aluminium (Al)."
+          ],
+          "ans": 1,
+          "exp": "Calcium (Ca) thuộc nhóm IIA.",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-07",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Đá vôi là một vật liệu được ứng dụng rộng rãi trong xây dựng, sản xuất xi măng. Thành phần chính của đá vôi là hợp chất nào sau đây?",
+          "options": [
+            "$\\ce{CaSO4}$.",
+            "$\\ce{CaO}$.",
+            "$\\ce{Ca(OH)2}$.",
+            "$\\ce{CaCO3}$."
+          ],
+          "ans": 3,
+          "exp": "Thành phần chính của đá vôi là $\\ce{CaCO3}$.",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-08",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Trong y học, một muối sulfate của kim loại nhóm IIA không tan trong nước, không độc được dùng làm chất cản quang khi chụp X-quang đường tiêu hóa. Công thức hóa học của muối này là",
+          "options": [
+            "$\\ce{MgSO4}$.",
+            "$\\ce{CaSO4}$.",
+            "$\\ce{BaSO4}$.",
+            "$\\ce{BeSO4}$."
+          ],
+          "ans": 2,
+          "exp": "$\\ce{BaSO4}$ không tan trong nước và acid, không độc đối với cơ thể nên được dùng làm chất cản quang.",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-09",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Để kiểm tra sự có mặt của cation barium ($\\ce{Ba^{2+}}$) trong dung dịch, người ta có thể dùng thuốc thử nào sau đây?",
+          "options": [
+            "Dung dịch $\\ce{Na2SO4}$.",
+            "Dung dịch HCl.",
+            "Dung dịch NaOH.",
+            "Dung dịch $\\ce{NaNO3}$."
+          ],
+          "ans": 0,
+          "exp": "$\\ce{Ba^{2+} + SO4^{2-} -> BaSO4 v}$ (kết tủa màu trắng).",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-10",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Cấu hình electron nguyên tử (ở trạng thái cơ bản) của một kim loại chuyển tiếp dãy thứ nhất là",
+          "options": [
+            "$[Ar]3d^{10}4s^2 4p^1$.",
+            "$[Ar]3d^6 4s^2$.",
+            "$[Ar]4s^2$.",
+            "$[Ar]3d^{10}4s^2 4p^6$."
+          ],
+          "ans": 1,
+          "exp": "$[Ar]3d^6 4s^2$ là cấu hình electron của nguyên tử iron (Fe), một kim loại chuyển tiếp dãy thứ nhất.",
+          "lessonId": "cd8-kim-loai-chuyen-tiep-phuc-chat",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-11",
+          "lessonName": "Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Trong phân tử phức chất $[\\ce{Ag(NH3)2}](OH)$, nhóm $\\ce{NH3}$ được gọi là",
+          "options": [
+            "phối tử.",
+            "acid.",
+            "chất oxi hoá.",
+            "nguyên tử trung tâm."
+          ],
+          "ans": 0,
+          "exp": "Trong phức chất $[\\ce{Ag(NH3)2}](OH)$, $\\ce{Ag+}$ là cation trung tâm, $\\ce{NH3}$ là phối tử.",
+          "lessonId": "cd8-kim-loai-chuyen-tiep-phuc-chat",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p1-12",
+          "lessonName": "Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        }
+      ],
+      "part2": [
+        {
+          "q": "Trong dự án học tập \"Khảo sát tính chất hợp chất kim loại nhóm IIA\", một nhóm học sinh đã thu thập các mẫu muối nitrate khan của calcium (Ca) và barium (Ba) để kiểm tra độ bền nhiệt. Phương trình nhiệt hóa học của quá trình nhiệt phân các muối này được nhóm tra cứu và ghi nhận như sau:\n(1) $\\ce{Ca(NO3)2(s) ->[t^o] CaO(s) + 2NO2(g) + 1/2 O2(g)}$ $\\Delta_r H^0_{298} = +369,0\\text{ kJ}$\n(2) $\\ce{Ba(NO3)2(s) ->[t^o] BaO(s) + 2NO2(g) + 1/2 O2(g)}$ $\\Delta_r H^0_{298} = +510,4\\text{ kJ}$",
+          "lessonId": "cd7-nhom-ia-iia",
+          "statements": [
+            {
+              "text": "a) Để nhận biết sơ bộ lọ chứa hợp chất của ion $\\ce{Ba^{2+}}$ học sinh có thể dùng phương pháp thử màu ngọn lửa.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "b) Các muối calcium nitrate và barium nitrate dùng trong dự án đều là những chất dễ tan trong nước.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "c) Muối $\\ce{Ca(NO3)2}$ có độ bền nhiệt cao hơn và khó bị phân hủy hơn so với $\\ce{Ba(NO3)2}$.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "d) Để nhiệt phân hoàn toàn 16,4 gam muối $\\ce{Ca(NO3)2}$ khan ở điều kiện chuẩn, nhóm học sinh cần cung cấp cho hệ phản ứng một lượng nhiệt là 36,9 kJ.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ],
+          "id": "auto-0245c1d91d-p2-01",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "chưa có mức độ",
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Tiến hành thí nghiệm tạo phức chất của ion $\\ce{Cu^{2+}}$ theo các bước sau:\nBước 1: Cho khoảng 2 mL dung dịch $\\ce{CuSO4}$ 0,5 M vào ống nghiệm, thu được dung dịch màu xanh chứa phức chất $[\\ce{Cu(OH2)6}]^{2+}$.\nBước 2: Nhỏ từ từ từng giọt dung dịch $\\ce{NH3}$ loãng vào ống nghiệm, lắc nhẹ, thấy xuất hiện kết tủa màu xanh nhạt $[\\ce{Cu(OH)2(OH2)4}]$.\nBước 3: Tiếp tục nhỏ dung dịch $\\ce{NH3}$ đến dư, lắc đều, thấy kết tủa tan dần, thu được dung dịch màu xanh lam đậm chứa phức chất $[\\ce{Cu(NH3)4(OH2)2}]^{2+}$.",
+          "lessonId": "cd8-kim-loai-chuyen-tiep-phuc-chat",
+          "statements": [
+            {
+              "text": "a) Phức chất $[\\ce{Cu(OH2)6}]^{2+}$ ở bước 1 là phức aqua, có dạng hình học bát diện.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "b) Trong phức chất $[\\ce{Cu(NH3)4(OH2)2}]^{2+}$, liên kết giữa nguyên tử trung tâm và các phối tử $\\ce{NH3}$ là liên kết ion.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "c) Ở bước 3 đã xảy ra phản ứng thay thế phối tử; dấu hiệu nhận biết là kết tủa bị hoà tan và màu của hệ thay đổi.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "d) Trong toàn bộ các bước của thí nghiệm trên, số oxi hoá của nguyên tử trung tâm copper không có sự thay đổi.",
+              "ans": true,
+              "level": "thong-hieu"
+            }
+          ],
+          "id": "auto-0245c1d91d-p2-02",
+          "lessonName": "Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+          "_canKiemTra": [
+            "chưa có mức độ",
+            "đáp án do AI tự giải"
+          ]
+        }
+      ],
+      "part3": [
+        {
+          "q": "Trong công nghiệp, sodium (Na) được sản xuất bằng phương pháp điện phân nóng chảy NaCl. Tại cực âm (cathode), cần bao nhiêu electron để khử 1 ion $\\ce{Na+}$ thành nguyên tử Na?",
+          "ans": "1",
+          "exp": "Phương trình tại cathode: $\\ce{Na+ + 1e -> Na}$. Do đó cần 1 electron.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nhan-biet",
+          "id": "auto-0245c1d91d-p3-01",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Cho các ứng dụng sau:\n(1) Làm gia vị và bảo quản thực phẩm.\n(2) Pha chế dung dịch nước muối sinh lí 0,9% trong y tế.\n(3) Làm nguyên liệu để sản xuất chlorine, hydrogen và sodium hydroxide trong công nghiệp.\n(4) Đúc tượng và bó bột khi gãy xương.\nCó bao nhiêu ứng dụng là của sodium chloride (NaCl)?",
+          "ans": "3",
+          "exp": "Các ứng dụng (1), (2), (3) là của NaCl. Ứng dụng (4) là của thạch cao nung ($\\\\ce{CaSO4.0,5H2O}$).",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "thong-hieu",
+          "id": "auto-0245c1d91d-p3-02",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Tiến hành nung hoàn toàn 100 gam $\\ce{CaCO3}$ ở nhiệt độ cao. Khối lượng chất rắn CaO (vôi sống) thu được sau phản ứng là bao nhiêu gam?",
+          "ans": "56",
+          "exp": "$\\ce{CaCO3 ->[t^o] CaO + CO2}$. $n_{\\ce{CaCO3}} = 100/100 = 1\\text{ mol} \\implies n_{\\ce{CaO}} = 1\\text{ mol} \\implies m_{\\ce{CaO}} = 1 \\times 56 = 56\\text{ gam}$.",
+          "lessonId": "cd7-nhom-ia-iia",
+          "level": "thong-hieu",
+          "id": "auto-0245c1d91d-p3-03",
+          "lessonName": "Nguyên tố nhóm IA và IIA",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        },
+        {
+          "q": "Ion phức $[\\ce{Fe(CN)}_n]^{4-}$ được tạo thành từ nguyên tử trung tâm $\\ce{Fe^{2+}}$ liên kết với các phối tử $\\ce{CN-}$. Giá trị của n là bao nhiêu?",
+          "ans": "6",
+          "exp": "Điện tích ion phức = $+2 + n(-1) = -4 \\implies n = 6$.",
+          "lessonId": "cd8-kim-loai-chuyen-tiep-phuc-chat",
+          "level": "thong-hieu",
+          "id": "auto-0245c1d91d-p3-04",
+          "lessonName": "Kim loại chuyển tiếp dãy thứ nhất và phức chất",
+          "_canKiemTra": [
+            "đáp án do AI tự giải"
+          ]
+        }
+      ],
+      "total_questions": 18
+    }
+  ]
+}
