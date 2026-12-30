@@ -1,0 +1,17 @@
+{
+  "theoryFiles": [
+    "theory/hk1.json",
+    "theory/Hk2.json"
+  ],
+  "examFiles": [
+    "exams/hk1.json",
+    "exams/hoa12-gk2-thpt-xuyen-moc-121.json",
+    "exams/hoa12-hk1-123.json",
+    "exams/Nguyenkhuyen.json"
+  ],
+  "bankFiles": [
+    "bank/01.json",
+    "bank/hoa12-gk2-thpt-xuyen-moc-121.json",
+    "bank/hoa12-hk1-123.json"
+  ]
+}
