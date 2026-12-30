@@ -1,0 +1,445 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+      "id": "hoa12-gk2-thpt-xuyen-moc-121",
+      "title": "Đề Kiểm Tra Giữa Kì 2 Hóa Học 12 - THPT Xuyên Mộc (Mã đề 121)",
+      "school": "THPT Xuyên Mộc - TP. Hồ Chí Minh",
+      "duration_minutes": 45,
+      "part1": [
+        {
+          "id": "hoa12-xm121-p1-01",
+          "q": "Cấu hình electron nào sau đây là của nguyên tử kim loại?",
+          "options": [
+            "1s² 2s² 2p⁶",
+            "1s² 2s² 2p⁶ 3s² 3p⁴",
+            "1s² 2s² 2p⁶ 3s² 3p⁵",
+            "1s² 2s² 2p⁶ 3s¹"
+          ],
+          "ans": 3,
+          "lessonId": "dai-cuong-kim-loai",
+          "lessonName": "Đại cương kim loại",
+          "level": "nb",
+          "exp": "Đáp án D. Nguyên tử kim loại thường có 1, 2 hoặc 3 electron ở lớp ngoài cùng. 1s² 2s² 2p⁶ 3s¹ là Na (1 electron lớp ngoài cùng)."
+        },
+        {
+          "id": "hoa12-xm121-p1-02",
+          "q": "Kim loại thuộc nhóm IA là",
+          "options": [
+            "Ca.",
+            "Na.",
+            "Al.",
+            "Mg."
+          ],
+          "ans": 1,
+          "lessonId": "kim-loai-nhom-ia",
+          "lessonName": "Nguyên tố nhóm IA",
+          "level": "nb",
+          "exp": "Đáp án B. Na (sodium) thuộc nhóm IA."
+        },
+        {
+          "id": "hoa12-xm121-p1-03",
+          "q": "Kim loại phản ứng với dung dịch HCl loãng sinh ra khí H₂ là",
+          "options": [
+            "Hg.",
+            "Cu.",
+            "Fe.",
+            "Ag."
+          ],
+          "ans": 2,
+          "lessonId": "dai-cuong-kim-loai",
+          "lessonName": "Tính chất hóa học kim loại",
+          "level": "nb",
+          "exp": "Đáp án C. Chỉ Fe đứng trước H trong dãy hoạt động hóa học nên phản ứng với HCl loãng sinh ra khí H₂."
+        },
+        {
+          "id": "hoa12-xm121-p1-04",
+          "q": "Để tinh chế đồng (Cu), người ta gắn khối đồng cần tinh chế với cực dương của dòng điện một chiều và thanh đồng nguyên chất với cực âm của dòng điện một chiều; dung dịch điện phân là dung dịch CuSO₄. Trong quá trình điện phân, lượng Cu tại cực dương giảm dần và lượng Cu ở cực âm tăng dần. Quá trình chủ yếu xảy ra tại anode là",
+          "options": [
+            "Cu(s) → Cu²⁺(aq) + 2e.",
+            "Cu²⁺(aq) + 2e → Cu(s).",
+            "2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e.",
+            "2H⁺(aq) + 2e → H₂(g)."
+          ],
+          "ans": 0,
+          "lessonId": "dien-phan",
+          "lessonName": "Điện phân",
+          "level": "th",
+          "exp": "Đáp án A. Anode là cực dương, xảy ra quá trình oxi hóa điện cực Cu: Cu(s) → Cu²⁺(aq) + 2e."
+        },
+        {
+          "id": "hoa12-xm121-p1-05",
+          "q": "Trong số các kim loại: Cr, Ag, Hg, Au. Kim loại dẫn điện tốt nhất là",
+          "options": [
+            "Au.",
+            "Ag.",
+            "Cr.",
+            "Hg."
+          ],
+          "ans": 1,
+          "lessonId": "dai-cuong-kim-loai",
+          "lessonName": "Tính chất vật lí kim loại",
+          "level": "nb",
+          "exp": "Đáp án B. Bạc (Ag) là kim loại dẫn điện tốt nhất."
+        },
+        {
+          "id": "hoa12-xm121-p1-06",
+          "q": "Thí nghiệm nào sau đây không xảy ra phản ứng?",
+          "options": [
+            "Cho kim loại Ba vào H₂O.",
+            "Cho kim loại Cu vào dung dịch H₂SO₄ đặc nóng.",
+            "Cho kim loại Fe vào dung dịch AlCl₃.",
+            "Cho kim loại Zn vào dung dịch CuSO₄."
+          ],
+          "ans": 2,
+          "lessonId": "dai-cuong-kim-loai",
+          "lessonName": "Tính chất hóa học kim loại",
+          "level": "nb",
+          "exp": "Đáp án C. Fe yếu hơn Al nên không đẩy được Al ra khỏi dung dịch muối AlCl₃."
+        },
+        {
+          "id": "hoa12-xm121-p1-07",
+          "q": "Để bảo vệ vỏ tàu biển làm bằng thép người ta thường gắn vào vỏ tàu (phần ngâm dưới nước) những tấm kim loại nào sau đây?",
+          "options": [
+            "Sn.",
+            "Pb.",
+            "Zn.",
+            "Cu."
+          ],
+          "ans": 2,
+          "lessonId": "an-mon-kim-loai",
+          "lessonName": "Ăn mòn kim loại",
+          "level": "nb",
+          "exp": "Đáp án C. Gắn Zn (mạnh hơn Fe) để bảo vệ vỏ tàu thép theo phương pháp điện hóa (anode hi sinh)."
+        },
+        {
+          "id": "hoa12-xm121-p1-08",
+          "q": "Điện phân MgCl₂ nóng chảy, ở cathode xảy ra quá trình nào?",
+          "options": [
+            "Oxi hoá ion Mg²⁺.",
+            "Khử ion Mg²⁺.",
+            "Oxi hoá ion Cl⁻.",
+            "Khử ion Cl⁻."
+          ],
+          "ans": 1,
+          "lessonId": "dien-phan",
+          "lessonName": "Điện phân nóng chảy",
+          "level": "nb",
+          "exp": "Đáp án B. Tại cathode (cực âm) xảy ra quá trình khử ion Mg²⁺: Mg²⁺ + 2e → Mg."
+        },
+        {
+          "id": "hoa12-xm121-p1-09",
+          "q": "Kim loại nào sau đây tác dụng với H₂O (dư) tạo thành dung dịch kiềm?",
+          "options": [
+            "Hg.",
+            "Cu.",
+            "K.",
+            "Ag."
+          ],
+          "ans": 2,
+          "lessonId": "kim-loai-nhom-ia",
+          "lessonName": "Nguyên tố nhóm IA",
+          "level": "nb",
+          "exp": "Đáp án C. K là kim loại kiềm, tác dụng mạnh với H₂O tạo dung dịch KOH."
+        },
+        {
+          "id": "hoa12-xm121-p1-10",
+          "q": "Duralumin là hợp kim của nhôm có thành phần chính là",
+          "options": [
+            "nhôm và đồng.",
+            "nhôm và sắt.",
+            "nhôm và carbon.",
+            "nhôm và thuỷ ngân."
+          ],
+          "ans": 0,
+          "lessonId": "hop-kim",
+          "lessonName": "Hợp kim",
+          "level": "nb",
+          "exp": "Đáp án A. Duralumin (đuy-ra) là hợp kim có thành phần chính là nhôm (Al) và đồng (Cu)."
+        },
+        {
+          "id": "hoa12-xm121-p1-11",
+          "q": "Cho hình vẽ mô tả thí nghiệm điều chế kim loại bằng cách dùng khí H₂ để khử oxide kim loại. Hình vẽ trên minh họa cho các phản ứng trong đó oxide X là:",
+          "options": [
+            "MgO và K₂O.",
+            "Fe₂O₃ và CuO.",
+            "Al₂O₃ và CuO.",
+            "Na₂O và ZnO."
+          ],
+          "ans": 1,
+          "lessonId": "tach-kim-loai",
+          "lessonName": "Tách kim loại",
+          "level": "th",
+          "exp": "Đáp án B. Phương pháp nhiệt luyện dùng H₂ chỉ khử được oxide của kim loại đứng sau Al trong dãy hoạt động (như Fe₂O₃, CuO)."
+        },
+        {
+          "id": "hoa12-xm121-p1-12",
+          "q": "Trong công nghiệp, phương pháp điện phân dung dịch muối MClₓ có thể điều chế kim loại:",
+          "options": [
+            "K, Mg, Al",
+            "Na, Ca, Ba",
+            "Cu, Zn, Fe",
+            "Fe, Cu, Ag"
+          ],
+          "ans": 3,
+          "lessonId": "tach-kim-loai",
+          "lessonName": "Tách kim loại",
+          "level": "th",
+          "exp": "Đáp án D. Điện phân dung dịch muối MClₓ điều chế các kim loại trung bình và yếu như Fe, Cu, Ag."
+        },
+        {
+          "id": "hoa12-xm121-p1-13",
+          "q": "Cho sơ đồ phản ứng: NaCl → X → NaHCO₃ → Y → NaNO₃. Chất X và Y phù hợp có thể là",
+          "options": [
+            "NaOH và Na₂CO₃",
+            "NaOH và NaClO",
+            "Na₂CO₃ và NaClO",
+            "NaClO₃ và Na₂CO₃"
+          ],
+          "ans": 0,
+          "lessonId": "kim-loai-nhom-ia",
+          "lessonName": "Hợp chất của kim loại nhóm IA",
+          "level": "th",
+          "exp": "Đáp án A. NaCl → NaOH (đpdd có màng ngăn) → NaHCO₃ (+CO₂ dư) → Na₂CO₃ (nhiệt phân) → NaNO₃ (+HNO₃)."
+        },
+        {
+          "id": "hoa12-xm121-p1-14",
+          "q": "Sắt tây (sắt tráng thiếc) được dùng phổ biến làm hộp đựng thực phẩm vì chúng có độ bền cơ học cao, bảo quản hương vị thực phẩm tốt, không độc, chống ánh sáng, và không thấm nước. Nếu vật làm bằng sắt tây bị ăn mòn điện hoá thì trong quá trình ăn mòn:",
+          "options": [
+            "sắt đóng vai trò cathode và bị khử.",
+            "thiếc đóng vai trò cathode và bị khử.",
+            "sắt đóng vai trò anode và bị oxi hoá.",
+            "thiếc đóng vai trò anode và bị oxi hoá."
+          ],
+          "ans": 2,
+          "lessonId": "an-mon-kim-loai",
+          "lessonName": "Ăn mòn kim loại",
+          "level": "th",
+          "exp": "Đáp án C. Fe hoạt động mạnh hơn Sn nên sắt đóng vai trò anode (cực âm) và bị oxi hóa."
+        },
+        {
+          "id": "hoa12-xm121-p1-15",
+          "q": "Trong phản ứng tách kim loại Ag từ AgNO₃ theo phương trình hoá học: Zn(s) + 2AgNO₃(aq) → Zn(NO₃)₂(aq) + 2Ag(s). Phương pháp tách kim loại nào sau đây đã được áp dụng?",
+          "options": [
+            "Nhiệt luyện.",
+            "Thủy luyện.",
+            "Điện phân nóng chảy.",
+            "Điện phân dung dịch."
+          ],
+          "ans": 1,
+          "lessonId": "tach-kim-loai",
+          "lessonName": "Tách kim loại",
+          "level": "nb",
+          "exp": "Đáp án B. Dùng kim loại mạnh hơn (Zn) đẩy kim loại yếu hơn (Ag) ra khỏi dung dịch muối là phương pháp thủy luyện."
+        },
+        {
+          "id": "hoa12-xm121-p1-16",
+          "q": "Cho các phát biểu sau về đơn chất và hợp chất của kim loại nhóm IA: (1) Trong công nghiệp, baking soda và soda được sản xuất bằng phương pháp Solvay. (2) Trong nhóm IA, Lithium là kim loại nặng nhất. (3) Kim loại sodium thường được bảo quản bằng cách ngâm trong dầu hỏa khan. (4) Trong hợp chất, tất cả nguyên tố kim loại nhóm IA đều có số oxi hóa là +1. Số phát biểu đúng là:",
+          "options": [
+            "1.",
+            "2.",
+            "4.",
+            "3."
+          ],
+          "ans": 3,
+          "lessonId": "kim-loai-nhom-ia",
+          "lessonName": "Nguyên tố nhóm IA",
+          "level": "th",
+          "exp": "Đáp án D. Các phát biểu đúng là (1), (3), (4). Phát biểu (2) sai vì Lithium là kim loại nhẹ nhất."
+        },
+        {
+          "id": "hoa12-xm121-p1-17",
+          "q": "Một sinh viên thực hiện quá trình điện phân dung dịch NaCl bão hòa bằng hệ điện phân sử dụng các điện cực than chì và có màng ngăn xốp. Sau một thời gian bạn sinh viên ngắt dòng điện và thu được dung dịch X. Trong thí nghiệm trên, phát biểu nào sau đây đúng khi nói về dung dịch X?",
+          "options": [
+            "Dung dịch X làm phenolphtalein chuyển sang màu xanh.",
+            "Dung dịch X làm phenolphtalein chuyển sang màu hồng.",
+            "Dung dịch X làm quỳ tím chuyển sang màu hồng.",
+            "Dung dịch X không làm phenolphtalein hay quỳ tím đổi màu."
+          ],
+          "ans": 1,
+          "lessonId": "dien-phan",
+          "lessonName": "Điện phân dung dịch",
+          "level": "th",
+          "exp": "Đáp án B. Dung dịch X chứa NaOH (môi trường kiềm) nên làm phenolphtalein chuyển sang màu hồng."
+        },
+        {
+          "id": "hoa12-xm121-p1-18",
+          "q": "Trường hợp nào sau đây kim loại bị phá huỷ chủ yếu do ăn mòn điện hoá học?",
+          "options": [
+            "Thiết bị làm bằng sắt trong lò đốt lâu ngày bị phá huỷ.",
+            "Thước nhôm để trong không khí bị phủ bởi lớp Al₂O₃ ở bề mặt.",
+            "Cánh cửa làm bằng thép nhanh bị gỉ khi để ngoài trời mưa.",
+            "Đốt dây sắt trong bình khí chlorine."
+          ],
+          "ans": 2,
+          "lessonId": "an-mon-kim-loai",
+          "lessonName": "Ăn mòn kim loại",
+          "level": "th",
+          "exp": "Đáp án C. Cánh cửa bằng thép (hợp kim Fe-C) để ngoài trời mưa (dung dịch chất điện li) bị ăn mòn điện hóa."
+        }
+      ],
+      "part2": [
+        {
+          "id": "hoa12-xm121-p2-01",
+          "q": "Trong một xưởng tái chế, người ta dùng dung dịch FeCl₃ để hòa tan các bảng mạch điện tử có chứa các lớp đồng Cu mỏng nhằm thu hồi kim loại theo phương trình: Cu + 2FeCl₃ → CuCl₂ + 2FeCl₂.",
+          "statements": [
+            {
+              "text": "a) Đồng là kim loại có tính dẫn điện và dẫn nhiệt tốt, chỉ đứng sau bạc (Ag).",
+              "ans": true
+            },
+            {
+              "text": "b) Trong phản ứng trên, Cu là chất khử và FeCl₃ là chất oxi hóa.",
+              "ans": true
+            },
+            {
+              "text": "c) Trong phản ứng trên cho thấy tính oxi hóa của Cu²⁺ mạnh hơn so với Fe³⁺.",
+              "ans": false
+            },
+            {
+              "text": "d) Để thu hồi 6,4 gam Cu thì số mol FeCl₃ tối thiểu cần dùng là 0,1 mol.",
+              "ans": false
+            }
+          ],
+          "lessonId": "dai-cuong-kim-loai",
+          "lessonName": "Tính chất hóa học kim loại",
+          "level": "th",
+          "exp": "Đáp án: a) Đúng; b) Đúng; c) Sai (Fe³⁺ mạnh hơn Cu²⁺); d) Sai (nCu = 0,1 mol nên nFeCl₃ = 0,2 mol)."
+        },
+        {
+          "id": "hoa12-xm121-p2-02",
+          "q": "Xét phương trình hóa học sau: 3CO(g) + X₂O₃(s) → 2X(s) + 3CO₂(g).",
+          "statements": [
+            {
+              "text": "a) Đây là phương pháp nhiệt luyện để điều chế các kim loại có tính khử trung bình, yếu.",
+              "ans": true
+            },
+            {
+              "text": "b) Có thể thay chất khử CO bằng H₂, C, Al.",
+              "ans": true
+            },
+            {
+              "text": "c) X có thể là kim loại Fe.",
+              "ans": true
+            },
+            {
+              "text": "d) Để thu được kim loại X có độ tinh khiết cao, người ta có thể điện phân nóng chảy hợp chất X₂O₃.",
+              "ans": false
+            }
+          ],
+          "lessonId": "tach-kim-loai",
+          "lessonName": "Tách kim loại",
+          "level": "th",
+          "exp": "Đáp án: a) Đúng; b) Đúng; c) Đúng; d) Sai (Fe₂O₃ không dùng điện phân nóng chảy để tinh chế Fe)."
+        },
+        {
+          "id": "hoa12-xm121-p2-03",
+          "q": "Nhúng thanh kẽm và thanh đồng (không tiếp xúc với nhau) vào cốc đựng dung dịch H₂SO₄ loãng. Nối thanh kẽm và thanh đồng bằng dây dẫn (có một khóa X).",
+          "statements": [
+            {
+              "text": "a) Khi chưa đóng khóa X xảy ra ăn mòn hóa học.",
+              "ans": true
+            },
+            {
+              "text": "b) Khi đóng khóa X, xảy ra ăn mòn điện hóa và thanh Zn bị ăn mòn.",
+              "ans": true
+            },
+            {
+              "text": "c) Tốc độ bọt khí thoát ra khi mở khóa X và khi đóng khóa X là như nhau.",
+              "ans": false
+            },
+            {
+              "text": "d) Khi thay thanh Cu bằng thanh Mg, thanh Zn vẫn bị ăn mòn điện hóa.",
+              "ans": false
+            }
+          ],
+          "lessonId": "an-mon-kim-loai",
+          "lessonName": "Ăn mòn kim loại",
+          "level": "vd",
+          "exp": "Đáp án: a) Đúng; b) Đúng; c) Sai (đóng khóa X bọt khí thoát nhanh hơn); d) Sai (Mg mạnh hơn Zn nên Mg bị ăn mòn)."
+        },
+        {
+          "id": "hoa12-xm121-p2-04",
+          "q": "Một nhà máy sản xuất sodium hydroxide (NaOH) và chlorine (Cl₂) bằng phương pháp điện phân dung dịch sodium chloride (NaCl) có màng ngăn theo phương trình: 2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g). Sodium hydroxide rắn thu được bằng cách cô đặc rồi hạ nhiệt độ dung dịch chứa NaOH sau điện phân.",
+          "statements": [
+            {
+              "text": "a) Trong quá trình điện phân, dung dịch ở khu vực cathode có pH < 7.",
+              "ans": false
+            },
+            {
+              "text": "b) Màng ngăn giúp ngăn phản ứng giữa sodium hydroxide và chlorine trong quá trình điện phân.",
+              "ans": true
+            },
+            {
+              "text": "c) Tại anode, khí chlorine thu được do sự oxi hóa ion chloride.",
+              "ans": true
+            },
+            {
+              "text": "d) Sodium hydroxide rắn thu được từ dung dịch chứa NaOH bằng phương pháp kết tinh.",
+              "ans": true
+            }
+          ],
+          "lessonId": "dien-phan",
+          "lessonName": "Điện phân dung dịch",
+          "level": "vd",
+          "exp": "Đáp án: a) Sai (cathode tạo OH⁻ nên pH > 7); b) Đúng; c) Đúng; d) Đúng."
+        }
+      ],
+      "part3": [
+        {
+          "id": "hoa12-xm121-p3-01",
+          "q": "Cho các phản ứng: (1) 2NaCl → 2Na + Cl₂; (2) Fe₂O₃ + 3CO → 2Fe + 3CO₂; (3) Fe + CuSO₄ → FeSO₄ + Cu; (4) 4AgNO₃ + 2H₂O → 4Ag + O₂ + 4HNO₃. Gán số thứ tự phương trình theo phương pháp tách kim loại: nhiệt luyện, thủy luyện, điện phân nóng chảy, điện phân dung dịch và sắp xếp thành dãy bốn số.",
+          "ans": "2314",
+          "lessonId": "tach-kim-loai",
+          "lessonName": "Tách kim loại",
+          "level": "th",
+          "exp": "Đáp án: 2314. (2) Nhiệt luyện, (3) Thủy luyện, (1) Điện phân nóng chảy, (4) Điện phân dung dịch."
+        },
+        {
+          "id": "hoa12-xm121-p3-02",
+          "q": "Để bảo vệ vật bằng thép khỏi bị ăn mòn, thực hiện các cách: (1) Sơn kín bề mặt; (2) Tráng kẽm lên thép mỏng; (3) Hàn khối kẽm lên vỏ tàu thép; (4) Mạ chromium lên thép. Có bao nhiêu cách sử dụng phương pháp điện hóa?",
+          "ans": "1",
+          "lessonId": "an-mon-kim-loai",
+          "lessonName": "Ăn mòn kim loại",
+          "level": "th",
+          "exp": "Đáp án: 1. Chỉ có cách (3) hàn khối kẽm lên vỏ tàu là phương pháp bảo vệ điện hóa."
+        },
+        {
+          "id": "hoa12-xm121-p3-03",
+          "q": "Cho 10 gam mảnh đồng thau (hợp kim Cu-Zn) vào dung dịch H₂SO₄ loãng dư; sau phản ứng hoàn toàn, lọc chất rắn, làm khô, cân lại thu được 6,5 gam chất rắn. Hàm lượng phần trăm của đồng trong đồng thau bằng bao nhiêu? (Làm tròn đến hàng đơn vị)",
+          "ans": "65",
+          "lessonId": "hop-kim",
+          "lessonName": "Hợp kim",
+          "level": "vd",
+          "exp": "Đáp án: 65. Phần rắn không tan là Cu (6,5 g). %Cu = (6,5 / 10) × 100% = 65%."
+        },
+        {
+          "id": "hoa12-xm121-p3-04",
+          "q": "Cho dãy hợp chất nhóm IA: Na₂CO₃, NaHCO₃, KOH, K₂SO₄, K₂CO₃ và KHCO₃. Có bao nhiêu chất tác dụng với HCl tạo khí làm đục nước vôi trong và đốt cháy cho ngọn lửa màu tím?",
+          "ans": "2",
+          "lessonId": "kim-loai-nhom-ia",
+          "lessonName": "Hợp chất của kim loại nhóm IA",
+          "level": "vd",
+          "exp": "Đáp án: 2. Hai chất thỏa mãn là K₂CO₃ và KHCO₃ (chứa K cho ngọn lửa tím, chứa CO₃²⁻/HCO₃⁻ tạo khí CO₂)."
+        },
+        {
+          "id": "hoa12-xm121-p3-05",
+          "q": "Sản xuất nhôm từ quặng bauxite chứa 60% Al₂O₃ với hiệu suất 85%. Để sản xuất 500 km dây cáp nhôm (1 km chứa 1080 kg Al), cần m tấn quặng bauxite. Tính m.",
+          "ans": "2000",
+          "lessonId": "dien-phan",
+          "lessonName": "Điện phân nóng chảy",
+          "level": "vdc",
+          "exp": "Đáp án: 2000. m(Al) = 500 × 1080 = 540000 kg = 540 tấn. Theo sơ đồ Al₂O₃ → 2Al, m(Al₂O₃ lí thuyết) = 540 × 102/54 = 1020 tấn. m(quặng) = 1020 / (0,6 × 0,85) = 2000 tấn."
+        },
+        {
+          "id": "hoa12-xm121-p3-06",
+          "q": "Để xác định hàm lượng vàng trong vàng hồng (Au, Cu), ngâm mẩu hợp kim vào lượng dư dung dịch chất X đến khi khối lượng rắn không đổi. Cho các chất: (1) AgNO₃, (2) FeCl₃, (3) HNO₃, (4) H₂SO₄ đặc, (5) HCl, (6) AuCl₃. Sắp xếp các chất phù hợp với X theo số thứ tự tăng dần.",
+          "ans": "234",
+          "lessonId": "dai-cuong-kim-loai",
+          "lessonName": "Tính chất hóa học kim loại",
+          "level": "vdc",
+          "exp": "Đáp án: 234. Các chất hòa tan hoàn toàn Cu nhưng không tác dụng Au và không tạo kết tủa kim loại mới là FeCl₃ (2), HNO₃ (3), H₂SO₄ đặc (4)."
+        }
+      ]
+    }
+  ]
+}
