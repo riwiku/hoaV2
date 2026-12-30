@@ -1,0 +1,316 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+      "id": "auto-hoa-03df5dbc",
+      "title": "Đề thi cuối kì 1 Hóa học 12 Kết nối tri thức (Đề số 1)",
+      "school": "ClassOn",
+      "subject": "Hóa học 12",
+      "phaseId": "cd5-pin-dien-hoa",
+      "source": "https://classon.edu.vn/tin-tuc/de-thi-cuoi-ki-1-hoa-hoc-12-co-dap-an-de-so-1",
+      "duration_minutes": 60,
+      "part1": [
+        {
+          "q": "Phản ứng este hóa là phản ứng giữa axit cacboxylic và ancol, có xúc tác gì?",
+          "options": [
+            "NaOH",
+            "HCl loãng",
+            "Không cần xúc tác",
+            "$\\ce{H2SO4}$ đặc"
+          ],
+          "ans": 3,
+          "exp": "Xúc tác cho phản ứng este hóa thường là $\\ce{H2SO4}$ đặc để hút nước và tăng tốc độ phản ứng.",
+          "lessonId": "cd1-ester-lipid",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-01",
+          "lessonName": "Ester - Lipid"
+        },
+        {
+          "q": "Chất béo ở trạng thái rắn ở nhiệt độ thường gọi là gì?",
+          "options": [
+            "Dầu",
+            "Sáp",
+            "Mỡ",
+            "Xà phòng"
+          ],
+          "ans": 2,
+          "exp": "Chất béo ở trạng thái rắn ở nhiệt độ thường gọi là mỡ (chứa nhiều gốc axit béo no).",
+          "lessonId": "cd1-ester-lipid",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-02",
+          "lessonName": "Ester - Lipid"
+        },
+        {
+          "q": "Xà phòng là muối của chất nào?",
+          "options": [
+            "Axit axetic",
+            "Axit béo",
+            "Glycerol",
+            "Ancol etylic"
+          ],
+          "ans": 1,
+          "exp": "Xà phòng là hỗn hợp muối natri hoặc kali của các axit béo.",
+          "lessonId": "cd1-ester-lipid",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-03",
+          "lessonName": "Ester - Lipid"
+        },
+        {
+          "q": "Chất nào sau đây là chất béo no?",
+          "options": [
+            "Mỡ động vật",
+            "Dầu đậu nành",
+            "Dầu ô liu",
+            "Dầu cá"
+          ],
+          "ans": 0,
+          "exp": "Mỡ động vật chứa chủ yếu các gốc axit béo no nên thường ở trạng thái rắn.",
+          "lessonId": "cd1-ester-lipid",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-04",
+          "lessonName": "Ester - Lipid"
+        },
+        {
+          "q": "Fructose có công thức phân tử là gì?",
+          "options": [
+            "$\\ce{C12H22O11}$",
+            "$\\ce{C6H10O5}$",
+            "$\\ce{C6H12O6}$",
+            "$\\ce{C5H10O5}$"
+          ],
+          "ans": 2,
+          "exp": "Fructose và glucose là đồng phân của nhau, có cùng công thức phân tử $\\ce{C6H12O6}$.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-05",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Saccharose có trong loại thực phẩm nào sau đây?",
+          "options": [
+            "Gạo",
+            "Thịt",
+            "Trứng",
+            "Đường mía"
+          ],
+          "ans": 3,
+          "exp": "Saccharose là thành phần chính của đường mía.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-06",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Xenlulose thủy phân hoàn toàn thu được sản phẩm nào?",
+          "options": [
+            "Fructose",
+            "Glucose",
+            "Saccharose",
+            "Tinh bột"
+          ],
+          "ans": 1,
+          "exp": "Xenlulose là polymer của các đơn vị $\\beta$-glucose, khi thủy phân hoàn toàn thu được glucose.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-07",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Chất nào sau đây có trong mật ong?",
+          "options": [
+            "Glucose và fructose",
+            "Saccharose",
+            "Tinh bột",
+            "Xenlulose"
+          ],
+          "ans": 0,
+          "exp": "Mật ong chứa khoảng 30% glucose và 40% fructose.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-08",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Polymer là gì?",
+          "options": [
+            "Hợp chất có phân tử khối nhỏ",
+            "Đơn chất",
+            "Hợp chất có phân tử khối lớn, do nhiều đơn vị nhỏ liên kết với nhau tạo thành",
+            "Hợp chất vô cơ"
+          ],
+          "ans": 2,
+          "exp": "Polymer là những hợp chất có phân tử khối rất lớn do nhiều đơn vị nhỏ (mắt xích) liên kết với nhau tạo nên.",
+          "lessonId": "cd4-polymer",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-09",
+          "lessonName": "Polymer"
+        },
+        {
+          "q": "Chất nào sau đây là polymer thiên nhiên?",
+          "options": [
+            "Xenlulose",
+            "Polietilen",
+            "Poli(vinyl clorua)",
+            "Polistiren"
+          ],
+          "ans": 0,
+          "exp": "Xenlulose là polymer có sẵn trong tự nhiên (bông, gỗ).",
+          "lessonId": "cd4-polymer",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-10",
+          "lessonName": "Polymer"
+        },
+        {
+          "q": "Pin điện là thiết bị biến đổi năng lượng nào thành điện năng?",
+          "options": [
+            "Nhiệt năng",
+            "Quang năng",
+            "Cơ năng",
+            "Hóa năng"
+          ],
+          "ans": 3,
+          "exp": "Pin điện hóa biến đổi hóa năng của phản ứng oxi hóa - khử thành điện năng.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-11",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Trong quá trình điện phân, cực dương gọi là gì?",
+          "options": [
+            "Catot",
+            "Anot",
+            "Điện cực trơ",
+            "Điện cực hoạt động"
+          ],
+          "ans": 1,
+          "exp": "Trong điện phân, cực dương là anot (nơi xảy ra sự oxi hóa), cực âm là catot (nơi xảy ra sự khử).",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p1-12",
+          "lessonName": "Pin điện và điện phân"
+        }
+      ],
+      "part2": [
+        {
+          "q": "Nhận định về carbohydrate. Đọc các nhận định và chọn Đúng hoặc Sai:",
+          "statements": [
+            {
+              "text": "a) Fructose có công thức phân tử là $\\ce{C6H12O6}$.",
+              "ans": true
+            },
+            {
+              "text": "b) Saccharose có trong gạo.",
+              "ans": false
+            },
+            {
+              "text": "c) Xenlulose thủy phân hoàn toàn thu được glucose.",
+              "ans": true
+            },
+            {
+              "text": "d) Mật ong chứa tinh bột.",
+              "ans": false
+            }
+          ],
+          "exp": "Fructose là $\\ce{C6H12O6}$. Gạo chứa tinh bột, không phải saccharose. Xenlulose thủy phân ra glucose. Mật ong chứa glucose và fructose.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "th",
+          "id": "auto-hoa-03df5dbc-p2-01",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Nhận định về polymer và pin điện, điện phân. Đọc các nhận định và chọn Đúng hoặc Sai:",
+          "statements": [
+            {
+              "text": "a) Polymer là hợp chất có phân tử khối lớn, do nhiều đơn vị nhỏ liên kết với nhau tạo thành.",
+              "ans": true
+            },
+            {
+              "text": "b) Polietilen là polymer thiên nhiên.",
+              "ans": false
+            },
+            {
+              "text": "c) Pin điện biến đổi hóa năng thành điện năng.",
+              "ans": true
+            },
+            {
+              "text": "d) Trong quá trình điện phân, cực dương gọi là catot.",
+              "ans": false
+            }
+          ],
+          "exp": "Polymer có phân tử khối lớn. Polietilen (PE) là polymer tổng hợp. Pin điện biến hóa năng thành điện năng. Trong điện phân, cực dương là anot.",
+          "lessonId": "cd4-polymer",
+          "level": "th",
+          "id": "auto-hoa-03df5dbc-p2-02",
+          "lessonName": "Polymer"
+        }
+      ],
+      "part3": [
+        {
+          "q": "Số nguyên tử carbon trong phân tử tristearin là bao nhiêu? (Chỉ ghi đáp số.)",
+          "ans": "57",
+          "exp": "Tristearin $(\\ce{C17H35COO})3\\ce{C3H5}$ có $18 \\times 3 + 3 = 57$ nguyên tử C.",
+          "lessonId": "cd1-ester-lipid",
+          "level": "vd",
+          "id": "auto-hoa-03df5dbc-p3-01",
+          "lessonName": "Ester - Lipid"
+        },
+        {
+          "q": "Số nguyên tử carbon trong phân tử glucose là bao nhiêu? (Chỉ ghi đáp số.)",
+          "ans": "6",
+          "exp": "Glucose có công thức phân tử là $\\ce{C6H12O6}$.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p3-02",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Số nguyên tử carbon trong phân tử saccharose là bao nhiêu? (Chỉ ghi đáp số.)",
+          "ans": "12",
+          "exp": "Saccharose có công thức phân tử là $\\ce{C12H22O11}$.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p3-03",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Trong quá trình điện phân, cực âm gọi là gì? (Chỉ ghi đáp án ngắn.)",
+          "ans": "Catot",
+          "exp": "Trong điện phân, cực âm là catot, cực dương là anot.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "id": "auto-hoa-03df5dbc-p3-04",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Viết phương trình phản ứng thủy phân etyl axetat trong môi trường kiềm và tính khối lượng muối thu được từ 8,8 g etyl axetat (hiệu suất 100%).",
+          "ans": "8,2 g",
+          "exp": "$\\ce{CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH}$. $n_{este} = 0,1 \\text{ mol} \\rightarrow n_{muối} = 0,1 \\text{ mol} \\rightarrow m = 0,1 \\times 82 = 8,2 \\text{ g}$.",
+          "lessonId": "cd1-ester-lipid",
+          "level": "vd",
+          "id": "auto-hoa-03df5dbc-p3-05",
+          "lessonName": "Ester - Lipid"
+        },
+        {
+          "q": "Trình bày cách phân biệt glucose, fructose và saccharose bằng thuốc thử.",
+          "ans": "Dùng dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$ và dung dịch $\\ce{Br2}$.",
+          "exp": "Dùng $\\ce{AgNO3/NH3}$ nhận ra saccharose (không phản ứng). Dùng nước brom: glucose làm mất màu, fructose thì không.",
+          "lessonId": "cd2-carbohydrate",
+          "level": "vd",
+          "id": "auto-hoa-03df5dbc-p3-06",
+          "lessonName": "Carbohydrate"
+        },
+        {
+          "q": "Trình bày tính chất hóa học của polietilen và ứng dụng của polietilen trong đời sống.",
+          "ans": "Bền với hóa chất, dùng làm túi nilon, màng bọc.",
+          "exp": "PE bền với axit, kiềm; dùng làm màng mỏng, bình chứa, túi đựng.",
+          "lessonId": "cd4-polymer",
+          "level": "th",
+          "id": "auto-hoa-03df5dbc-p3-07",
+          "lessonName": "Polymer"
+        }
+      ],
+      "total_questions": 21
+    }
+  ]
+}
